@@ -4,13 +4,17 @@ Regeln für *Die Gefährten*, ein kollaboratives Fitness-Rollenspiel in Mitteler
 Reale Trainingseinheiten bringen Punkte, die Punkte tragen die Gemeinschaft durch ihre
 Abenteuer. Gerechnet wird vom Discord-Bot **Bilbot**; dieses Repo beschreibt, *wie*.
 
-**📖 Das PDF:** [Releases → „aktuell“](../../releases/tag/aktuell) — wird bei jedem Push neu gebaut.
+**📖 Das PDF:** [`Grundregelwerk.pdf`](Grundregelwerk.pdf) hier im Repo (Version siehe
+`VERSION`), zusätzlich bei jedem Push frisch gebaut unter
+[Releases → „aktuell“](../../releases/tag/aktuell).
 
 ## Aufbau
 
 | Pfad | Inhalt |
 |---|---|
 | `regelwerk/` | die Kapitel als Markdown — der Spielertext, auch direkt hier auf GitHub lesbar |
+| `10_Definitionen/` | Quellmaterial des GM (Klassen, Völker, Aufstieg) — daraus wird der Spielertext geschrieben; nicht Teil des PDFs |
+| `Grundregelwerk.pdf` | das fertige PDF, von `build.py` erzeugt und mit committet |
 | `bilder/` | Karten, Wappen, Illustrationen (aus Obsidian o. Ä.) |
 | `BRUECKE.md` | jede Regel → Code-Dateien und Tests im Bot |
 | `vorlage/` | Layout des PDFs (Typst), Schriften, Pandoc-Filter |
@@ -50,7 +54,7 @@ Text gehört dem GM, Zahlen kommen aus dem Code.
 python -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python pruefen.py                  # Zusammenhalt
 .venv/bin/python pruefen.py --code ../bilbot # + gibt es die Code-Stellen noch?
-.venv/bin/python build.py                    # → build/Grundregelwerk.pdf
+.venv/bin/python build.py                    # → build/ + Grundregelwerk.pdf (committen!)
 ```
 
 Pandoc und Typst kommen als Python-Pakete mit; sonst ist nichts zu installieren.

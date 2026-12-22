@@ -1,8 +1,11 @@
 """Grundregelwerk bauen: regelwerk/*.md → build/Grundregelwerk.pdf (+ build/seiten.md).
 
     pip install -r requirements.txt
-    python build.py                     # Stand = heutiges Datum
-    python build.py --stand "Akt 02"
+    python build.py                     # Stand = „v<VERSION> · heutiges Datum“
+    python build.py --stand "Akt 20"
+
+Das fertige PDF landet in build/ UND als Kopie im Repo-Hauptordner (Grundregelwerk.pdf) —
+die Kopie wird mit committet, damit das PDF ohne Release direkt im Repo liegt.
 
 Ablauf:
 1. Pandoc wandelt alle Kapitel (in Dateinamen-Reihenfolge) nach Typst; der Lua-Filter
@@ -16,6 +19,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import shutil
 import sys
 from datetime import date
 from pathlib import Path
@@ -60,13 +64,15 @@ def baue(stand: str) -> int:
     zeilen += [f"| `{r['id']}` | {r['titel']} | {r['seite']} |" for r in regeln]
     (BUILD / "seiten.md").write_text("\n".join(zeilen) + "\n", encoding="utf-8")
 
-    print(f"{pdf.relative_to(REPO)}: {len(regeln)} Regeln, {pdf.stat().st_size // 1024} KB")
+    shutil.copyfile(pdf, REPO / "Grundregelwerk.pdf")
+    print(f"{pdf.relative_to(REPO)} (+ Kopie im Hauptordner): {len(regeln)} Regeln, {pdf.stat().st_size // 1024} KB")
     return 0
 
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("--stand", default=date.today().strftime("%d.%m.%Y"))
+    version = (REPO / "VERSION").read_text(encoding="utf-8").strip()
+    ap.add_argument("--stand", default=f"v{version} · {date.today():%d.%m.%Y}")
     return baue(ap.parse_args().stand)
 
 

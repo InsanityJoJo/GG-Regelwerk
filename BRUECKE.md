@@ -31,9 +31,19 @@ von Hand gepflegt, sondern von `bilbot/tools/regelwerk_tabellen.py` aus dem Code
 | CH-02 | Klasse und Volk je Akt | `db.py:get_character_act`, `commands/rat.py` | — |
 | CH-03 | Kraft, Ausdauer, Kontrolle | `calc.py:STATS`, `db.py:_migrate_stat_rename` | `test_db_migration.py` |
 | CH-04 | Die vier Klassen | `calc.py:klassen_faktor`, `calc.py:KLASSEN` | `test_calc.py` |
-| CH-05 | Der Klassen-Bonus ist eng | `commands/training.py` (Selbstauskunft `class_match`) | — |
+| CH-05 | Der Modus entscheidet, nicht die Liste | `commands/training.py` (Selbstauskunft `class_match`) | — |
 | CH-06 | Die vier Völker | `calc.py:volk_faktor`, `calc.py:VOELKER` | `test_calc.py` |
 | CH-07 | Hobbits halten durch | `calc.py:streak_faktor`, `calc.py:volk_faktor` | `test_calc.py` |
+| CH-08 | Zwei Achsen: Modus und Umstand | `commands/training.py` (zwei getrennte Ja/Nein-Fragen) | — |
+| CH-09 | Krieger | `commands/training.py` (Selbstauskunft `class_match`) | — |
+| CH-10 | Waldläufer | `commands/training.py` (Selbstauskunft `class_match`) | — |
+| CH-11 | Reiter | `commands/training.py` (Selbstauskunft `class_match`) | — |
+| CH-12 | Jäger | `commands/training.py` (Selbstauskunft `class_match`) | — |
+| CH-13 | Grenzfälle (HIIT, Klettern, Präzision) | `commands/training.py` (Selbstauskunft) | — |
+| CH-14 | Block, nicht Alibi | `commands/training.py` (Selbstauskunft `volk_match`) | — |
+| CH-15 | Menschen | `commands/rat.py:VOLK_BESCHREIBUNG` | — |
+| CH-16 | Elben | `commands/rat.py:VOLK_BESCHREIBUNG` | — |
+| CH-17 | Zwerge | `commands/rat.py:VOLK_BESCHREIBUNG`, `commands/training.py:ZWERG_HINWEIS` | — |
 
 ## 3 · Der Rat von Elrond
 
@@ -133,3 +143,4 @@ von Hand gepflegt, sondern von `bilbot/tools/regelwerk_tabellen.py` aus dem Code
 | LV-01 | Drei Bedingungen | `db.py:levelup_eligibility`, `db.py:heldentat_reached_in_act` | — |
 | LV-02 | Die Belohnung | `calc.py:level_faktor` | `test_calc.py` |
 | LV-03 | Den Aufstieg einlösen | `commands/levelup.py` | — |
+| LV-04 | Dein Ruf eilt dir voraus | — (erzählt der GM) | — |

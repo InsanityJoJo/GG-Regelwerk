@@ -48,10 +48,24 @@ Am Ende eines Akts steigt dein Held auf, wenn **alle drei** Bedingungen erfüllt
 ### Die Belohnung `LV-02`
 
 Ein Aufstieg bringt **+0,1 dauerhaft** auf einen Wert deiner Wahl: Nach dem ersten Aufstieg
-in Ausdauer zählt jede Ausdauer-Einheit ×1,1, nach dem zweiten ×1,2. Dazu steigt dein Ruf in
-der Geschichte — das erzählt der GM.
+in Ausdauer zählt jede Ausdauer-Einheit ×1,1, nach dem zweiten ×1,2. Dazu steigt dein **Ruf**
+(siehe [LV-04](#LV-04)).
 
 ### Den Aufstieg einlösen `LV-03`
 
 Wer aufsteigen darf, wird beim Ende des Akts genannt. Du löst den Aufstieg selbst mit
 `/levelup` ein und wählst dabei den Wert — einmal je Akt.
+
+### Dein Ruf eilt dir voraus `LV-04`
+
+Mit jedem Aufstieg wird dein Held in Mittelerde bekannter. Der GM baut den Ruf zu Beginn
+jedes Akts in die Reaktionen der Leute ein, denen ihr begegnet.
+
+| Level | Bekanntheit |
+|---|---|
+| 1 (Start) | Anonym. Niemand kennt dich. |
+| 2 | An Orten, die ihr besucht habt (etwa Bruchtal), kennt man deinen Namen. |
+| 3 | In größeren Orten kennt man Geschichten über dich; Reisende erzählen sie im Wirtshaus. |
+| 4 | Auch in fremden Königreichen kennt man dich; Boten suchen dich auf. |
+| 5+ | Berühmt. Man singt Lieder über dich, deine Geschichten überspringen Grenzen. |
+

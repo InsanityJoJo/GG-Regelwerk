@@ -15,7 +15,7 @@ Am Ende jeder Spielwoche wird dein Versprechen bewertet:
 - **Pause** — die Woche zählt nicht ([PA-01](#PA-01)).
 
 Bis Akt 01 gab es dazwischen *Teilweise* (trainiert, aber unter dem Versprechen); zwei
-solche Wochen zählten wie eine gebrochene. Seit Akt 02 entfällt dieser Zwischenschritt.
+solche Wochen zählten wie eine gebrochene. Seit dem Zwischenakt 1.5 entfällt dieser Zwischenschritt.
 Der GM kann eine Woche in begründeten Fällen von Hand festlegen.
 
 ### Schatten wirkt ab der Folgewoche `SC-02`
