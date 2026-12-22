@@ -62,6 +62,8 @@ passende. Das ist gewollt: wer im Bann steht, trägt wenig zur Quest bei.
 - Eine gebrochene Woche setzt die Serie zurück.
 - Ein Gefährte kann dir mit Sams Hilfe eine Stufe abnehmen ([SA-01](#SA-01)).
 
+![Wie sich der Schatten über zwölf Wochen entwickelt — gerechnet vom Bot. Ein einzelner Ausrutscher ist nach zwei gehaltenen Wochen vergessen; wer dauerhaft nur jede zweite Woche hält, wird nach acht Wochen Eidbrecher.](../bilder/schatten_verlauf.svg)
+
 ### Eidbrecher `SC-05`
 
 Wer **Stufe 4** erreicht, ist **Eidbrecher**. Für den Rest des Akts trägt er nichts mehr

@@ -44,7 +44,7 @@ def baue(stand: str) -> int:
         return 2
 
     inhalt = pypandoc.convert_file(
-        quellen, "typst", format="gfm+attributes",
+        quellen, "typst", format="gfm+attributes+implicit_figures",
         extra_args=["--lua-filter", str(REPO / "vorlage" / "regel-ids.lua"), "--wrap=preserve"],
     )
     inhalt = '#import "../vorlage/pandoc-hilfen.typ": *\n\n' + inhalt

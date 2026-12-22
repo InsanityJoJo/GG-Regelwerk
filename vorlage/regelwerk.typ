@@ -100,6 +100,8 @@
 #show table.cell: set par(justify: false)
 #show figure.where(kind: table): set block(breakable: true)
 #show figure: set block(above: 1em, below: 1.2em)
+#show figure.where(kind: image): set figure(supplement: "Abbildung")
+#show figure.caption: it => text(size: 9pt, style: "italic", fill: tinte.lighten(20%), it)
 
 // --- Zitate als Erzählkasten ---------------------------------------------------
 #show quote.where(block: true): it => block(
