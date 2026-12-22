@@ -16,6 +16,7 @@ Abenteuer. Gerechnet wird vom Discord-Bot **Bilbot**; dieses Repo beschreibt, *w
 | `00_System/`, `10_Definitionen/` | Quellmaterial des GM (System-Überblick, Rat von Elrond, Taten, Klassen, Völker) — erzählende Fassung fürs Obsidian-Vault, Stand Akt 20; **nicht** Teil des PDFs. Bei Widerspruch gilt `regelwerk/` |
 | `Grundregelwerk.pdf` | das fertige PDF, von `build.py` erzeugt und mit committet |
 | `bilder/` | Karten, Wappen, Illustrationen (aus Obsidian o. Ä.) |
+| `bilder/wappen/` | Wappen der Gefährten: `original_*.png` (Quelle), daraus freigestellt `banner`, `schild`, `rund`, `siegel(_klein)` — neu erzeugen mit `werkzeuge/wappen_freistellen.py` (braucht Pillow) |
 | `BRUECKE.md` | jede Regel → Code-Dateien und Tests im Bot |
 | `vorlage/` | Layout des PDFs (Typst), Schriften, Pandoc-Filter |
 | `build.py` | baut `build/Grundregelwerk.pdf` und `build/seiten.md` (Regel → Seite) |

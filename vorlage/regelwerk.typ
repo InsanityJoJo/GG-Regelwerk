@@ -10,6 +10,12 @@
 #let pergament = rgb("#f6efdf")  // Seitenhintergrund
 #let etikett = rgb("#e8dcc0")    // Hintergrund der Regel-Etiketten
 
+// Wappen der Gefährten (freigestellt aus bilder/wappen/original_*.png,
+// werkzeuge/wappen_freistellen.py). Pfade relativ zur Repo-Wurzel.
+#let wappen-banner = "/bilder/wappen/banner.png"
+#let wappen-schild = "/bilder/wappen/schild.png"
+#let wappen-siegel = "/bilder/wappen/siegel_klein.png"
+
 #let regel-id = regex("^[A-Z]+-\d+$")
 #let klartext(c) = if c.has("text") { c.text } else if c.has("children") { c.children.map(klartext).join() } else if c.has("body") { klartext(c.body) } else { " " }
 #let ist-regel(h) = h.has("label") and str(h.label).match(regel-id) != none
@@ -26,16 +32,18 @@
 
 // --- Titelseite --------------------------------------------------------------
 #page(numbering: none)[
-  #v(5cm)
+  #v(1.6cm)
   #align(center)[
     #text(font: "Cinzel", size: 13pt, fill: gold, tracking: 3pt)[Ein Fitness-Rollenspiel in Mittelerde]
-    #v(0.6cm)
+    #v(0.5cm)
     #text(font: "Cinzel", size: 40pt, weight: "bold")[Die Gefährten]
     #v(0.2cm)
     #line(length: 50%, stroke: 0.8pt + gold)
     #v(0.2cm)
     #text(font: "Cinzel", size: 18pt)[Grundregelwerk]
-    #v(4cm)
+    #v(1cm)
+    #image(wappen-banner, height: 13cm)
+    #v(1cm)
     #text(size: 10pt, style: "italic")[Stand: #stand]
   ]
 ]
@@ -43,7 +51,12 @@
 // --- Seitenkopf & Nummern ab hier --------------------------------------------
 #set page(
   numbering: "1",
-  footer: context align(center, text(font: "Cinzel", size: 9pt, fill: gold, counter(page).display())),
+  // Fußzeile: kleines Siegel der Gefährten, darunter die Seitenzahl
+  footer: context align(center, stack(spacing: 2pt,
+    image(wappen-siegel, height: 0.8cm),
+    text(font: "Cinzel", size: 8.5pt, fill: gold, counter(page).display()),
+  )),
+  footer-descent: 25%,
   header: context {
     let vorher = query(heading.where(level: 1).before(here()))
     let hier = query(heading.where(level: 1)).filter(h => h.location().page() == here().page())
@@ -59,10 +72,16 @@
 #show heading.where(level: 1): it => {
   pagebreak(weak: true)
   v(1.5cm)
+  // Kapitelanfang: Titel links, Schild der Gefährten rechts
   block(width: 100%)[
-    #text(font: "Cinzel", size: 11pt, fill: gold, tracking: 2pt)[Kapitel #counter(heading).display("1")]
-    #v(0.1cm)
-    #text(font: "Cinzel", size: 24pt, weight: "bold", it.body)
+    #grid(columns: (1fr, auto), gutter: 0.6cm, align: (left + bottom, right + bottom),
+      [
+        #text(font: "Cinzel", size: 11pt, fill: gold, tracking: 2pt)[Kapitel #counter(heading).display("1")]
+        #v(0.1cm)
+        #text(font: "Cinzel", size: 24pt, weight: "bold", it.body)
+      ],
+      image(wappen-schild, height: 2.2cm),
+    )
     #v(0.1cm)
     #line(length: 100%, stroke: 0.8pt + gold)
   ]
