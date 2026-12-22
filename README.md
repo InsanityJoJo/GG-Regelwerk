@@ -13,7 +13,7 @@ Abenteuer. Gerechnet wird vom Discord-Bot **Bilbot**; dieses Repo beschreibt, *w
 | Pfad | Inhalt |
 |---|---|
 | `regelwerk/` | die Kapitel als Markdown — der Spielertext, auch direkt hier auf GitHub lesbar |
-| `00_System/`, `10_Definitionen/` | Quellmaterial des GM (System-Überblick, Rat von Elrond, Taten, Klassen, Völker) — daraus wird der Spielertext geschrieben; **nicht** Teil des PDFs und teils älter. Bei Widerspruch gilt `regelwerk/` |
+| `00_System/`, `10_Definitionen/` | Quellmaterial des GM (System-Überblick, Rat von Elrond, Taten, Klassen, Völker) — erzählende Fassung fürs Obsidian-Vault, Stand Akt 20; **nicht** Teil des PDFs. Bei Widerspruch gilt `regelwerk/` |
 | `Grundregelwerk.pdf` | das fertige PDF, von `build.py` erzeugt und mit committet |
 | `bilder/` | Karten, Wappen, Illustrationen (aus Obsidian o. Ä.) |
 | `BRUECKE.md` | jede Regel → Code-Dateien und Tests im Bot |

@@ -2,6 +2,7 @@
 tags: [system, versprechen, schatten, rat-von-elrond, kampagne]
 typ: kernmechanik
 zweck: Selbst-Verpflichtung statt externe Kontrolle
+stand: 2026-12-22 (Akt 20)
 ---
 
 # Der Rat von Elrond
@@ -12,115 +13,162 @@ zweck: Selbst-Verpflichtung statt externe Kontrolle
 
 Jeder Gefährte gibt, was er zu geben hat. Nicht mehr und nicht weniger. **Was er verspricht, das hält er.** Und wenn er es nicht hält, zieht der Ring an ihm. Sein eigenes Wort wird zur Last.
 ![[Pasted image 20260530084208.png]]
+
+> **Maßgeblich** ist das Grundregelwerk (`regelwerk/03_Rat_von_Elrond.md`, `07_Schatten.md`).
+> Diese Notiz ist die erzählende Fassung für den Vault und folgt ihm.
+
+---
+
+## Der Rat
+
+Zu Beginn jedes Akts tritt jeder Spieler mit `/rat` vor den Rat: Heldenname (beim ersten Mal),
+Klasse, Volk und das **Versprechen**. Das geht **einmal pro Akt** und nur, **solange noch kein
+Abenteuer läuft**. Wer zu spät kommt, wendet sich an den GM.
+
+Zu Beginn eines neuen Akts zählt noch keine Woche — der GM gibt die Zählung frei (`/akt` →
+🔓), ab dann wird das Versprechen gewertet. So steht niemand als wortbrüchig da, der ein paar
+Tage später zum Rat erscheint.
+
 ---
 
 ## Das Versprechen
 
-Vor jedem Akt verfasst jeder Spieler ein **Versprechen an die Gefährten** — drei Teile, im Charakterbogen festgehalten:
+### Der Kern: drei Zahlen
 
-### Teil 1: Was ich gebe (Aktivität)
+Bilbot prüft das Versprechen als Satz über **jede einzelne Einheit**:
 
-Eine konkrete, messbare Trainingszusage. Beispiele:
+> *„Ich verspreche **3 Einheiten** pro Woche, jeweils **mindestens 50 Minuten**, mit einer
+> **Intensität von mindestens 1,5**.“*
+
+- **Einheiten pro Woche** — wie oft.
+- **Minuten je Einheit** — wie lang jede Einheit mindestens dauert (0 = egal).
+- **Intensität je Einheit** — wie fordernd sie mindestens ist, 1,0–3,0 (0 = egal).
+
+Eine Einheit **zählt**, wenn sie beide Latten nimmt. Bei verteilten Einheiten wird die
+Intensität nach Dauer gewichtet (40 min ×2,0 + 20 min ×1,5 = 1,83). Viele kurze Einheiten
+ersetzen keine lange: „3 × 50 Minuten“ ist etwas anderes als „150 Minuten pro Woche“.
+
+### Das Wort der Gefährten: drei Sätze
+
+Dazu schreibt jeder drei Sätze in eigenen Worten. Sie stehen auf seiner Karte im
+Gruppen-Dashboard und werden am Rat von Elrond vorgelesen. Bewertet werden sie nicht.
+
+**Teil 1: Was ich gebe (Aktivität)** — so messbar wie möglich:
 
 - *"Ich verspreche, dreimal die Woche zu laufen, davon mindestens einmal über 10 km."*
-- *"Ich verspreche zwei harte Krafttrainings pro Woche, jeweils mindestens RPE 2.0."*
-- *"Ich verspreche täglich 30 Minuten Bewegung."*
+- *"Ich verspreche zwei harte Krafttrainings pro Woche."*
 - *"Ich verspreche zweimal pro Woche mit dem Rad zur Arbeit zu fahren."*
 
-Das Versprechen muss **messbar** sein. Nicht *"ich versuche fitter zu werden"* sondern *"ich gehe 3× pro Woche laufen"*. Wer es nicht messen kann, kann es nicht halten.
+Nicht *"ich versuche fitter zu werden"* sondern *"ich gehe 3× pro Woche laufen"*. Wer es nicht messen kann, kann es nicht halten.
 
-### Teil 2: Was ich aufbringe (Ressource)
-
-Was kostet es mich, dieses Versprechen zu halten? Das macht den Einsatz spürbar:
+**Teil 2: Was ich aufbringe (Ressource)** — was es mich kostet:
 
 - *"Ich opfere meine Abende dafür."*
 - *"Ich stehe eine Stunde früher auf."*
-- *"Ich verzichte auf X."*
 - *"Ich plane meine Woche um die Trainingseinheiten herum."*
 
-### Teil 3: Was es mir bedeutet (Verbindung)
-
-Warum gerade dieses Versprechen, die persönliche Bedeutung:
+**Teil 3: Was es mir bedeutet (Verbindung)** — warum gerade dieses Versprechen:
 
 - *"Ich möchte beweisen, dass ich es kann."*
 - *"Ich will der sein, auf den sich andere verlassen können."*
 - *"Ich brauche das für mich selbst."*
 
-Diese drei Felder ergeben das **Wort der Gefährten**, das im Charakterbogen festgehalten und am Rat von Elrond vorgelesen wird (1. Session des Akts).
-
 ---
 
-## Die wöchentliche Selbst-Bewertung
+## Das Urteil über die Woche
 
-Am Ende jeder Woche bewertet **die Person selbst**, ob sie ihr Versprechen gehalten hat:
+Die Woche (Montag–Sonntag) bewertet **Bilbot** aus den eingetragenen Einheiten — niemand
+muss sich selbst einstufen. Die Ehrlichkeit liegt beim Eintragen: Dauer, Intensität, Klasse
+und Volk gibt jeder selbst an.
 
 | Status        | Bedeutung                                                   |
 | ------------- | ----------------------------------------------------------- |
-| **Gehalten**  | Versprechen erfüllt oder übertroffen                        |
-| **Teilweise** | Knapp verfehlt — Bemühung erkennbar, aber unvollständig     |
-| **Gebrochen** | Versprechen nicht eingehalten, ohne nachvollziehbaren Grund |
-| **Pause**     | Krankheit, Familie, Urlaub, echte Lebensumstände            |
+| **Gehalten**  | mindestens so viele zählende Einheiten wie versprochen      |
+| **Gebrochen** | weniger — auch zwei von drei sind gebrochen                 |
+| **Pause**     | `/pause` (max. 2 Wochen am Stück) oder Rast — neutral       |
 
-**Selbst-Bewertung ist heilig.** Der DM stellt die Bewertung nicht in Frage. Wer sich grün gibt, obwohl er weiß, dass er rot wäre, betrügt nicht den DM oder die Gruppe. Er betrügt sich selbst. Das ist sein Spiel mit sich.
+*Teilweise* (zwei Teilweise = ein Gebrochen) gab es nur in Akt 01; seit Akt 1.5 entfällt es.
+Der GM kann eine Woche in begründeten Fällen von Hand festlegen.
 
-**"Teilweise" zählt als halber Schritt:** Zwei "Teilweise" hintereinander = ein "Gebrochen".
-**"Pause" unterbricht die Kette nicht**, fügt aber auch nichts hinzu.
+Bilbot meldet:
+
+- nach jeder zählenden Einheit: „💪 … arbeitet am Versprechen — 2/3 Einheiten diese Woche.“
+- mit der Einheit, die es einlöst: „🤝 … hat das Versprechen für diese Woche gehalten.“
+- **Montag 18:00** für die abgelaufene Woche, gesammelt: wer gebrochen hat. Niemand ⇒ Stille.
+  Wer pausiert oder rastet, wird nicht aufgerufen.
 
 ---
 
 ## Der Schatten des Rings
 
-Mit jeder Woche, in der das Versprechen gebrochen ist, zieht der Ring stärker:
+Jede gebrochene Woche zieht eine Stufe tiefer. Es wirkt immer der Stand **vor** der laufenden
+Woche — eine starke Woche hebt sich nicht selbst aus dem Schatten.
 
-| Wochen ❌ in Folge | Stufe              | Narrative Beschreibung                                               |
-| ----------------- | ------------------ | -------------------------------------------------------------------- |
-| 0                 | **Klar**           | "Du gehst leicht. Dein Wort ist gehalten."                           |
-| 1                 | **Erste Flüstern** | "Der Ring beginnt zu flüstern. Eine Nacht voll unruhiger Träume."    |
-| 2                 | **Schatten naht**  | "Du schläfst schlecht. Die anderen merken, dass du langsamer wirst." |
-| 3                 | **Im Bann**        | "Du trägst den Ring spürbar. Andere schauen dich an, sagen nichts."  |
-| 4+                | **Gefangen**       | Charakter wird zum Eidbrecher.                                       |
+| Stufe | Name               | Narrative Beschreibung                                               |
+| ----- | ------------------ | -------------------------------------------------------------------- |
+| 0     | **Klar**           | "Du gehst leicht. Dein Wort ist gehalten."                           |
+| 1     | **Erste Flüstern** | "Der Ring beginnt zu flüstern. Eine Nacht voll unruhiger Träume."    |
+| 2     | **Schatten naht**  | "Du schläfst schlecht. Die anderen merken, dass du langsamer wirst." |
+| 3     | **Im Bann**        | "Du trägst den Ring spürbar. Andere schauen dich an, sagen nichts."  |
+| 4     | **Eidbrecher**     | "Dein Schatten geht dir voraus."                                     |
 
 ### Mechanische Auswirkungen
 
-| Stufe          | Auswirkung                                            |
-| -------------- | ----------------------------------------------------- |
-| Klar           | Alle Klassenboni gelten normal                        |
-| Erste Flüstern | Führerschaftsbonus pausiert, sonst keine Auswirkung   |
-| Schatten naht  | Klassen-Multiplikator −0.5 (Primär ×1.0 statt ×1.5)   |
-| Im Bann        | Klassen-Multiplikator −1, keine Heldentaten verfügbar |
-| Gefangen       | RAUS (Eidbrecher)                                     |
-|                |                                                       |
+| Stufe          | Klasse passt | Klasse passt nicht | Führerschaftsbonus |
+| -------------- | ------------ | ------------------ | ------------------ |
+| Klar           | ×1,5         | ×1,0               | aktiv              |
+| Erste Flüstern | ×1,5         | ×1,0               | pausiert           |
+| Schatten naht  | ×1,0         | ×1,0               | pausiert           |
+| Im Bann        | ×0,5         | ×1,0               | pausiert           |
+| Eidbrecher     | scheidet für den Rest des Akts aus | | —           |
+
+Auf *Im Bann* ist eine unpassende Aktivität mehr wert als eine passende — gewollt: Wer im
+Bann steht, trägt kaum noch zur Quest bei. **Eidbrecher ist im Akt endgültig** — kein
+gehaltenes Wort und kein Sam holt zurück; im nächsten Akt beginnt der Held beim Rat neu.
 
 ---
 
 ## Erlösung: Den Ring zurückdrängen
 
+| Aktion                    | Wirkung                                              |
+| ------------------------- | ---------------------------------------------------- |
+| 2× ✅ "Gehalten" in Folge | eine Stufe Erholung                                  |
+| 4× ✅ in Folge            | zurück zu **Klar**, unabhängig von der vorigen Tiefe |
+| Sam                       | eine Stufe Erholung                                  |
 
-| Aktion          | Wirkung                                              |
-| --------------- | ---------------------------------------------------- |
-| 2× ✅ "Gehalten" | Sofort eine Stufe Erholung                           |
-| 4× ✅ in Folge   | Zurück zu **Klar**, unabhängig von der vorigen Tiefe |
-
-Das ist Frodos Weg: Der Ring belastet, aber Entscheidung und gehaltenes Wort bringen einen weiter.
+Eine gebrochene Woche setzt die Serie zurück. Das ist Frodos Weg: Der Ring belastet, aber Entscheidung und gehaltenes Wort bringen einen weiter.
 
 ---
 
 ## Die Sam-Mechanik (Beistand der Gefährten)
 
-Wer sein Versprechen **3 Wochen in Folge hält**, darf einem im Schatten stehenden Gefährten **eine Stufe Erholung schenken**.
+Wer einen **Führerschaftsbonus von mindestens 3 Wochen** hat und **selbst keinen Schatten**
+trägt, darf mit `/sam` einem Gefährten **eine Stufe Schatten abnehmen**.
 
 **Bedingungen:**
 - Maximal 1× pro Akt pro Geber
+- Nicht auf Eidbrecher
 - Schwächt den Helfenden nicht
-- Erfordert ausdrückliche Geste in der Session (Erzählung): *"[Name] tritt an [Name] heran und nimmt ihm die Last ab."*
+- Erzählerisch gern mit Geste in der Session: *"[Name] tritt an [Name] heran und nimmt ihm die Last ab."*
 
 Das ist Sam, der Frodo den Berg hinaufträgt. Es ist eine Gefährten-Mechanik und sie macht Stärke zum Geschenk.
 
 ---
 
+## Pause und Rast
+
+- **`/pause`** markiert die laufende Woche als Pause: neutral für den Schatten, der
+  Führerschaftsbonus reißt nicht (wächst aber auch nicht). Höchstens **2 Wochen am Stück**.
+- **`/rast`** setzt den ganzen Akt aus (Verletzung, Leben): ab der laufenden Woche kein
+  Schatten mehr, aber auch kein `/training` und `/extra` mehr in diesem Akt. Bisherige Punkte
+  und Taten bleiben. Zwei Bestätigungen, öffentlich, nur der GM kann sie zurücknehmen.
+  Wiedereinstieg im nächsten Akt per `/rat`.
+
+---
+
 ## Anpassung des Versprechens
 
-**Zwischen Akten** (ca. alle 5 Abenteuer) darf das Versprechen frei angepasst werden.
+**Zwischen Akten** darf das Versprechen frei angepasst werden.
 
 **Mitten im Akt** ist eine Anpassung nicht möglich: sonst wird's Beliebigkeit.
 
@@ -135,18 +183,18 @@ Wer systematisch sein Versprechen senkt, hat dazu jedes Recht. Die Mechanik zeig
 - Ein **Selbst-Commitment-Werkzeug**
 - Eine **narrative Übersetzung** für Selbstreflexion
 - Ein **Diagnose-Spiel**, das zeigt, wer wie viel von sich kennt
-- Ein **Aufstieg-Mechanismus**: Erholung ist immer möglich
+- Ein **Aufstieg-Mechanismus**: Erholung ist immer möglich (außer als Eidbrecher)
 
 ### Was die Mechanik NICHT IST
 
-- **Kein Kontrollwerkzeug für den DM**
+- **Kein Kontrollwerkzeug für den GM**
 - **Keine moralische Bewertung von Personen**
 - **Kein Druck, mehr zu versprechen, als realistisch ist**
-- **Keine Strafe für echte Lebensumstände** (Pause-Status existiert genau dafür)
+- **Keine Strafe für echte Lebensumstände** (Pause und Rast existieren genau dafür)
 
 ---
 
-## DM: Wie wird der Schatten angesprochen
+## GM: Wie wird der Schatten angesprochen
 
 **Im Spiel** Beispiele:
 
@@ -156,11 +204,10 @@ Wer systematisch sein Versprechen senkt, hat dazu jedes Recht. Die Mechanik zeig
 
 > "Du gehst dem Pfad nach, aber dein Schatten geht voraus. Du siehst ihn manchmal, im falschen Winkel." → *Stufe 4*
 
-
 ---
 
 ## Verbundene Notizen
 
 - [[000_System]]
 - [[10_Charakterbogen_Vorlage]]
-- [[024_Volk_Hobbits]] *(Hobbits sind besonders ringresistent)*
+- [[024_Volk_Hobbits]] *(Hobbits sind besonders ringresistent — ihr Führerschaftsbonus wächst am stärksten)*

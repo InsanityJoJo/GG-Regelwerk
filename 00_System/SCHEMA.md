@@ -9,6 +9,12 @@ ein leerer Hinweis. Eine Datei = ein Akt = ein Schnappschuss (wird bei erneutem 
 > Dieses Dokument hält den **Vertrag** für Dataview-Konsumenten fest. Bei Schema-Änderungen
 > wird `schema_version` erhöht und dieses Dokument mitgepflegt.
 
+> **Changelog 2026-12-22** — an `commands/export.py` abgeglichen (`schema_version` weiter `1`):
+> Spielwoche Mo–So · `versprechen` um `minuten_pro_einheit`, `intensitaet_pro_einheit`,
+> `minuten_pro_woche` ergänzt · Quest-Status `failed` nur noch Altbestand ·
+> `wochen_auftrag_gerissen` = Quest „in Schwierigkeiten“ · Wochenstatus `Teilweise` nur noch
+> Altbestand/GM-Override.
+
 > **Changelog 2026-07-24** — an `akt-1-daten.md` abgeglichen. Achtung: `schema_version` blieb
 > `1`, obwohl Felder ergänzt/umbenannt wurden. Änderungen: Stat `beweglichkeit` → **`kontrolle`**
 > umbenannt · Quest-Feld **`anti_carry_share`** neu · Training-Feld **`hoehenmeter`** neu ·
@@ -28,7 +34,8 @@ ein leerer Hinweis. Eine Datei = ein Akt = ein Schnappschuss (wird bei erneutem 
 - **null** — Feld vorhanden, aber kein Wert.
 - `<stat>` — die drei Stats `kraft`, `ausdauer`, `kontrolle` (immer alle drei als Schlüssel präsent). **`kontrolle` ersetzt seit 2026-07 den früheren Schlüssel `beweglichkeit`** — Konsumenten müssen den neuen Key lesen.
 
-**Spielwoche:** Sonntag–Samstag; `week`/`start`/`woche` ist immer der **Sonntag** der Woche.
+**Spielwoche:** seit 2026-09-28 **Montag–Sonntag**; `week`/`start`/`woche` ist immer der
+**Montag** der Woche. Exporte von Akt 01 (vor der Umstellung erzeugt) tragen noch den Sonntag.
 
 **Zwei Punkt-Kennzahlen (bewusst getrennt — entspricht dem Live-Bot):**
 
@@ -96,15 +103,15 @@ Training; die laufende Woche zählt nicht.
 | `name` | str | — |
 | `start` | date | Quest-Start. |
 | `ende` | date \| null | Abschlussdatum; `null` solange `status == active`. |
-| `status` | str | `active` \| `closed` \| `failed` (Wochen-Auftrag gerissen). |
+| `status` | str | `active` \| `closed` \| `failed` (nur Altbestand — neue Quests scheitern nicht mehr, sie geraten „in Schwierigkeiten“). |
 | `req.<stat>` | int | Stat-Anforderung R (`0` = nicht gefordert). |
 | `min.<stat>` | int \| null | hartes Minimum (Bossfight) oder `null`. |
 | `weekly.<stat>` | int \| null | Wochen-Auftrag je Spieler oder `null`. |
-| `anti_carry_share` | num | Anti-Carry-Anteil der Quest (z. B. `0.5`) — begrenzt, wie viel Roh je Woche angerechnet wird. |
+| `anti_carry_share` | num | max. effektiver Anteil eines Spielers an R (z. B. `0.5`; Default 0.5). |
 | `fortschritt.<stat>` | num | angerechneter Gesamtfortschritt (Anti-Carry). |
 | `erfuellt.<stat>` | bool \| null | Stat erfüllt? `null` = nicht gefordert (R=0). |
 | `beitraege[]` | — | `{ player_id: int, stat: str, roh: num, angerechnet: num }` je Spieler/Stat. |
-| `wochen_auftrag_gerissen` | bool | nur vorhanden, wenn ein `weekly`-Auftrag gesetzt ist. |
+| `wochen_auftrag_gerissen` | bool | Quest „in Schwierigkeiten“ (eine volle Woche verfehlt, nicht vergeben); nur vorhanden, wenn ein `weekly`-Auftrag gesetzt ist. |
 
 ## `players[]` (**Player**)
 
@@ -115,7 +122,7 @@ Training; die laufende Woche zählt nicht.
 | `char` | str \| null | fester Heldenname (über Akte stabil) — **Match-Schlüssel für Charakterbögen**. |
 | `klasse` | str | Krieger \| Waldläufer \| Reiter \| Jäger. |
 | `volk` | str | Elben \| Menschen \| Zwerge \| Hobbits. |
-| `versprechen` | obj | `{ aktivitaet, ressource, bedeutung: str\|null, pro_woche: int }`. |
+| `versprechen` | obj | `{ aktivitaet, ressource, bedeutung: str\|null, pro_woche: int, minuten_pro_einheit: int, intensitaet_pro_einheit: num, minuten_pro_woche: int }` — `0` = Teil abgeschaltet; `minuten_pro_woche` ist Altweg (immer 0). |
 | `schatten.stufe` | int | 0–4. |
 | `schatten.name` | str | Klar · Erste Flüstern · Schatten naht · Im Bann · Eidbrecher. |
 | `schatten.eidbrecher` | bool | terminal, nicht erlösbar. |
@@ -146,7 +153,7 @@ Training; die laufende Woche zählt nicht.
 `{ start: date, status: str, schatten_vor: int, schatten_nach: int, streak: int,
    eidbrecher: bool, einheiten: int, roh: {<stat>: num}, extra: int }`
 
-- `status` — `Gehalten` \| `Teilweise` \| `Gebrochen` \| `Pause` (oder GM-Override).
+- `status` — `Gehalten` \| `Gebrochen` \| `Pause` (Rast und Wochen vor der Zählungs-Freigabe erscheinen als `Pause`). `Teilweise` nur in Akt 01 oder per GM-Override.
 - `schatten_vor` / `_nach` — Stand zu Wochenbeginn / -ende (für Eintrags-Faktoren zählt `_vor`).
 - `roh.<stat>` — Roh-Punkte der Woche je Stat. `extra` — Extra-Punkte der Woche.
 
@@ -155,10 +162,10 @@ Training; die laufende Woche zählt nicht.
 | Feld | Typ | Bedeutung |
 |---|---|---|
 | `date` | date | Trainingstag. |
-| `week` | date | Sonntag der Spielwoche. |
+| `week` | date | Montag der Spielwoche (Akt 01: Sonntag). |
 | `stat` | str | `kraft` \| `ausdauer` \| `kontrolle`. |
 | `dauer` | num | Minuten. |
-| `intensitaet` | num | 1.0–3.0 (Talk-Test/RIR aufgelöst). |
+| `intensitaet` | num | 1.0–3.0 (Talk-Test / RIR / Fokus aufgelöst, je Stat-Anteil). |
 | `class_match` | bool | passt zur Klasse (×1.5-Trigger, je nach Schatten). |
 | `volk_match` | bool | passt zum Volk (×1.2; Hobbits immer 1.0). |
 | `distanz_km` | num \| null | Distanz in km (Schwimmen wird in m eingegeben, in km gespeichert). |
@@ -183,7 +190,7 @@ Training; die laufende Woche zählt nicht.
    automatisch: bool, plan_schritte: str|null, plan_anpassung: str|null }`
 - `kind` — `heldentat` \| `legendentat`. `kategorie` — `A` (sportlich) \| `B` (persönlich) \| `C` (gemeinsam) \| `L` (Legendentat; früher `null`).
 - `status` — `open` \| `done`. `erreicht` — Abschlussdatum (GM via `/htcheck`).
-- `automatisch` — `true`, wenn die Tat automatisch erkannt/abgeschlossen wurde; dann sind `plan_schritte`/`plan_anpassung` i. d. R. `null`.
+- `automatisch` — `true` nur bei **alten** Distanz-Taten (bis 2026-07 automatisch vergeben, einmalig übernommen); neue Taten sind immer selbstgewählt. Bei `true` sind `plan_*` i. d. R. `null`.
 
 ### `players[].momente[]` (**Moment**)
 

@@ -1,7 +1,8 @@
 ---
 tags: [system, heldentaten, legendentaten, kampagne]
 typ: kernmechanik
-version: 1.0
+version: 1.1
+stand: 2026-12-22 (Akt 20)
 ---
 
 # Heldentaten und Legendentaten
@@ -19,7 +20,9 @@ Eine Heldentat ist eine sportliche oder persönliche Leistung, die ein Spieler s
 - **Real** — was der Mensch tatsächlich erreicht hat
 - **Narrativ** — wie diese Errungenschaft in die Spielwelt übersetzt wird
 
-Jeder Spieler kann **bis zu drei Heldentaten pro Akt** definieren. Ein Spieler kann mehrere Ziele gleichzeitig verfolgen — z.B. abnehmen, kräftiger werden und beweglicher werden — und diese alle als parallele Heldentaten festhalten.
+Ein Spieler kann **mehrere Heldentaten parallel** verfolgen — z.B. abnehmen, kräftiger werden und beweglicher werden — und alle als eigene Heldentaten festhalten.
+
+**Im Bot:** `/heldentat` (Kategorie wählen, Beschreibung + Plan), `/plan` (Plan einer offenen Tat fortschreiben), `/legendentat` (einmal pro Kampagne). Erreicht ist eine Tat erst, wenn der GM sie mit `/htcheck` bestätigt. Eine große Strecke gibt einen Distanz-Bonus auf die Punkte, löst aber **keine** Tat aus — Taten sind immer selbstgewählt. Alte, bis Juli 2026 automatisch vergebene Strecken-Taten bleiben als „(automatisch)“ erhalten.
 
 Heldentaten kommen in drei Kategorien.
 
@@ -117,7 +120,7 @@ Eine Veränderung, die für den Spieler Bedeutung hat — auch wenn ein anderer 
 
 ## Kategorie C — Gemeinsame Heldentat
 
-Eine reale Aktivität, die mindestens zwei Spieler der Gruppe zusammen durchführen. Jeder Beteiligte schwitzt. Wenn nur zwei mitmachen, zählt sie für diese zwei.
+Eine reale Aktivität, die mindestens zwei Spieler der Gruppe zusammen durchführen. Jeder Beteiligte schwitzt. Jeder Beteiligte trägt sie selbst als seine Tat ein; der GM bestätigt sie bei jedem.
 
 ### Beispiele
 
@@ -159,7 +162,7 @@ Meilensteine: Schritt 1 erreicht nach 4 Wochen, Schritt 3 nach 8 Wochen.
 
 ### Warum der Plan wichtig ist
 
-Pläne machen Heldentaten von Fantasien zu Vorhaben. Sie erlauben dem DM, in Sessions konkret zu fragen — *"Bei welchem Schritt bist du?"* — und die Story darauf zu beziehen. Sie erlauben dem Spieler, Fortschritt zu sehen, auch wenn das Endziel noch fern ist.
+Pläne machen Heldentaten von Fantasien zu Vorhaben. Sie erlauben dem GM, in Sessions konkret zu fragen — *"Bei welchem Schritt bist du?"* — und die Story darauf zu beziehen. Sie erlauben dem Spieler, Fortschritt zu sehen, auch wenn das Endziel noch fern ist.
 
 In der narrativen Übersetzung wird der Plan zu einer Heldenreise im Kleinen. Wer am Wirbelwind-Move arbeitet, übt im Spiel die Wirbelnde Klinge. Bei Schritt 2 wird er als jemand erkannt, der die Bewegung kennt. Bei Schritt 4 verteidigt er erstmals eine Brücke damit. Bei Schritt 5 wird er zum Meister dieser Technik.
 
@@ -167,7 +170,7 @@ In der narrativen Übersetzung wird der Plan zu einer Heldenreise im Kleinen. We
 
 ## Was eine Legendentat ist
 
-Eine Legendentat ist eine außergewöhnliche, herausragende Leistung. Jeder Spieler hat während der gesamten Kampagne nur eine.
+Eine Legendentat ist eine außergewöhnliche, herausragende Leistung. Jeder Spieler hat während der gesamten Kampagne nur eine (`/legendentat`, ohne Kategorie). Für den Levelaufstieg zählt sie wie eine Heldentat; wann sie in der Geschichte ihren Platz findet, entscheidet der GM.
 
 Eine Legendentat hat drei Merkmale:
 
@@ -220,10 +223,6 @@ Eine Legendentat hat drei Merkmale:
 - Erste Inliner-Marathon-Teilnahme
 - Eine bedeutende Langstrecke (z.B. Bodenseerunde)
 
-### Gemeinsame Legendentat
-
-Wenn die ganze Gruppe oder ein großer Teil davon eine außergewöhnliche Aktivität gemeinsam durchzieht — eine Mehrtages-Wanderung, ein gemeinsames Sportevent, eine Charity-Aktion mit echter Anstrengung — entsteht eine Gruppen-Legendentat. Sie erzeugt einen Höhepunkt für alle Beteiligten.
-
 ### Die ehrlichste Definition
 
 Eine Legendentat ist etwas, das du am Tag danach jemandem erzählen würdest, ohne den Kontext erklären zu müssen.
@@ -234,9 +233,9 @@ Eine Legendentat ist etwas, das du am Tag danach jemandem erzählen würdest, oh
 
 Nicht jede Heldentat wird im geplanten Akt erreicht. Das ist normal — und es ist eine Gelegenheit, nicht ein Versagen.
 
-Wenn ein Spieler seine Heldentat verfehlt, schaut der DM gemeinsam mit dem Spieler auf folgende Punkte:
+Wenn ein Spieler seine Heldentat verfehlt, schaut der GM gemeinsam mit dem Spieler auf folgende Punkte:
 
-### Reflexionsfragen für den DM
+### Reflexionsfragen für den GM
 
 - **Bei welchem Schritt im Plan ist der Spieler stehen geblieben?**
 - **War der Schritt zu groß?** Hätte er in kleinere Teilziele zerlegt werden müssen?
@@ -262,6 +261,6 @@ Ein Spieler, der seinen Eid hält, aber seine Heldentat verfehlt, steigt nicht a
 ## Zurück zu
 
 - [[000_System]]
-- [[15_Klassen_Völker_Levelaufstieg]]
+- [[010_Klassen_Völker_Levelaufstieg]]
 - [[16_Charakterbogen_Vorlage]]
 - [[08_Rat_von_Elrond]]
