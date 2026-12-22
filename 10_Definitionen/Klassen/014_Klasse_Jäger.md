@@ -3,7 +3,7 @@ tags:
   - klasse
   - kampagne
 typ: klasse
-primär: Beweglichkeit
+primär: Kontrolle
 sekundär: Kraft, Ausdauer
 ---
 # Jäger
@@ -47,7 +47,7 @@ Passende Aktivitäten:
 ## Wann diese Klasse?
 
 Für alle, die nicht auf reine Ausdauer oder Kraft trainieren. Für Fokus auf
-Beweglichkeit, Körperkontrolle, Präzision, Akrobatik, Bogenschießen und Sport mit Hund.
+Kontrolle, Körperkontrolle, Präzision, Akrobatik, Bogenschießen und Sport mit Hund.
 
 > **Und dein Umstand?** Yoga-Kurs oder Tanzkurs mit Gruppe → **Mensch**. Training aus
 > dem eigenen Körpergewicht (Turnen, Handstand) → **Elb**. Tägliche Mobility-Einheit,

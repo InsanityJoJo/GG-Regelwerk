@@ -4,7 +4,7 @@ tags:
   - kampagne
 typ: klasse
 primär: Ausdauer
-sekundär: Beweglichkeit, Kraft
+sekundär: Kontrolle, Kraft
 ---
 
 # Waldläufer
@@ -40,55 +40,9 @@ Passende Aktivitäten:
 
 ## Distanz-Bonus
 
-Der Distanz-Bonus belohnt längere Strecken. *(Maßgeblich ist [[000_System]] — diese
-Tabellen sind die Kopie zum Nachschlagen.)*
-
-**Rennen** (km) — die feinste Leiter, Meilenstein um Meilenstein:
-
-| ab | Faktor | Auszeichnung |
-|---|---|---|
-| 3 | 1.1 | |
-| 5 | 1.2 | |
-| 10 | 1.3 | |
-| 15 | 1.4 | |
-| 21 | 1.5 | **Heldentat** (Halbmarathon) |
-| 25 | 1.6 | |
-| 30 | 1.7 | |
-| 35 | 1.8 | |
-| 40 | 1.9 | |
-| 42 | 2.0 | **Legendentat** (Marathon) |
-
-**Wandern** (auf effektive km = Strecke + Höhenmeter ÷ 100):
-
-| ab (eff.) | Faktor | Auszeichnung |
-|---|---|---|
-| 12 | 1.2 | |
-| 25 | 1.5 | **Heldentat** |
-| 32 | 1.8 | |
-| 45 | 2.0 | **Legendentat** |
-
-**Gehen** (flach, km) — gedeckelt, **keine** Heldentat, nicht mit Schritten doppeln:
-ab 6 km ×1.1, ab 12 km ×1.2.
-
-## Spezialregel: Pfadfinder
-
-**Pro vollendete 5-km-Marke ab km 10** erhält der Waldläufer **+15 Bonus-Punkte**
-zusätzlich zum Distanz-Bonus (gilt für Läufe).
-
-> *Beispiel Halbmarathon (21 km), 120 Min, RPE mittel (1.5):*
-> Basis: `120 × 1.5 × 1.5 (Klasse) × 1.5 (Distanz) = 405`
-> Pfadfinder-Bonus: km 10, 15, 20 = 3 × 15 = **+45**
-> **Gesamt: 450 Ausdauer-Punkte + Heldentat-Trigger**
-
-> *Beispiel Marathon (42 km), 240 Min, RPE hart (2.0):*
-> Basis: `240 × 2.0 × 1.5 × 2.0 = 1.440`
-> Pfadfinder-Bonus: km 10, 15, 20, 25, 30, 35, 40 = 7 × 15 = **+105**
-> **Gesamt: 1.545 Ausdauer-Punkte + Legendentat-Trigger**
-
-## Zweites Frühstück (opt-in)
-
-**Bedingung:** Hydration (2.5+ L Wasser pro Tag).
-**Bonus:** +5 freier Stat-Punkt pro erfülltem Tag (max 35/Woche).
+Längere Strecken bringen einen Distanz-Bonus (Rennen, Wandern, Gehen). Die Tabellen stehen
+im Grundregelwerk (Kapitel „Ausdauer“) und kommen direkt aus dem Bot. Eine Strecke löst
+**keine** Heldentat aus — Heldentaten wählst du selbst.
 
 ## Wann diese Klasse?
 

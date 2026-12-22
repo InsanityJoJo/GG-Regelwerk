@@ -4,7 +4,7 @@ tags:
   - kampagne
 typ: klasse
 primär: Ausdauer
-sekundär: Kraft, Beweglichkeit
+sekundär: Kraft, Kontrolle
 ---
 
 # Reiter von Rohan
@@ -45,31 +45,10 @@ Passende Aktivitäten:
 
 ## Distanz-Bonus (auf effektive Kilometer)
 
-Jede Disziplin wird auf ein **Lauf-Äquivalent** umgerechnet. *(Maßgeblich ist
-[[000_System]] — diese Tabelle ist die Kopie zum Nachschlagen.)*
-
-**Formel:** `eff. km = Strecke ÷ Divisor + Höhenmeter ÷ 100`
-
-- Strecken-Divisor: **Rad ÷ 2 · Inliner ÷ 2 · E-Bike ÷ 3**
-- **Höhenmeter ÷ 100** kommen oben drauf — genau wie beim Wandern. 300 Hm = +3 eff. km.
-- Schwimmen läuft über die eigene Meter-Tabelle (siehe [[000_System]]).
-
-| ab (eff. km) | Faktor | Auszeichnung |
-|---|---|---|
-| 10 | 1.2 | |
-| 15 | 1.5 | **Heldentat** |
-| 21 | 1.8 | |
-| 40 | 2.0 | **Legendentat** |
-
-**Real umgerechnet** (ohne Höhenmeter), die Auszeichnungs-Schwellen:
-
-| | Heldentat (×1.5) | Legendentat (×2.0) |
-|---|---|---|
-| Rad / Inliner | ab 30 km | ab 80 km |
-| E-Bike | ab 45 km | — (**keine** Legendentat) |
-
-Beim E-Bike gelten also **dreifache** Strecken-Schwellen, und Legendentaten sind nicht
-möglich.
+Jede Disziplin wird auf ein **Lauf-Äquivalent** umgerechnet:
+`eff. km = Strecke ÷ Divisor + Höhenmeter ÷ 100` (Rad und Inliner ÷ 2, E-Bike ÷ 3;
+Schwimmen hat eine eigene Meter-Tabelle). Die Tabellen stehen im Grundregelwerk (Kapitel
+„Ausdauer“) und kommen direkt aus dem Bot. Eine Strecke löst **keine** Heldentat aus.
 
 ## Höhenmeter — Berg zählt
 
@@ -89,12 +68,6 @@ effektive Distanz (÷ 100), und die Bergtour löst zusätzlich den **Zwerg-Bonus
 > zählen die Höhenmeter voll (bewusst großzügig). Falls sich das als zu stark erweist,
 > lassen sich die E-Bike-Höhenmeter später halbieren — die restliche Mechanik bleibt
 > gleich.
-
-## Zweites Frühstück (opt-in)
-
-**Bedingung:** Carb-Loading vor langer Tour (volle Kohlenhydrat-Mahlzeit 1–2 Std vor
-einer Aktivität > 60 Min).
-**Bonus:** +5 freier Stat-Punkt pro erfülltem Tag (max 35/Woche).
 
 ## Wann diese Klasse?
 

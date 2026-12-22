@@ -34,7 +34,7 @@ auftauchen, den Bonus gibt aber der *Modus, aus dem die Leistung wirklich kam*.
 > gymnastiklastigen nicht. Das ist der ehrliche Preis des Generalisten, kein Bug.
 >
 > Der ×1.5 gilt für die **ganze** Einheit. Die Stat-Verteilung
-> (Kraft/Ausdauer/Beweglichkeit) läuft davon **unabhängig** weiter: Ein Krieger im
+> (Kraft/Ausdauer/Kontrolle) läuft davon **unabhängig** weiter: Ein Krieger im
 > Kampfsport bekommt seinen Klassen-Bonus auf *alle* Minuten, egal in welchen Stat
 > sie fließen.
 
@@ -175,12 +175,12 @@ Bei Streak-Bruch (Woche ohne Sport-Einheit, außer Pause) beginnt der Bonus wied
 Alle drei müssen erfüllt sein:
 
 1. **Akt abgeschlossen**
-2. **Eine Heldentat im Akt erreicht** (Kategorie A, B oder C)
+2. **Eine Heldentat im Akt erreicht** (Kategorie A, B oder C) oder die Legendentat
 3. **Schatten des Rings auf 0** (Klar-Status zum Akt-Abschluss, kein Eidbrecher)
 
 ### Belohnung
 - **+0.1 permanenter Multiplikator** auf eine frei wählbare Stat-Kategorie
-  (Stärke / Ausdauer / Beweglichkeit)
+  (Kraft / Ausdauer / Kontrolle)
 - **Ruf eilt voraus** — der Charakter wird in der Spielwelt zunehmend bekannt
 
 ### Ruf-Stufen

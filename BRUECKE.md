@@ -54,6 +54,7 @@ von Hand gepflegt, sondern von `bilbot/tools/regelwerk_tabellen.py` aus dem Code
 | VS-03 | Welche Einheit zählt | `calc.py:qualifiziert`, `db.py:session_intensities`, `db.py:qualified_units_in_week` | `test_promise_session.py` |
 | VS-04 | Wofür du trainierst | `commands/rat.py`, `group_dashboard.py:render_player_card` | `test_group_dashboard.py` |
 | VS-05 | Was Bilbot dazu meldet | `promise_notice.py`, `scheduler.py`, `db.py:wochen_urteil` | `test_promise_notice.py` |
+| VS-06 | Ein Werkzeug für dich, keine Kontrolle | — (Grundsatz) | — |
 
 ## 4 · Training und Punkte
 
@@ -140,6 +141,8 @@ von Hand gepflegt, sondern von `bilbot/tools/regelwerk_tabellen.py` aus dem Code
 | HT-02 | Die Legendentat | `db.py:player_has_legendentat`, `commands/heldentat.py` | — |
 | HT-03 | Der GM bestätigt | `commands/heldentat.py` | — |
 | HT-04 | Alte Strecken-Taten bleiben | `db.py:_migrate_distance_feats`, `db.py:player_has_legendentat` | `test_distance_feat_migration.py` |
+| HT-05 | Ohne Plan ist es ein Wunsch | `commands/heldentat.py` | — |
+| HT-06 | Verfehlt ist nicht gebrochen | — (GM) | — |
 | LV-01 | Drei Bedingungen | `db.py:levelup_eligibility`, `db.py:heldentat_reached_in_act` | — |
 | LV-02 | Die Belohnung | `calc.py:level_faktor` | `test_calc.py` |
 | LV-03 | Den Aufstieg einlösen | `commands/levelup.py` | — |

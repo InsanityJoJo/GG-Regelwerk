@@ -44,6 +44,14 @@ von dem, was dich stark macht:
 
 <!-- tabelle:schattenstufen END -->
 
+Wie es sich anfühlt:
+
+- **Klar** — Du gehst leicht. Dein Wort ist gehalten.
+- **Erste Flüstern** — Der Ring beginnt zu flüstern. Eine Nacht voll unruhiger Träume.
+- **Schatten naht** — Du schläfst schlecht. Die anderen merken, dass du langsamer wirst.
+- **Im Bann** — Du trägst den Ring spürbar. Die anderen schauen dich an und sagen nichts.
+- **Eidbrecher** — Dein Schatten geht dir voraus.
+
 Auf *Im Bann* ist eine Aktivität, die **nicht** zu deiner Klasse passt, mehr wert als eine
 passende. Das ist gewollt: wer im Bann steht, trägt wenig zur Quest bei.
 

@@ -6,21 +6,55 @@
 
 ### Heldentaten wählst du selbst `HT-01`
 
-Eine **Heldentat** ist ein Ziel, das du dir selbst setzt. Mit `/heldentat` legst du sie
-fest, in einer von drei Arten:
+Eine **Heldentat** ist ein Ziel, das du heute noch nicht schaffst, aber in einem Akt
+realistisch erreichen kannst. Mit `/heldentat` legst du sie fest, in einer von drei Arten.
+Du kannst mehrere Taten parallel verfolgen.
 
-- **A — sportlich messbar**: der erste 10-km-Lauf, 20 Klimmzüge, 1000 m am Stück schwimmen.
-- **B — persönlich bedeutsam**: etwas, das *dir* viel bedeutet, auch wenn es niemand misst.
-- **C — gemeinsam**: mit mindestens einem anderen Gefährten zusammen.
+- **A — sportlich messbar.** Eine Leistung, die jeder nachprüfen kann: die ersten 10 km am
+  Stück, ein Halbmarathon, der erste saubere Klimmzug, Körpergewicht im Bankdrücken, der
+  erste Muscle-Up, 30 Sekunden freier Handstand, 100 km am Stück auf dem Rad, 1000 m am Stück
+  schwimmen, die nächste Gurtprüfung, Spagat beidseitig.
+- **B — persönlich bedeutsam.** Eine Veränderung, die *dir* viel bedeutet, auch wenn sie
+  niemand misst: einen Tanzschritt beherrschen, 30 Tage täglich 20 Minuten Mobility,
+  Training am Morgen als Gewohnheit, ein Zielgewicht, schmerzfrei in eine Bewegung kommen,
+  zum ersten Mal allein joggen gehen, nach langer Pause wieder anfangen, eine neue Sportart
+  sechs Wochen ernsthaft ausprobieren.
+- **C — gemeinsam.** Eine echte Anstrengung mit mindestens einem anderen Gefährten, bei der
+  jeder schwitzt: ein Volks- oder Hindernislauf, Bouldern, eine harte Wandertour, eine
+  Mehrtagestour. Jeder Beteiligte trägt sie selbst als seine Tat ein.
 
-Zu jeder Tat gehört ein **Plan**: die Schritte und Meilensteine dorthin, und was du an
-Training und Lebensweise dafür änderst. Mit `/plan` schreibst du ihn fort, solange die Tat
-offen ist.
+### Ohne Plan ist es ein Wunsch `HT-05`
+
+Zu jeder Tat gehört ein **Plan**. Er macht aus dem Wunsch ein Vorhaben, zeigt dir
+Fortschritt, auch wenn das Ziel noch fern ist, und gibt dem GM Stoff für die Geschichte. Ein
+guter Plan enthält:
+
+- **Schritte** — was ist der erste, zweite, dritte Schritt?
+- **Meilensteine** — woran misst du Zwischenfortschritt, und bis wann?
+- **Trainingsanpassung** — welche Einheiten, wie oft?
+- **Lebensweise** — was ändert sich außerhalb des Trainings (Schlaf, Essen, Zeitplan)?
+- **Stand** — bei welchem Schritt bist du gerade?
+
+*Beispiel: Erster Muscle-Up.* (1) 10 saubere Klimmzüge, (2) 5 explosive Klimmzüge bis zur
+Brust, (3) 3 negative Muscle-Ups, (4) ein Muscle-Up mit Band, (5) der erste freie. Dafür
+dreimal pro Woche 20 Minuten Klimmzug-Arbeit; Schritt 1 nach vier, Schritt 3 nach acht
+Wochen.
+
+Mit `/plan` schreibst du den Plan fort, solange die Tat offen ist — am besten regelmäßig.
 
 ### Die Legendentat `HT-02`
 
-Eine **Legendentat** ist ein großes, persönliches Lebensziel — der schwarze Gürtel, der
-Marathon, die Alpenüberquerung. Jeder hat **eine pro Kampagne** (`/legendentat`). Für den
+Eine **Legendentat** ist eine außergewöhnliche Leistung. Jeder hat **eine pro Kampagne**
+(`/legendentat`). Sie hat drei Merkmale:
+
+1. **Lange Vorbereitung** — Monate, nicht Wochen.
+2. **Du setzt dich aus** — Wettkampf, Prüfung, Vorführung.
+3. **Ein Fremder versteht sie** — erzählst du sie im Café, nickt man: *„Wow.“*
+
+Beispiele: Marathon oder Ultramarathon, die erste Powerlifting- oder Strongman-Teilnahme, der
+schwarze Gürtel oder ein offizieller Kampf, Planche oder Human Flag, eine
+Yogalehrer-Ausbildung, ein Radmarathon oder ein großer Alpenpass, eine Seequerung, der erste
+Triathlon. Für den
 Aufstieg zählt sie wie eine Heldentat; wann sie ihren Platz in der Geschichte findet,
 entscheidet der GM.
 
@@ -34,6 +68,14 @@ erreicht. Sie erscheint auf deiner Karte im Helden-Dashboard.
 Früher vergab Bilbot Heldentaten automatisch für lange Strecken. Diese Taten bleiben euch
 als „(automatisch)“ erhalten. Eine alte automatische Legendentat verbraucht **nicht** dein
 Recht auf eine selbstgewählte.
+
+### Verfehlt ist nicht gebrochen `HT-06`
+
+Nicht jede Tat gelingt im geplanten Akt. Das ist kein Eidbruch — dein Versprechen gilt dem
+wöchentlichen Training, nicht dem Endziel. Wer sein Wort hält und die Tat verfehlt, steigt
+nicht auf, steht aber auch nicht im Schatten. Mit dem GM schaust du, wo es hing, und nimmst
+die Tat in den nächsten Akt mit: unverändert, kleiner geschnitten, ausgetauscht oder mit
+überarbeitetem Plan.
 
 ## Aufstieg
 

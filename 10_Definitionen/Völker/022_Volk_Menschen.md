@@ -55,7 +55,6 @@ Er ist das flexibelste Volk der Kampagne:
 > zusammen tut — er belohnt exakt das, was ihr ohnehin gerne macht.
 
 
-Die Frage: Wird die Aktivität gemainsam durchgeführt?
 ## Wann dieses Volk?
 
 Wenn du eher mit anderen als allein trainierst. Wenn dich die Anwesenheit eines

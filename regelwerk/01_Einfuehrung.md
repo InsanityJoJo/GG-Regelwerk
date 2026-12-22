@@ -17,6 +17,13 @@ Drei Beteiligte machen das Spiel:
 - **Bilbot** — der Bot im Discord. Er nimmt eure Einheiten entgegen, rechnet alles aus und
   zeigt den Stand. Er erzählt nicht, er zählt.
 
+**Gemeinsam, nicht gegeneinander.** Niemand gewinnt gegen die anderen. Die Gemeinschaft
+besteht ihre Abenteuer zusammen oder gar nicht — und die Regeln sind mit Absicht so gebaut,
+dass auch der stärkste Einzelne ein Abenteuer nicht allein tragen kann (siehe
+[AC-01](#AC-01)). Verlangt wird keine Höchstleistung, sondern **Beständigkeit**: Woche für
+Woche das zu tun, was man versprochen hat. Eine schlechte Woche ist verzeihlich; Aufgeben
+hat Folgen.
+
 Dieses Regelwerk beschreibt, wie Bilbot rechnet. Alle Zahlentabellen darin werden direkt aus
 dem Programmcode erzeugt; was hier steht, ist also auch das, was passiert.
 
@@ -24,7 +31,16 @@ dem Programmcode erzeugt; was hier steht, ist also auch das, was passiert.
 
 ### Ein Akt besteht aus Abenteuern `GR-01`
 
-Die Kampagne ist in **Akte** gegliedert, jeder Akt in etwa **fünf Abenteuer** (Quests).
+Das Spiel hat drei Zeitebenen:
+
+- **Kampagne** — die ganze, lange Reise. Manches gibt es nur einmal pro Kampagne, etwa die
+  Legendentat ([HT-02](#HT-02)).
+- **Akt** — ein Kapitel der Kampagne aus etwa **fünf Abenteuern**. Zu Beginn wählst du Klasse,
+  Volk und Versprechen neu; am Ende steht der Aufstieg ([LV-01](#LV-01)).
+- **Abenteuer** (Quest) — die kleinste Einheit der Geschichte, mit Anforderungen an die
+  Gemeinschaft.
+
+
 Es läuft immer **genau ein Abenteuer** zur Zeit. Der GM startet es; es endet **von selbst**,
 sobald die Gemeinschaft seine Anforderungen erfüllt hat. Erst danach beginnt das nächste.
 Was ihr in einer Lücke zwischen zwei Abenteuern trainiert, geht nicht verloren — es wird dem

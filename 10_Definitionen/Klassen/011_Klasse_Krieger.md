@@ -4,7 +4,7 @@ tags:
   - kampagne
 typ: klasse
 primär: Kraft
-sekundär: Ausdauer, Beweglichkeit
+sekundär: Ausdauer, Kontrolle
 ---
 
 # Krieger
@@ -35,7 +35,7 @@ Passende Aktivitäten:
 
 > **Modus, nicht Stat.** Der ×1.5 gilt für die *ganze* Einheit, nicht nur für die
 > Kraft-Minuten. Ein Kampfsport-Training ist Krieger-Arbeit — auch die Ausdauer- und
-> Beweglichkeits-Anteile, in die es sich verteilt, laufen unter dem Krieger-Bonus.
+> Kontroll-Anteile, in die es sich verteilt, laufen unter dem Krieger-Bonus.
 
 > **Abgrenzung.** Reine Körperkontrolle ohne Widerstands-Reiz (Yoga, Bogenschießen)
 > ist **Jäger**, nicht Krieger. Bei gemischten Einheiten (z. B. CrossFit) zählt der
