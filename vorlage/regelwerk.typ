@@ -21,7 +21,7 @@
 #let ist-regel(h) = h.has("label") and str(h.label).match(regel-id) != none
 
 
-#set document(title: "Die Gefährten — Grundregelwerk", author: "Jo")
+#set document(title: "Die Gefährten: Grundregelwerk", author: "Jo")
 #set text(lang: "de", font: "Libertinus Serif", size: 10.5pt, fill: tinte)
 #set par(justify: true, leading: 0.68em, spacing: 1.05em)
 #set page(
@@ -76,9 +76,9 @@
   block(width: 100%)[
     #grid(columns: (1fr, auto), gutter: 0.6cm, align: (left + bottom, right + bottom),
       [
-        #text(font: "Cinzel", size: 11pt, fill: gold, tracking: 2pt)[Kapitel #counter(heading).display("1")]
+        #text(font: "Cinzel", size: 11pt, fill: gold, tracking: 2pt)[#if it.numbering != none [Kapitel #counter(heading).display("1")] else [Anhang]]
         #v(0.1cm)
-        #text(font: "Cinzel", size: 24pt, weight: "bold", it.body)
+        #par(justify: false, text(font: "Cinzel", size: 24pt, weight: "bold", hyphenate: false, it.body))
       ],
       image(wappen-schild, height: 2.2cm),
     )
@@ -117,7 +117,7 @@
 #show table: set text(size: 9.5pt)
 #show table.cell: set align(left)
 #show table.cell: set par(justify: false)
-#show figure.where(kind: table): set block(breakable: true)
+#show figure.where(kind: table): set block(breakable: false)
 #show figure: set block(above: 1em, below: 1.2em)
 #show figure.where(kind: image): set figure(supplement: "Abbildung")
 #show figure.caption: it => text(size: 9pt, style: "italic", fill: tinte.lighten(20%), it)
@@ -144,7 +144,7 @@
 // --- Anhang: Regel-Index -----------------------------------------------------------
 #heading(level: 1, numbering: none)[Regel-Index]
 Jede Regel trägt eine feste Kennung. Sie ändert sich nie, auch wenn sich Seitenzahlen
-verschieben — wer auf eine Regel verweist, nennt die Kennung.
+verschieben. Wer auf eine Regel verweist, nennt die Kennung.
 #v(0.4cm)
 #context {
   let regeln = query(heading).filter(ist-regel)

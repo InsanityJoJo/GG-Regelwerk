@@ -14,5 +14,19 @@ function Header(h)
   return h
 end
 
+-- Szenen mit den Beispielhelden: Ein Zitat, dessen erster Absatz nur aus **Am Lagerfeuer**
+-- besteht, wird im PDF zum eigenen Kasten (#lagerfeuer in pandoc-hilfen.typ). Auf GitHub
+-- bleibt es ein normales Zitat.
+function BlockQuote(q)
+  local kopf = q.content[1]
+  if kopf and kopf.t == "Para" and #kopf.content == 1 and kopf.content[1].t == "Strong"
+     and pandoc.utils.stringify(kopf) == "Am Lagerfeuer" then
+    local bloecke = pandoc.List({pandoc.RawBlock("typst", "#lagerfeuer[")})
+    for i = 2, #q.content do bloecke:insert(q.content[i]) end
+    bloecke:insert(pandoc.RawBlock("typst", "]"))
+    return bloecke
+  end
+end
+
 -- Links auf Regeln wie [SQ-03](#SQ-03) funktionieren damit in beiden Welten:
 -- im PDF als Sprung, auf GitHub zumindest als lesbare ID.

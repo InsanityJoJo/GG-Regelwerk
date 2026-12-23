@@ -7,34 +7,51 @@ zählen wie Rohpunkte für Charakter **und** Abenteuer (mit der Grenze aus [AC-0
 
 ### Schritte `EX-01`
 
-Du meldest die **Schrittzahl eines Tages** der laufenden Woche, so oft du willst — Bilbot
+Du meldest die **Schrittzahl eines Tages** der laufenden Woche, so oft du willst. Bilbot
 zählt die Meldungen eines Tages zusammen. Die Punkte richten sich nach der **Tagessumme**,
 nicht nach den einzelnen Meldungen: 10.000 und dann noch 5.000 Schritte zählen wie
 15.000 Schritte. Schritte zählen immer für **Ausdauer**.
 
-<!-- tabelle:schritte BEGIN · erzeugt aus bilbot (tools/regelwerk_tabellen.py) — nicht von Hand ändern -->
+<!-- tabelle:schritte BEGIN · erzeugt aus bilbot (tools/regelwerk_tabellen.py), nicht von Hand ändern -->
 
 | Schritte am Tag (Summe) | Punkte |
 |---|---|
 | unter 5.000 | 0 |
-| 5.000 – 7.499 | 10 |
-| 7.500 – 9.999 | 20 |
-| 10.000 – 14.999 | 35 |
+| 5.000 bis 7.499 | 10 |
+| 7.500 bis 9.999 | 20 |
+| 10.000 bis 14.999 | 35 |
 | ab 15.000 | 50 |
 
 <!-- tabelle:schritte END -->
 
+> **Am Lagerfeuer**
+>
+> **Hans Martin:** „Heute 10.000 Schritte auf dem Wochenmarkt! Gruß, Hans Martin“ Das sind
+> 35 Punkte.
+>
+> **Hans Martin:** „NACHTRAG: Ich hatte die Eier vergessen, noch einmal 5.000. Gruß, Hans
+> Martin“ Die Tagessumme ist jetzt 15.000 und 50 Punkte wert. Es kommen also 15 Punkte dazu.
+
 ### Zweites Frühstück `EX-02`
 
-Mit `/breakfast` legst du **ein persönliches Ernährungsziel** fest — und den Wert, dem es
+Mit `/breakfast` legst du **ein persönliches Ernährungsziel** fest und dazu den Wert, dem es
 gutgeschrieben wird. Das Ziel gilt über alle Akte und lässt sich jederzeit ändern. In
-`/extra` stellst du dann ein, an **wie vielen Tagen** der Woche du es geschafft hast; jeder
+`/extra` stellst du dann ein, an **wie vielen Tagen** der Woche du es geschafft hast. Jeder
 Tag bringt Punkte. Künftige Tage kannst du nicht vorab abhaken. Korrekturen nach unten sind
 möglich.
 
+> **Am Lagerfeuer**
+>
+> **Hans Martin** hat sich vorgenommen, zum zweiten Frühstück Obst statt Streuselkuchen zu
+> essen. Fünf Tage hat es diese Woche geklappt, das sind 25 Punkte auf Kontrolle.
+>
+> **X_X_Shadow_Sniper_X_x:** „zählt energy drink als obst? ist mango drin“
+>
+> Sein Ziel legt jeder selbst fest. Ehrlich sein muss er auch selbst.
+
 ### Obergrenzen je Woche `EX-03`
 
-<!-- tabelle:extras_caps BEGIN · erzeugt aus bilbot (tools/regelwerk_tabellen.py) — nicht von Hand ändern -->
+<!-- tabelle:extras_caps BEGIN · erzeugt aus bilbot (tools/regelwerk_tabellen.py), nicht von Hand ändern -->
 
 | Extra | Stat | Punkte | Obergrenze je Spielwoche |
 |---|---|---|---|

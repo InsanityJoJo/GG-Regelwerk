@@ -21,9 +21,9 @@ Dazu kann es ein **Mindestmaß** verlangen (etwa für einen Endkampf) und einen
 
 ### Das Abenteuer endet von selbst `QU-03`
 
-Sobald alle Anforderungen erfüllt sind, schließt Bilbot das Abenteuer automatisch — mit
+Sobald alle Anforderungen erfüllt sind, schließt Bilbot das Abenteuer automatisch, mit
 einer feierlichen Meldung. Es schließt **nicht**, solange ein Wochen-Auftrag in
-Schwierigkeiten ist ([WA-02](#WA-02)) oder eine Nebenquest unterwegs ist ([SQ-09](#SQ-09)).
+Schwierigkeiten ist ([WA-02](#WA-02)) oder eine Nebenquest unterwegs ist ([SQ-10](#SQ-10)).
 
 ### Nichts geht verloren `QU-04`
 
@@ -43,7 +43,7 @@ weniger, bis die Obergrenze erreicht ist:
 - darüber: zu einem Viertel, bis der Höchstanteil voll ist,
 - danach: nichts mehr für die Quest.
 
-<!-- tabelle:anti_carry BEGIN · erzeugt aus bilbot (tools/regelwerk_tabellen.py) — nicht von Hand ändern -->
+<!-- tabelle:anti_carry BEGIN · erzeugt aus bilbot (tools/regelwerk_tabellen.py), nicht von Hand ändern -->
 
 Beispiel: Anforderung R = 1000, Standard-Anteil 50% (höchstens 500 Punkte je Spieler).
 
@@ -59,19 +59,30 @@ Beispiel: Anforderung R = 1000, Standard-Anteil 50% (höchstens 500 Punkte je Sp
 
 <!-- tabelle:anti_carry END -->
 
-Mehr Training bringt dabei **nie weniger** — die Kurve steigt nur langsamer. Und für deinen
+Mehr Training bringt dabei **nie weniger**, die Kurve steigt nur langsamer. Und für deinen
 Helden zählt jeder Punkt ([PU-06](#PU-06)).
+
+> **Am Lagerfeuer**
+>
+> Das Tor von Moria verlangt 1000 Kraft. **Gloin** stemmt ganz allein 900 Rohpunkte.
+>
+> **Gloin:** „Fast fertig.“
+>
+> Nicht ganz. Für das Abenteuer zählen davon 500, und mehr geht für ihn nicht. Die andere
+> Hälfte müssen die Gefährten bringen.
+>
+> **Hans Martin:** „Ich habe noch zwei Hanteln im Keller, die blauen. Gruß, Hans Martin“
 
 ### Der Höchstanteil gehört zum Abenteuer `AC-02`
 
-Wie groß der Höchstanteil ist, legt der GM **je Abenteuer** fest — üblich sind 50 %, bei
+Wie groß der Höchstanteil ist, legt der GM **je Abenteuer** fest. Üblich sind 50 %, bei
 einer großen Runde auch weniger. Er bestimmt, wie viele Gefährten mindestens beitragen
 müssen: bei 50 % zwei, bei 25 % vier. Der Wert steht im Abenteuer-Dashboard.
 
 ### Wer zuletzt kommt `AC-03`
 
 Ein Wert ist voll, sobald seine Anforderung erreicht ist. Was danach noch hineinkommt, zählt
-nicht mehr für die Quest — wer zuletzt einträgt, geht leer aus (für die Quest, nicht für den
+nicht mehr für die Quest: Wer zuletzt einträgt, geht leer aus (für die Quest, nicht für den
 Helden).
 
 ## Wochen-Aufträge
@@ -79,16 +90,23 @@ Helden).
 ### Jeder muss jede Woche liefern `WA-01`
 
 Manche Abenteuer verlangen von **jedem einzelnen** Gefährten ein **wöchentliches
-Mindestmaß** in einem Wert — etwa: *Auf der Flucht vor den Schwarzen Reitern muss jeder jede
+Mindestmaß** in einem Wert, etwa: *Auf der Flucht vor den Schwarzen Reitern muss jeder jede
 Woche mindestens 200 Ausdauer-Punkte schaffen.* Es zählen Rohpunkte aus Training und
 Extras. Gewertet wird ab der ersten **vollen** Woche des Abenteuers.
+
+> **Am Lagerfeuer**
+>
+> **Hans Martin:** „200 Punkte Ausdauer? Ich mache doch GYMNASTIK! Gruß, Hans Martin“
+>
+> Kein Problem: Extras zählen mit. An sechs Tagen je 10.000 Schritte sind sechsmal 35, also
+> 210 Punkte. Die Schwarzen Reiter haben selten jemanden so gemütlich fliehen sehen.
 
 ### Schwierigkeiten statt Scheitern `WA-02`
 
 Reißt auch nur **einer** das Mindestmaß in einer abgeschlossenen Woche, gerät das Abenteuer
 in **Schwierigkeiten**: Bilbot meldet es einmal im Chat, und das Abenteuer kann nicht mehr
 abschließen. Es scheitert aber nicht. Der GM verarbeitet das in der Geschichte und löst die
-Schwierigkeit auf — verpasste Wochen sind damit vergeben, die Anforderung gilt weiter.
+Schwierigkeit auf: Verpasste Wochen sind damit vergeben, die Anforderung gilt weiter.
 
 ### Wer ausgenommen ist `WA-03`
 

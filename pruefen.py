@@ -8,7 +8,8 @@ Geprüft wird:
 2. Jede Kennung im Regelwerk steht in der BRUECKE.md und umgekehrt.
 3. Jeder Verweis [XX-nn](#XX-nn) im Regelwerk zeigt auf eine existierende Regel.
 4. Jede Tabellen-Markierung hat BEGIN und END und ist nicht leer.
-5. (mit --code) Jede in der Brücke genannte Datei existiert, jede Funktion/Konstante
+5. Stil: keine Gedankenstriche und keine Semikolons im Regelwerk.
+6. (mit --code) Jede in der Brücke genannte Datei existiert, jede Funktion/Konstante
    `datei.py:name` ist dort definiert.
 Exit-Code 1, sobald etwas nicht stimmt.
 """
@@ -25,6 +26,15 @@ REPO = Path(__file__).resolve().parent
 ID = r"[A-Z]{2,3}-\d{2}"
 
 
+def stilfehler(name: str, text: str) -> list[str]:
+    """Gedankenstriche und Semikolons, außer in HTML-Kommentaren und Entities (&nbsp;)."""
+    text = re.sub(r"<!--.*?-->", lambda m: "\n" * m.group().count("\n"), text, flags=re.S)
+    text = re.sub(r"&#?\w+;", " ", text)
+    return [f"{name}:{nr}: Gedankenstrich oder Semikolon: {zeile.strip()[:70]}"
+            for nr, zeile in enumerate(text.splitlines(), 1)
+            if re.search(r"[—–;]|\w - \w", zeile)]
+
+
 def regeln_im_regelwerk() -> tuple[Counter, set[str], list[str]]:
     ids: Counter = Counter()
     verweise: set[str] = set()
@@ -34,6 +44,7 @@ def regeln_im_regelwerk() -> tuple[Counter, set[str], list[str]]:
         for m in re.finditer(rf"^#+ .*`({ID})`\s*$", text, re.M):
             ids[m.group(1)] += 1
         verweise |= set(re.findall(rf"\]\(#({ID})\)", text))
+        fehler += stilfehler(pfad.name, text)
         anfang = re.findall(r"<!-- tabelle:([a-z0-9_]+) BEGIN", text)
         ende = re.findall(r"<!-- tabelle:([a-z0-9_]+) END", text)
         if anfang != ende:

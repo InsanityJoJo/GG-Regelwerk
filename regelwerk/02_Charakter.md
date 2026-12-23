@@ -1,7 +1,40 @@
 # Dein Held
 
-> Kein Held wird als solcher geboren. Er wird es Schritt für Schritt, Woche für Woche —
+> Kein Held wird als solcher geboren. Er wird es Schritt für Schritt, Woche für Woche,
 > und meistens dann, wenn er es selbst am wenigsten erwartet.
+
+## Einen Helden erschaffen
+
+Dein Held ist kein erfundener Übermensch. Er ist **du, übersetzt nach Mittelerde**. Bau ihn
+deshalb um den Sport herum, den du wirklich machst, nicht um den, den du gern machen würdest.
+In fünf Schritten ist er fertig:
+
+1. **Schau auf deine Woche.** Was trainierst du tatsächlich, wie oft und mit wem?
+2. **Wähle die Klasse** nach dem, woraus deine Leistung meistens kommt: Kraft, eigener
+   Schritt, ein Mittel wie das Rad oder Körperkontrolle ([CH-04](#CH-04)).
+3. **Wähle das Volk** nach den Umständen, unter denen du trainierst: gemeinsam, mit dem
+   eigenen Körper als Last, mit schwerer Last oder einfach beständig ([CH-06](#CH-06)).
+4. **Gib dein Versprechen ab.** Wie oft, wie lange und wie hart trainierst du jede Woche?
+   Das ist der wichtigste Schritt und bekommt ein eigenes Kapitel ([VS-02](#VS-02)).
+5. **Gib ihm einen Namen,** mit dem du am Lagerfeuer gerufen werden willst.
+
+Eingetragen wird das alles mit `/rat`, dem Rat von Elrond (Kapitel 3). Ein paar Sätze zur
+Herkunft deines Helden sind nicht nötig, aber willkommen: Der GM webt sie gern in die
+Geschichte ein.
+
+> **Am Lagerfeuer**
+>
+> **Gloin** hebt Eisen. Also Krieger. Das Eisen ist schwer und kommt von außen. Also Zwerg.
+> Er war nach einer halben Minute fertig.
+>
+> **Hans Martin** macht zweimal die Woche Gymnastik und fällt nie aus. Körperkontrolle heißt
+> Jäger, Beständigkeit heißt Hobbit. „Und es gibt ein ZWEITES Frühstück! Gruß, Hans Martin“
+>
+> **Rollender Donner** fährt Rennrad mit seinem Verein. Ein Rad trägt ihn, Freunde begleiten
+> ihn: Reiter und Mensch. „Der Donner rollt nie allein.“
+>
+> **X_X_Shadow_Sniper_X_x** läuft, also Waldläufer. Und das Volk? „elb. bester skin.“
+> Das wird er noch bereuen ([CH-16](#CH-16)).
 
 ## Name, Klasse und Volk
 
@@ -14,7 +47,7 @@ Kampagne, über alle Akte hinweg. Öffentlich zeigt Bilbot dich als „Heldennam
 ### Klasse und Volk wählst du je Akt `CH-02`
 
 **Klasse** und **Volk** wählst du zu Beginn **jedes Akts** neu beim Rat von Elrond. Du kannst
-bei deiner Wahl bleiben oder wechseln — etwa, wenn sich dein Training verändert hat.
+bei deiner Wahl bleiben oder wechseln, etwa wenn sich dein Training verändert hat.
 
 ### Zwei Achsen: Modus und Umstand `CH-08`
 
@@ -25,12 +58,12 @@ Klasse und Volk sind zwei **unabhängige** Fragen an dieselbe Einheit:
 - **Volk = dein Umstand.** *Unter welchen Bedingungen trainierst du?* Mit anderen, mit dem
   eigenen Körper als Last, mit äußerer Last oder einfach beständig.
 
-Weil beide Achsen unabhängig sind, ist **jede Kombination sinnvoll** — vom
+Weil beide Achsen unabhängig sind, ist **jede Kombination sinnvoll**: vom
 Waldläufer-Zwerg (Marsch mit schwerem Rucksack) über den Krieger-Menschen (Kampfsport im
 Verein) bis zum Jäger-Elben (Turnen).
 
 Beim Eintragen fragt Bilbot beides getrennt: „Passt die Einheit zu deiner Klasse?“ und
-„Passt sie zu deinem Volk?“. Du antwortest selbst — nach den Regeln dieses Kapitels und
+„Passt sie zu deinem Volk?“. Du antwortest selbst, nach den Regeln dieses Kapitels und
 ehrlich.
 
 ## Die drei Werte
@@ -39,41 +72,52 @@ ehrlich.
 
 Jede Einheit zahlt auf einen oder mehrere von drei Werten ein:
 
-- **Kraft** — Krafttraining, Kampfsport, alles, was gegen Widerstand arbeitet.
-- **Ausdauer** — Laufen, Radfahren, Schwimmen, Wandern, alles, was lange trägt.
-- **Kontrolle** — Yoga, Mobility, Balance, Tanz, Präzision. Abenteuer können ein Mindestmaß
+- **Kraft:** Krafttraining, Kampfsport, alles, was gegen Widerstand arbeitet.
+- **Ausdauer:** Laufen, Radfahren, Schwimmen, Wandern, alles, was lange trägt.
+- **Kontrolle:** Yoga, Mobility, Balance, Tanz, Präzision. Abenteuer können ein Mindestmaß
   davon verlangen.
 
 Auf welche Werte deine Einheit einzahlt, legst du beim Eintragen frei fest (siehe
-[PU-03](#PU-03)) — unabhängig von Klasse und Volk.
+[PU-03](#PU-03)). Klasse und Volk spielen dabei keine Rolle.
 
 ## Klassen
 
 ### Die vier Klassen `CH-04`
 
-Passt eine Einheit zu deiner Klasse, zählt sie **×1,5** — solange dich kein tiefer Schatten
+Passt eine Einheit zu deiner Klasse, zählt sie **×1,5**, solange dich kein tiefer Schatten
 bedrückt (siehe [SC-03](#SC-03)).
 
 | Klasse | Modus | Kernfrage |
 |---|---|---|
 | Krieger | aus der Kraft | Drücke, ziehe, hebe oder schlage ich gegen Widerstand oder Gegner? |
 | Waldläufer | aus der Ausdauer, zu Fuß | Trägt mich mein eigener Schritt über Distanz? |
-| Reiter | aus der Ausdauer, durch ein Mittel | Trägt mich ein Mittel — Rad, Wasser, Ski, Pferd — über Distanz? |
-| Jäger | aus der Kontrolle | Ist mein Körper das Instrument — Kontrolle und Präzision statt Last? |
+| Reiter | aus der Ausdauer, durch ein Mittel | Trägt mich ein Mittel (Rad, Wasser, Ski, Pferd) über Distanz? |
+| Jäger | aus der Kontrolle | Ist mein Körper das Instrument, mit Kontrolle und Präzision statt Last? |
 
 ### Der Modus entscheidet, nicht die Liste `CH-05`
 
 Die Aktivitätslisten unten sind **Beispiele**. Den Bonus gibt der **Modus, aus dem die
-Leistung wirklich kam** — dieselbe Aktivität kann deshalb bei verschiedenen Klassen
+Leistung wirklich kam**. Dieselbe Aktivität kann deshalb bei verschiedenen Klassen
 auftauchen.
 
-- **Der Bonus ist eng.** Ein Reiter, der läuft, bekommt **keinen** Bonus — Laufen ist das
+- **Der Bonus ist eng.** Ein Reiter, der läuft, bekommt **keinen** Bonus. Laufen ist das
   Gebiet der Waldläufer.
 - **Bei gemischten Einheiten zählt der dominante Modus.** Frag dich: *Woraus kam das hier
   hauptsächlich?* Ein Krieger im CrossFit passt an kraftlastigen Tagen, an
   gymnastiklastigen nicht. Das ist der ehrliche Preis der Vielseitigkeit.
 - **Der Bonus gilt für die ganze Einheit.** Ein Krieger im Kampfsport bekommt ×1,5 auf
-  *alle* Minuten — auch auf die, die er auf Ausdauer oder Kontrolle verteilt.
+  *alle* Minuten, auch auf die, die er auf Ausdauer oder Kontrolle verteilt.
+
+> **Am Lagerfeuer**
+>
+> **X_X_Shadow_Sniper_X_x:** „heute 40 km mit dem rad. waldläufer bonus safe“
+>
+> **Rollender Donner:** „Das Rad ist das Reich der Reiter. Zu Fuß jedoch, kleiner Bruder,
+> gehört der Wald dir.“
+>
+> **X_X_Shadow_Sniper_X_x:** „nerf reiter“
+>
+> Die Tour bringt trotzdem Punkte, nur eben ohne ×1,5.
 
 ### Krieger `CH-09`
 
@@ -81,17 +125,18 @@ auftauchen.
 > in der vordersten Reihe, wenn die Orks angreifen. *Vorbilder: Boromir, Aragorn als
 > Schwertkämpfer, Éomer ohne Pferd.*
 
-**Modus:** aus der Kraft — die Leistung kommt aus dem Überwinden von Widerstand, ob Hantel,
+**Modus:** aus der Kraft. Die Leistung kommt aus dem Überwinden von Widerstand, ob Hantel,
 eigener Körper oder Gegner.
 
 **Passt:**
 
-- Krafttraining mit Hanteln, Maschinen, Langhantel; Gewichtheben, Strongman
+- Krafttraining mit Hanteln, Maschinen, Langhantel
+- Gewichtheben, Strongman
 - Körpergewichtsübungen mit Kraftfokus (Klimmzüge, Liegestütze, Dips)
 - Kettlebell, schweres Heben und Tragen
 - Kampfsport jeder Art: Boxen, Kickboxen, Ringen, Judo, Karate, BJJ, MMA, Krav Maga
 
-**Passt nicht:** reine Körperkontrolle ohne Widerstand (Yoga, Bogenschießen) — das ist
+**Passt nicht:** reine Körperkontrolle ohne Widerstand (Yoga, Bogenschießen). Das ist
 **Jäger**.
 
 **Wann diese Klasse?** Wenn du regelmäßig Zugang zu Gym oder Gerät hast, gern schwere Sätze
@@ -100,10 +145,10 @@ machst oder im Kampfsport zu Hause bist.
 ### Waldläufer `CH-10`
 
 > Die Späher, die Schnellen, die Geduldigen. Sie überbrücken Distanzen, die andere für
-> unmöglich halten — und kommen immer noch zurück. *Vorbilder: Aragorn als Streicher,
+> unmöglich halten, und kommen immer noch zurück. *Vorbilder: Aragorn als Streicher,
 > die Dúnedain.*
 
-**Modus:** aus der Ausdauer, zu Fuß — Fuß trifft Boden, kein Mittel zwischen dir und dem Weg.
+**Modus:** aus der Ausdauer, zu Fuß. Fuß trifft Boden, kein Mittel zwischen dir und dem Weg.
 
 **Passt:**
 
@@ -124,7 +169,7 @@ Identität gehört.
 > Strecken zurück, für die Waldläufer Stunden bräuchten. *Vorbilder: Éomer, Théoden, die
 > Rohirrim.*
 
-**Modus:** aus der Ausdauer, durch ein Mittel — zwischen dir und der Fortbewegung liegt etwas:
+**Modus:** aus der Ausdauer, durch ein Mittel. Zwischen dir und der Fortbewegung liegt etwas:
 Rad, Wasser, Schnee, Pferd.
 
 **Passt:**
@@ -135,16 +180,16 @@ Rad, Wasser, Schnee, Pferd.
 - Skifahren, Langlauf, Snowboard
 - Reiten
 
-**Passt nicht:** Turmspringen, Freitauchen und Wettkampf-Trampolin sind **Jäger** — dort geht
+**Passt nicht:** Turmspringen, Freitauchen und Wettkampf-Trampolin sind **Jäger**, denn dort geht
 es um Körperkontrolle, nicht um Distanz. Der Ort „Wasser“ entscheidet nichts, der Modus schon.
 
 **Bergtouren richtig eintragen.** Bei einer Bergtour ist der Anstieg die Arbeit und die
-Abfahrt Erholung. Trag den **Anstieg** als Einheit mit seiner echten, hohen Intensität ein;
-die Abfahrt bleibt draußen. So wird die Anstrengung nicht kleingemittelt — und du bekommst
+Abfahrt Erholung. Trag den **Anstieg** als Einheit mit seiner echten, hohen Intensität ein,
+die Abfahrt bleibt draußen. So wird die Anstrengung nicht kleingemittelt, und du bekommst
 gerade wegen des ehrlichen Eintrags mehr Punkte. Höhenmeter zählen in die effektive Distanz
 (siehe [DI-02](#DI-02)).
 
-**Wann diese Klasse?** Wenn du gern fährst, schwimmst oder ein Mittel nutzt — für Weiten statt
+**Wann diese Klasse?** Wenn du gern fährst, schwimmst oder ein Mittel nutzt, für Weiten statt
 Schritte.
 
 ### Jäger `CH-12`
@@ -166,7 +211,7 @@ Schritte.
 - Sport mit Hunden
 
 **Passt nicht:** Ist der Reiz das Überwinden von Widerstand (schwere Hantel, Gegner), ist es
-**Krieger**; trägt dich ein Mittel über Distanz, ist es **Reiter**.
+**Krieger**. Trägt dich ein Mittel über Distanz, ist es **Reiter**.
 
 **Wann diese Klasse?** Wenn du weder auf reine Kraft noch auf reine Ausdauer trainierst,
 sondern auf Beweglichkeit, Körperkontrolle und Präzision.
@@ -174,22 +219,22 @@ sondern auf Beweglichkeit, Körperkontrolle und Präzision.
 ### Grenzfälle `CH-13`
 
 - **HIIT ist ein Format, keine Klasse.** HIIT-Sprints → Waldläufer, HIIT mit Kettlebell →
-  Krieger, HIIT mit Burpees → Jäger. Die darunterliegende Aktivität bestimmt die Klasse; der
+  Krieger, HIIT mit Burpees → Jäger. Die darunterliegende Aktivität bestimmt die Klasse, der
   HIIT-Faktor ([DI-04](#DI-04)) kommt obendrauf.
 - **Klettern und Bouldern** sind meist **Jäger** (Technik, Körperposition, Route lesen). Ein
-  sehr kraft- und griffbetonter Kletterer kann **Krieger** passen — der dominante Modus
+  sehr kraft- und griffbetonter Kletterer kann **Krieger** passen: Der dominante Modus
   entscheidet. Das Volk **Zwerg** passt ohnehin (der Weg nach oben).
 - **Bogenschießen und Wurfmesser** sind **Jäger**. Das Gewicht von Bogen oder Messer ist
-  Werkzeug, kein Trainingsreiz — also auch **kein** Last-Volk (weder Zwerg noch Elb).
+  Werkzeug, kein Trainingsreiz, also auch **kein** Last-Volk (weder Zwerg noch Elb).
 
 ## Völker
 
 ### Die vier Völker `CH-06`
 
-Passt eine Einheit zu deinem Volk, zählt sie **×1,2** — zusätzlich zum Klassen-Bonus
+Passt eine Einheit zu deinem Volk, zählt sie **×1,2**, zusätzlich zum Klassen-Bonus
 (×1,5 × ×1,2 = ×1,8). Völker sind **kein zweites Klassensystem**: Sie gleichen einen
 Lebensumstand aus, statt jede Sportart noch einmal einzufangen. Manche Aktivitäten trifft
-kein Volk — dann kommt der Bonus eben über den Umstand (mit anderen → Mensch) oder über die
+kein Volk. Dann kommt der Bonus eben über den Umstand (mit anderen → Mensch) oder über die
 Beständigkeit (Hobbit).
 
 | Volk | Umstand | Frage |
@@ -197,20 +242,31 @@ Beständigkeit (Hobbit).
 | Menschen | gemeinsam | Trainiere ich mit anderen zusammen? |
 | Elben | Last von innen | Ist mein eigener Körper der Widerstand? |
 | Zwerge | Last von außen und nach oben | Kommt die Last von außen oder geht es nach oben? |
-| Hobbits | Beständigkeit | Bin ich vor allem eins — beständig da? |
+| Hobbits | Beständigkeit | Bin ich vor allem eins: beständig da? |
 
 ### Block, nicht Alibi `CH-14`
 
-Der Volks-Bonus zählt, wenn der Umstand ein **echter Teil** der Einheit war — grob ein
+Der Volks-Bonus zählt, wenn der Umstand ein **echter Teil** der Einheit war: grob ein
 Drittel oder mehr, nicht ein einzelner Satz am Rand. Frag dich: *War das hier wirklich
 dabei?*
+
+> **Am Lagerfeuer**
+>
+> **Rollender Donner:** „An der Ampel traf der Donner einen alten Freund. Seite an Seite
+> rollten sie dahin.“
+>
+> **Gloin:** „Wie weit?“
+>
+> **Rollender Donner:** „Bis zur nächsten Ampel.“
+>
+> **Gloin:** „Kein Bonus.“
 
 ### Menschen `CH-15`
 
 > Ein einzelner Mensch mag schwach sein, doch im Bund mit anderen wird er unbesiegbar.
 > *Vorbilder: Aragorn, Boromir, Faramir, Théoden, Éowyn, Éomer.*
 
-Es zählt der **Kontext**, nicht die Sportart: Dieselbe Laufrunde passt mit einem Freund —
+Es zählt der **Kontext**, nicht die Sportart: Dieselbe Laufrunde passt mit einem Freund,
 allein nicht. Der Mensch passt deshalb zu **jeder** Klasse.
 
 **Passt:**
@@ -219,7 +275,8 @@ allein nicht. Der Mensch passt deshalb zu **jeder** Klasse.
 - gemeinsame Läufe oder Radtouren
 - Mannschaftssport (Fußball, Basketball, Handball, Volleyball, Hockey, Rugby)
 - Gruppenkurse (Spinning, Bootcamp, CrossFit-Klasse, Yoga mit Lehrer), Vereinstraining
-- Sport mit Partner, Eltern, Kindern oder Geschwistern; Team-Wettkämpfe
+- Sport mit Partner, Eltern, Kindern oder Geschwistern
+- Team-Wettkämpfe
 
 **Passt nicht:**
 
@@ -239,14 +296,24 @@ ist.
 - Turnen, Handstand, Bodenakrobatik
 - Yoga, Mobility, Pilates
 
-**Testfrage: Körper oder Fortbewegung?** Klimmzugstange, Ringe und Barren zählen — sie hängen
+**Testfrage: Körper oder Fortbewegung?** Klimmzugstange, Ringe und Barren zählen: Sie hängen
 dich nur auf, gestemmt wird *dein* Gewicht. Ein **Springseil zählt nicht**: Da bewegst du
 dich fort, dein Körper ist nicht die Last. Aus demselben Grund passt der Elb selten zu
-**Laufen** oder **Radfahren** — wer das hauptsächlich macht, ist als Mensch oder Hobbit
+**Laufen** oder **Radfahren**. Wer das hauptsächlich macht, ist als Mensch oder Hobbit
 meist besser aufgehoben.
 
 **Starke Kombinationen:** Elb-Jäger (Turnen, Handstand) und Elb-Krieger (Calisthenics mit
 Kraftfokus).
+
+> **Am Lagerfeuer**
+>
+> **X_X_Shadow_Sniper_X_x:** „warum krieg ich beim laufen kein ×1,2. bin ich elb oder nicht“
+>
+> Ist er. Aber beim Laufen bewegt er sich fort, sein Körper ist nicht die Last. An der
+> Klimmzugstange passt der Elb, dafür passt dort der Waldläufer nicht. Zusammen treffen sich
+> die beiden fast nie. Erlaubt ist die Kombination, günstig ist sie nicht.
+>
+> **X_X_Shadow_Sniper_X_x:** „ok nächsten akt wird umgeskillt“
 
 ### Zwerge `CH-17`
 
@@ -260,7 +327,8 @@ Der Gegenpol zum Elben: Die Last kommt **von außen**, oder es geht gegen die Sc
 
 - Gewichtstraining mit Hantel, Langhantel, Kettlebell, Sandsack
 - Rucking: Marsch oder Wanderung mit Gewichtsweste oder schwerem Rucksack
-- schwere Dinge tragen; Last ziehen (Anhänger, Lastenrad, Kind)
+- schwere Dinge tragen
+- Last ziehen (Anhänger, Lastenrad, Kind)
 
 **Nach oben:**
 
@@ -270,27 +338,50 @@ Der Gegenpol zum Elben: Die Last kommt **von außen**, oder es geht gegen die Sc
 - Bergtouren mit dem Rad (echte Höhenmeter)
 
 **Schwere körperliche Arbeit** zählt auch ohne Trainingsabsicht, wenn sie wirklich
-anstrengend **und** ausdauernd ist: Holz fällen, hacken und tragen; Bauarbeiten, Aushub,
-Umgraben, Steine setzen; Netze ziehen auf See; ein Umzug mit stundenlangem schwerem Heben.
+anstrengend **und** ausdauernd ist:
+
+- Holz fällen, hacken und tragen
+- Bauarbeiten, Aushub, Umgraben, Steine setzen
+- Netze ziehen auf See
+- ein Umzug mit stundenlangem schwerem Heben
 
 **Testfrage: Last oder Werkzeug?** Wäre die Übung mit *leichterer* Last trivial? Bei
-Bankdrücken oder Rucking ja — die Last ist der Reiz → Zwerg. Beim Bogenschießen nein → kein
+Bankdrücken oder Rucking ja: Die Last ist der Reiz, also Zwerg. Beim Bogenschießen nein, also kein
 Zwerg.
 
 **Passt nicht:** eine Maschine bedienen ohne echte Anstrengung, leichte Gartenarbeit,
 Büroarbeit, die einzelne Treppe statt Aufzug, **flaches** Radfahren ohne Höhenmeter oder
 gezogene Last.
 
+> **Am Lagerfeuer**
+>
+> **Gloin:** „Umzug bei Hans Martin. Vierter Stock. Waschmaschine. Drei Stunden.“
+>
+> Schweres Heben und Tragen passt zum Krieger, stundenlange Last von außen zum Zwerg. Beides
+> zusammen ergibt ×1,8.
+>
+> **Hans Martin:** „Nochmals HERZLICHEN Dank! Am Samstag kommt dann das Klavier. Gruß, Hans
+> Martin“
+
 ### Hobbits halten durch `CH-07`
 
 > Was sie nicht an Intensität haben, machen sie an Beständigkeit wett. Eine Runde um den
-> Hügel, ein paar Schritte mehr — jede Woche, ohne Ausfall. *Vorbilder: Frodo, Sam, Merry,
+> Hügel, ein paar Schritte mehr, jede Woche, ohne Ausfall. *Vorbilder: Frodo, Sam, Merry,
 > Pippin.*
 
 Hobbits bekommen **nie** den Volks-Bonus ×1,2. Sie belohnen keinen Umstand, sondern ein
-**Muster**: das Dranbleiben. Dafür wächst ihr **Führerschaftsbonus** schneller und höher —
+**Muster**: das Dranbleiben. Dafür wächst ihr **Führerschaftsbonus** schneller und höher,
 schon ab der ersten Woche am Stück, bis ×1,5 auf **alle** Aktivitäten (Tabelle bei
 [FU-01](#FU-01)). Wie jeder Führerschaftsbonus ruht er im Schatten ([FU-02](#FU-02)).
 
-Der Hobbit passt zu **jeder** Klasse — und zu allen, die sich eine Routine aufbauen wollen.
+Der Hobbit passt zu **jeder** Klasse und zu allen, die sich eine Routine aufbauen wollen.
 Wer regelmäßig trainiert, holt als Hobbit am Ende oft mehr heraus als jedes andere Volk.
+
+> **Am Lagerfeuer**
+>
+> **Hans Martin:** „Ich mache einfach jede Woche meine Gymnastik. Mehr ist da nicht. Gruß,
+> Hans Martin“
+>
+> **X_X_Shadow_Sniper_X_x:** „moment. der hat nach fünf wochen ×1,5 auf ALLES?“
+>
+> **Gloin:** „Er war halt da.“

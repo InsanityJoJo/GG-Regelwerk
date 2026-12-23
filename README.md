@@ -2,7 +2,8 @@
 
 Regeln für *Die Gefährten*, ein kollaboratives Fitness-Rollenspiel in Mittelerde.
 Reale Trainingseinheiten bringen Punkte, die Punkte tragen die Gemeinschaft durch ihre
-Abenteuer. Gerechnet wird vom Discord-Bot **Bilbot**; dieses Repo beschreibt, *wie*.
+Abenteuer. Dieses Repo erklärt das ganze Spiel: die Idee, das Erschaffen des Helden und alle
+Regeln. Gerechnet wird vom Discord-Bot **Bilbot**.
 
 **📖 Das PDF:** [`Grundregelwerk.pdf`](Grundregelwerk.pdf) hier im Repo (Version siehe
 `VERSION`), zusätzlich bei jedem Push frisch gebaut unter
@@ -48,6 +49,25 @@ Text gehört dem GM, Zahlen kommen aus dem Code.
 **Bilder** liegen in `bilder/` und werden relativ eingebunden: `![Karte](../bilder/karte.png)`.
 
 **Erzähltext** als Zitat (`> …`) erscheint im PDF als abgesetzter Kasten.
+
+## Stil und Beispielhelden
+
+**Keine Gedankenstriche, keine Semikolons** in `regelwerk/`. Stattdessen Doppelpunkt, Komma,
+Klammer oder ein neuer Satz. `pruefen.py` meldet Verstöße.
+
+Vier Beispielhelden erklären die Regeln in kurzen Szenen, meist nur einer oder zwei auf einmal.
+Eine Szene ist ein Zitat, dessen erster Absatz `**Am Lagerfeuer**` lautet, im PDF wird daraus
+ein eigener Kasten.
+
+| Held | Volk, Klasse | Versprechen | Ton |
+|---|---|---|---|
+| Gloin | Zwerg, Krieger | 3 × 60 min, 2,0 | wortkarg, trocken, Eisen |
+| X_X_Shadow_Sniper_X_x | Elb, Waldläufer | 6 × 60 min, 2,5 (viel zu viel) | Gamer-Slang, alles klein, überschätzt sich |
+| Hans Martin | Hobbit, Jäger | 2 × 45 min, 1,5 | Boomer: förmlich, einzelne Wörter GROSS, unterschreibt mit „Gruß, Hans Martin“ |
+| Rollender Donner | Mensch, Reiter | 3 × 90 min, 1,5 | pathetisch, spricht von sich als „der Donner“ |
+
+Punkte in den Szenen werden nicht geschätzt: Sie stammen aus
+`bilbot/tools/regelwerk_tabellen.py` (`BEISPIELE`), `bilbot/test_regelwerk.py` prüft sie.
 
 ## Lokal bauen
 

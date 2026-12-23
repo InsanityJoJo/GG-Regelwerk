@@ -1,24 +1,24 @@
 # Training und Punkte
 
 > Ein Schritt ist ein Schritt. Aber hundert Schritte im Regen, wenn man lieber im Bett
-> geblieben wäre — die zählen doppelt. Zumindest fühlt es sich so an.
+> geblieben wäre: Die zählen doppelt. Zumindest fühlt es sich so an.
 
 ## Was als Training zählt
 
 ### Die Sport-Einheit `PU-01`
 
 Mit `/training` trägst du eine **Sport-Einheit** ein. Sie muss **mindestens 10 Minuten**
-dauern und dich spürbar fordern. Bewegung darunter — der Weg zum Bäcker, ein kurzer
-Spaziergang — ist eine *Aktivität* und zählt über die Schritte (siehe [EX-01](#EX-01)).
+dauern und dich spürbar fordern. Bewegung darunter (der Weg zum Bäcker, ein kurzer
+Spaziergang) ist eine *Aktivität* und zählt über die Schritte (siehe [EX-01](#EX-01)).
 
 ### So läuft die Eingabe
 
-1. **Verteilung** — auf welche Werte zahlt die Einheit ein? (z. B. Kraft 2 · Ausdauer 1)
-2. **Intensität** — je Wert eine Frage (Kraft: Wiederholungen in Reserve, Ausdauer:
+1. **Verteilung:** auf welche Werte zahlt die Einheit ein? (z. B. Kraft 2 · Ausdauer 1)
+2. **Intensität:** je Wert eine Frage (Kraft: Wiederholungen in Reserve, Ausdauer:
    Talk-Test, Kontrolle: Konzentration).
-3. **Passt es zu Klasse und Volk?** — zwei Ja/Nein-Fragen für die ganze Einheit.
-4. **Disziplin** — bei Ausdauer-Anteil: Laufen, Rad, Schwimmen … (Kapitel 5).
-5. **Details** — Dauer, ggf. Strecke und Höhenmeter, und eine **Notiz** als kleines
+3. **Passt es zu Klasse und Volk?** zwei Ja/Nein-Fragen für die ganze Einheit.
+4. **Disziplin:** bei Ausdauer-Anteil: Laufen, Rad, Schwimmen … (Kapitel 5).
+5. **Details:** Dauer, ggf. Strecke und Höhenmeter, und eine **Notiz** als kleines
    Trainingstagebuch.
 
 ## Die Punkte
@@ -42,20 +42,55 @@ alle **miteinander multipliziert** werden:
 
 Die Reihenfolge spielt keine Rolle. Ein Faktor, der nicht zutrifft, ist ×1,0.
 
+### Vier Einheiten, vier Rechnungen
+
+So sieht die Formel in der Praxis aus. Alle vier Helden trainieren seit fünf Wochen ohne
+Lücke, niemand steht im Schatten:
+
+<!-- tabelle:beispiel_einheiten BEGIN · erzeugt aus bilbot (tools/regelwerk_tabellen.py), nicht von Hand ändern -->
+
+| Held | Einheit | Minuten und Faktoren | Punkte |
+|---|---|---|---|
+| **Gloin** | 60 min Krafttraining, RIR 2 | 60 min · Intensität&nbsp;×2,0 · Klasse&nbsp;×1,5 · Volk&nbsp;×1,2 · Führerschaft&nbsp;×1,15 | **248** |
+| **X_X_Shadow_Sniper_X_x** | 10 km Lauf in 50 min, nur einzelne Worte | 50 min · Intensität&nbsp;×2,5 · Klasse&nbsp;×1,5 · Führerschaft&nbsp;×1,15 · Distanz&nbsp;×1,3 · Tempo&nbsp;×1,27 | **355** |
+| **Hans Martin** | 45 min Yoga, Konzentration 1,5 | 45 min · Intensität&nbsp;×1,5 · Klasse&nbsp;×1,5 · Führerschaft&nbsp;×1,5 | **152** |
+| **Rollender Donner** | 40 km Rad mit 300 Höhenmetern im Verein, 100 min | 100 min · Intensität&nbsp;×1,5 · Klasse&nbsp;×1,5 · Volk&nbsp;×1,2 · Führerschaft&nbsp;×1,15 · Distanz&nbsp;×1,8 | **559** |
+
+<!-- tabelle:beispiel_einheiten END -->
+
+> **Am Lagerfeuer**
+>
+> **X_X_Shadow_Sniper_X_x:** „bin 10 km gerannt und der typ auf dem FAHRRAD kriegt mehr???“
+>
+> **Rollender Donner:** „Der Donner rollte doppelt so lange, kleiner Bruder. Und er rollte
+> nicht allein.“
+>
+> **Hans Martin:** „Ich finde meine Punkte sehr schön. Gruß, Hans Martin“
+
 ### Eine Einheit, mehrere Werte `PU-03`
 
 Eine Einheit kann auf mehrere Werte einzahlen. Die **Dauer wird im Verhältnis aufgeteilt**:
 Kraft 2 · Ausdauer 1 über 60 Minuten ergibt 40 Minuten Kraft und 20 Minuten Ausdauer. Jeder
-Anteil hat seine **eigene Intensität**; Strecke und Distanz-Bonus gehören zum
+Anteil hat seine **eigene Intensität**. Strecke und Distanz-Bonus gehören zum
 Ausdauer-Anteil. Klasse, Volk, Führerschaft und Schatten gelten für die ganze Einheit. Für
 Versprechen und Führerschaft bleibt es **eine** Einheit.
 
+> **Am Lagerfeuer**
+>
+> **Gloin** war beim Zirkeltraining. 60 Minuten, Kraft 2 und Ausdauer 1. Das sind 40 Minuten
+> Kraft mit Intensität 2,0 und 20 Minuten Ausdauer mit 1,5.
+>
+> Punkte gibt es für beide Anteile. Für sein Versprechen (Intensität 2,0) reicht es nicht:
+> Im Schnitt kommt die Einheit auf 1,83.
+>
+> **Gloin:** „Zu viel Gehopse. Zu wenig Eisen.“
+
 ### Intensität `PU-04`
 
-Die Intensität fragt Bilbot je Wert unterschiedlich ab — jeweils mit dem Maß, das man
+Die Intensität fragt Bilbot je Wert unterschiedlich ab, jeweils mit dem Maß, das man
 ehrlich beantworten kann:
 
-<!-- tabelle:intensitaet BEGIN · erzeugt aus bilbot (tools/regelwerk_tabellen.py) — nicht von Hand ändern -->
+<!-- tabelle:intensitaet BEGIN · erzeugt aus bilbot (tools/regelwerk_tabellen.py), nicht von Hand ändern -->
 
 | Faktor | Ausdauer: Talk-Test | Kraft: Reps in Reserve | Kontrolle: Konzentration & Spannung |
 |---|---|---|---|
@@ -74,15 +109,25 @@ Konzentration und Körperspannung war notwendig, um die Übung sauber auszuführ
 
 Fühlt sich eine Ausdauer-Einheit härter an, als der Talk-Test sagt, gilt der **Talk-Test**.
 Er ist das ehrlichere Maß, und er passt sich deiner Fitness an: Was für den einen locker ist,
-ist für die andere Schwerstarbeit — und beides wird gleich gewertet.
+ist für die andere Schwerstarbeit, und beides wird gleich gewertet.
+
+> **Am Lagerfeuer**
+>
+> **X_X_Shadow_Sniper_X_x:** „lauf war komplett am limit, trag 3,0 ein“
+>
+> **Hans Martin:** „Aber du hast uns doch die GANZE Zeit am Telefon von deinem neuen
+> Computer erzählt. Gruß, Hans Martin“
+>
+> Wer ganze Sätze spricht, ist höchstens bei ×1,5. Der Talk-Test gewinnt, auch gegen das
+> Ego.
 
 ### Rohpunkte und Abenteuer-Punkte `PU-06`
 
 Bilbot unterscheidet zwei Arten von Punkten:
 
-- **Rohpunkte** — alles, was du geleistet hast. Sie gehören **deinem Helden**: wer den
+- **Rohpunkte:** alles, was du geleistet hast. Sie gehören **deinem Helden**: wer den
   Marathon lief, bleibt der Held dieser Geschichte.
-- **Angerechnete Punkte** — der Teil davon, der das **Abenteuer** voranbringt. Hier greift
+- **Angerechnete Punkte:** der Teil davon, der das **Abenteuer** voranbringt. Hier greift
   die Grenze, damit niemand allein eine Quest trägt (siehe [AC-01](#AC-01)).
 
 Nach jeder Einheit siehst du beides: erzielte Punkte und davon angerechnet.
