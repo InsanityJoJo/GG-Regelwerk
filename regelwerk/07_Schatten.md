@@ -146,12 +146,12 @@ das **einmal pro Akt**. Einem Eidbrecher kann auch Sam nicht mehr helfen.
 
 > **Am Lagerfeuer**
 >
-> **Martina Müller:** „Lieber Shadow, ich habe da so einen Knopf gefunden und dir etwas
-> Schatten abgenommen. Kopf hoch! Live, Love, Lachen!“
+> **Margit Müller:** „Lieber Shadow, ich habe da so einen Knopf gefunden und dir etwas
+> Schatten abgenommen. Kopf hoch! Live, Laugh, Love“
 >
-> Martina Müller ist Klar und seit fünf Wochen dabei, sie darf das. Shadow rutscht von Stufe 2
+> Margit Müller ist Klar und seit fünf Wochen dabei, sie darf das. Shadow rutscht von Stufe 2
 > auf Stufe 1. Hält er jetzt zwei Wochen am Stück sein Versprechen, ist er wieder Klar.
 >
 > **x_X_Shadow_Sniper_X_x:** „martina du bist eine ehrenfrau“
 >
-> **Martina Müller:** „Wo ist denn der Ehrenfrau-Knopf? GaLiGrü, Martina“
+> **Margit Müller:** „Wo ist denn der Ehrenfrau-Knopf? GaLiGrü, Margit“

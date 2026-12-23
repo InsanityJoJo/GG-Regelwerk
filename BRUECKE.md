@@ -41,7 +41,7 @@ von Hand gepflegt, sondern von `bilbot/tools/regelwerk_tabellen.py` aus dem Code
 | CH-12 | Jäger | `commands/training.py` (Selbstauskunft `class_match`) | — |
 | CH-13 | Grenzfälle (HIIT, Klettern, Präzision) | `commands/training.py` (Selbstauskunft) | — |
 | CH-14 | Block, nicht Alibi | `commands/training.py` (Selbstauskunft `volk_match`) | — |
-| CH-15 | Menschen | `commands/rat.py:VOLK_BESCHREIBUNG` | — |
+| CH-15 | Menschen | `commands/rat.py:VOLK_BESCHREIBUNG`, `calc.py:VOLK_FRAGE` | `test_klassen_volk_texte.py` |
 | CH-16 | Elben | `commands/rat.py:VOLK_BESCHREIBUNG` | — |
 | CH-17 | Zwerge | `commands/rat.py:VOLK_BESCHREIBUNG`, `commands/training.py:ZWERG_HINWEIS` | — |
 | CH-18 | Hör ruhig auf dein Herz | — (Grundsatz) | — |

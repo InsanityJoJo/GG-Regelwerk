@@ -21,14 +21,21 @@ Aragorn, Boromir, Faramir, Théoden, Éowyn, Éomer
 
 ## Der Umstand: gemeinsam
 
-> **Frage: Trainiere ich mit anderen zusammen?**
+> **Frage: Sind wir gemeinsam aktiv, oder habe ich Kinder dabei?**
 
 Menschen erhalten **×1.2** auf Aktivitäten, die in Gesellschaft oder gemeinsam mit
 anderen ausgeführt werden. Hier zählt der **Kontext**, nicht die Sportart: Dieselbe
 Laufrunde ist volk-passend, wenn man sie mit einem Freund läuft — allein nicht.
 
+„Gemeinsam" ist **weit** gefasst: Es zählt die geteilte Absicht, durch die sich beide
+bestärken, nicht die gleiche Übung. Wer Sport macht und dabei Kinder beaufsichtigt, bekommt
+den Bonus ebenfalls: Es ist schwerer als allein, und man ist ein gutes Vorbild.
+
 Passende Aktivitäten:
-- Realer Trainingspartner (anwesend, gemeinsam aktiv)
+- Realer Trainingspartner (anwesend und selbst aktiv)
+- Zusammen verabredet und zur selben Zeit aktiv, auch mit verschiedenem Sport
+  (eine macht Aquazumba, der andere schwimmt Bahnen)
+- Training mit Kindern dabei (Krafttraining mit den Kleinen, Laufen mit Kinderwagen)
 - Gemeinsame Läufe oder Radtouren mit anderen Menschen
 - Mannschaftssport: Fußball, Basketball, Handball, Volleyball, Hockey, Rugby
 - Gruppenkurse (Spinning, Bootcamp, CrossFit-Klasse, Yoga-Klasse mit Lehrer)
@@ -39,7 +46,8 @@ Passende Aktivitäten:
 **Was nicht zählt:**
 - Solo-Training neben anderen (z. B. allein im Gym, wenn zufällig andere da sind)
 - Online-Training mit virtuellen Partnern ohne reale Anwesenheit
-- Bloße Verabredung ohne tatsächliche gemeinsame Aktivität
+- Einseitige Absicht: Einer trainiert, der andere liegt auf dem Handtuch. Dann gilt der
+  Bonus für **beide** nicht
 
 ## Volk × Klasse — der Mensch feuert überall
 

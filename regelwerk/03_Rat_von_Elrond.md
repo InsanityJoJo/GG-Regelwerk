@@ -47,7 +47,7 @@ ein gebrochenes großes.
 >
 > **Gloina:** „Drei Einheiten. 60 Minuten. Intensität 2,0.“
 >
-> **Martina Müller:** „Zwei Einheiten je 45 Minuten bei 1,5, dienstags und donnerstags. GaLiGrü, Martina“
+> **Margit Müller:** „Zwei Einheiten je 45 Minuten bei 1,5, dienstags und donnerstags. GaLiGrü, Margit“
 >
 > **Rollender Donner:** „Dreimal 90 Minuten, Intensität 1,5. So spricht der Donner.“
 >
@@ -98,13 +98,13 @@ Helden-Dashboard und erinnern dich und die anderen daran, worum es geht.
 
 > **Am Lagerfeuer**
 >
-> **Martina Müller** hat ihr Wort der Gefährten sorgfältig aufgeschrieben:
+> **Margit Müller** hat ihr Wort der Gefährten sorgfältig aufgeschrieben:
 >
 > *Was ich gebe:* „Zweimal pro Woche Gymnastik oder Yoga, je 45 Minuten.“
 >
 > *Was ich dafür aufbringe:* „Dienstags verzichte ich auf die Vorabendserie.“
 >
-> *Was es mir bedeutet:* „Ich möchte mir mit 80 noch selbst die Schuhe binden. GaLiGrü, Martina“
+> *Was es mir bedeutet:* „Ich möchte mir mit 80 noch selbst die Schuhe binden. GaLiGrü, Margit“
 >
 > Danach war es am Feuer eine Weile still. Gloina hatte etwas im Auge.
 

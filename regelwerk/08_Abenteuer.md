@@ -71,7 +71,7 @@ Helden zählt jeder Punkt ([PU-06](#PU-06)).
 > Nicht ganz. Für das Abenteuer zählen davon 500, und mehr geht für sie nicht. Die andere
 > Hälfte müssen die Gefährten bringen.
 >
-> **Martina Müller:** „Ich habe noch zwei Hanteln im Keller, die blauen. GaLiGrü, Martina“
+> **Margit Müller:** „Ich habe noch zwei Hanteln im Keller, die blauen. GaLiGrü, Margit“
 
 ### Der Höchstanteil gehört zum Abenteuer `AC-02`
 
@@ -96,7 +96,7 @@ Extras. Gewertet wird ab der ersten **vollen** Woche des Abenteuers.
 
 > **Am Lagerfeuer**
 >
-> **Martina Müller:** „200 Punkte Ausdauer? Ich mache doch GYMNASTIK! GaLiGrü, Martina“
+> **Margit Müller:** „200 Punkte Ausdauer? Ich mache doch GYMNASTIK! GaLiGrü, Margit“
 >
 > Kein Problem: Extras zählen mit. An sechs Tagen je 10.000 Schritte sind sechsmal 35, also
 > 210 Punkte. Die Schwarzen Reiter haben selten jemanden so gemütlich fliehen sehen.

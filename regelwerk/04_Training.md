@@ -53,7 +53,7 @@ Lücke, niemand steht im Schatten:
 |---|---|---|---|
 | **Gloina** | 60 min Krafttraining, RIR 2 | 60 min · Intensität&nbsp;×2,0 · Klasse&nbsp;×1,5 · Volk&nbsp;×1,2 · Führerschaft&nbsp;×1,15 | **248** |
 | **x_X_Shadow_Sniper_X_x** | 10 km Lauf in 50 min, nur einzelne Worte | 50 min · Intensität&nbsp;×2,5 · Klasse&nbsp;×1,5 · Führerschaft&nbsp;×1,15 · Distanz&nbsp;×1,3 · Tempo&nbsp;×1,27 | **355** |
-| **Martina Müller** | 45 min Yoga, Konzentration 1,5 | 45 min · Intensität&nbsp;×1,5 · Klasse&nbsp;×1,5 · Führerschaft&nbsp;×1,5 | **152** |
+| **Margit Müller** | 45 min Yoga, Konzentration 1,5 | 45 min · Intensität&nbsp;×1,5 · Klasse&nbsp;×1,5 · Führerschaft&nbsp;×1,5 | **152** |
 | **Rollender Donner** | 40 km Rad mit 300 Höhenmetern im Verein, 100 min | 100 min · Intensität&nbsp;×1,5 · Klasse&nbsp;×1,5 · Volk&nbsp;×1,2 · Führerschaft&nbsp;×1,15 · Distanz&nbsp;×1,8 | **559** |
 
 <!-- tabelle:beispiel_einheiten END -->
@@ -65,7 +65,7 @@ Lücke, niemand steht im Schatten:
 > **Rollender Donner:** „Der Donner rollte doppelt so lange, kleiner Bruder. Und er rollte
 > nicht allein.“
 >
-> **Martina Müller:** „Ich finde meine Punkte sehr schön. Live, Love, Lachen!“
+> **Margit Müller:** „Ich finde meine Punkte sehr schön. Live, Laugh, Love“
 
 ### Eine Einheit, mehrere Werte `PU-03`
 
@@ -115,8 +115,8 @@ ist für die andere Schwerstarbeit, und beides wird gleich gewertet.
 >
 > **x_X_Shadow_Sniper_X_x:** „lauf war komplett am limit, trag 3,0 ein“
 >
-> **Martina Müller:** „Aber du hast uns doch die GANZE Zeit am Telefon von deinem neuen
-> Computer erzählt. GaLiGrü, Martina“
+> **Margit Müller:** „Aber du hast uns doch die GANZE Zeit am Telefon von deinem neuen
+> Computer erzählt. GaLiGrü, Margit“
 >
 > Wer ganze Sätze spricht, ist höchstens bei ×1,5. Der Talk-Test gewinnt, auch gegen das
 > Ego.

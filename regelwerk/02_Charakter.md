@@ -28,8 +28,8 @@ Geschichte ein.
 > **Gloina** hebt Eisen. Also Kriegerin. Das Eisen ist schwer und kommt von außen. Also
 > Zwergin. Sie war nach einer halben Minute fertig.
 >
-> **Martina Müller** macht zweimal die Woche Gymnastik und fällt nie aus. Körperkontrolle heißt
-> Jäger, Beständigkeit heißt Hobbit. „Und es gibt ein ZWEITES Frühstück! Live, Love, Lachen!“
+> **Margit Müller** macht zweimal die Woche Gymnastik und fällt nie aus. Körperkontrolle heißt
+> Jäger, Beständigkeit heißt Hobbit. „Und es gibt ein ZWEITES Frühstück! Live, Laugh, Love“
 >
 > **Rollender Donner** fährt Rennrad mit seinem Verein. Ein Rad trägt ihn, Freunde begleiten
 > ihn: Reiter und Mensch. „Der Donner rollt nie allein.“
@@ -62,7 +62,7 @@ Die Antwort ist dein **Volk**.
 |---|---|
 | Kommt mein Widerstand **von außen**, etwa von einer Hantel? Oder geht es bei mir **nach oben**? | **Zwerg** |
 | Kommt mein Widerstand **von meinem eigenen Körpergewicht**? | **Elb** |
-| Trainiere ich meistens **mit anderen zusammen**? | **Mensch** |
+| Trainiere ich meistens **mit anderen zusammen** oder habe **Kinder dabei**? | **Mensch** |
 | Trifft nichts davon regelmäßig zu, aber ich bin **jede Woche da**? | **Hobbit** |
 
 **Du sagst mehrmals Ja?** Dann nimm das Volk, das bei den **meisten** deiner Einheiten passt.
@@ -95,12 +95,12 @@ du neu wählen. Und wenn dein Herz für eine andere Kombination schlägt: [CH-18
 
 > **Am Lagerfeuer**
 >
-> **Martina Müller:** „Ich habe den Test gemacht und bin zu 50 % Elb und zu 50 % Hobbit. Kann ich
-> beides nehmen? GaLiGrü, Martina“
+> **Margit Müller:** „Ich habe den Test gemacht und bin zu 50 % Elb und zu 50 % Hobbit. Kann ich
+> beides nehmen? GaLiGrü, Margit“
 >
 > **Gloina:** „Nein.“
 >
-> **Martina Müller:** „Dann nehme ich das mit dem Frühstück.“
+> **Margit Müller:** „Dann nehme ich das mit dem Frühstück.“
 
 ## Name, Klasse und Volk
 
@@ -145,8 +145,8 @@ Seiten von dir zeigen:
 - **Mensch-Jäger:** Du übst Handstand für dich allein und spielst donnerstags mit den anderen
   Volleyball.
 
-Der stärkste Läufer unserer Runde ist übrigens **Elb-Waldläufer**. Neben dem Laufen macht er
-Calisthenics und Yoga, und das passt wunderbar zu ihm.
+Das beste Beispiel aus unserer Runde ist **Wolke**: Elb-Waldläufer und beim Laufen der stärkste
+Held von allen. Dazu kommen Calisthenics und Yoga, und das passt wunderbar zusammen.
 
 ### Zwei Fragen beim Eintragen
 
@@ -327,7 +327,7 @@ Beständigkeit (Hobbit).
 
 | Volk | Umstand | Frage |
 |---|---|---|
-| Menschen | gemeinsam | Trainiere ich mit anderen zusammen? |
+| Menschen | gemeinsam | Sind wir gemeinsam aktiv, oder habe ich Kinder dabei? |
 | Elben | Last von innen | Ist mein eigener Körper der Widerstand? |
 | Zwerge | Last von außen und nach oben | Kommt die Last von außen oder geht es nach oben? |
 | Hobbits | Beständigkeit | Bin ich vor allem eins: beständig da? |
@@ -357,9 +357,20 @@ dabei?*
 Es zählt der **Kontext**, nicht die Sportart: Dieselbe Laufrunde passt mit einem Freund,
 allein nicht. Der Mensch passt deshalb zu **jeder** Klasse.
 
+Fass „gemeinsam“ ruhig **weit**. Entscheidend ist, dass ihr euch gegenseitig stärkt:
+
+- **Ihr müsst nicht dasselbe tun.** Ihr verabredet euch im Schwimmbad, eine macht Aquazumba,
+  der andere schwimmt Bahnen, und danach trefft ihr euch wieder. Das zählt für euch **beide**.
+  Ihr hattet dieselbe Absicht, und die hilft euch, es durchzuziehen.
+- **Kinder dabei? Zählt.** Ob Krafttraining mit den Kleinen im Zimmer oder Laufen mit dem
+  Kinderwagen: Du passt auf sie auf und trainierst **trotzdem**. Das ist schwerer als allein,
+  und ein gutes Vorbild bist du auch noch. Die Kinder müssen dafür nicht mitmachen.
+
 **Passt:**
 
-- ein realer Trainingspartner, anwesend und gemeinsam aktiv
+- ein realer Trainingspartner, der auch aktiv ist
+- zusammen verabredet und zur selben Zeit aktiv, auch mit verschiedenem Sport
+- Training, bei dem du nebenher Kinder beaufsichtigst
 - gemeinsame Läufe oder Radtouren
 - Mannschaftssport (Fußball, Basketball, Handball, Volleyball, Hockey, Rugby)
 - Gruppenkurse (Spinning, Bootcamp, CrossFit-Klasse, Yoga mit Lehrer), Vereinstraining
@@ -370,7 +381,23 @@ allein nicht. Der Mensch passt deshalb zu **jeder** Klasse.
 
 - allein trainieren, während zufällig andere da sind (allein im Gym)
 - Online-Training mit virtuellen Partnern ohne echte Anwesenheit
-- eine Verabredung ohne tatsächliche gemeinsame Aktivität
+- eine einseitige Absicht: Du schwimmst Bahnen, deine Begleitung liegt auf dem Handtuch. Dann
+  gilt der Bonus für euch **beide** nicht.
+
+> **Am Lagerfeuer**
+>
+> **Rollender Donner:** „Zwei kleine Stürme saßen heute im Anhänger des Donners. Sie sangen.
+> 20 Kilometer lang. Dasselbe Lied.“
+>
+> **Gloina:** „Bonus.“
+>
+> **x_X_Shadow_Sniper_X_x:** „hab liegestütze gemacht und mein bruder lag daneben aufm sofa. zählt das“
+>
+> **Gloina:** „Hat er mitgemacht?“
+>
+> **x_X_Shadow_Sniper_X_x:** „er hat gezählt“
+>
+> **Gloina:** „Kein Bonus.“
 
 ### Elben `CH-16`
 
@@ -446,12 +473,12 @@ gezogene Last.
 
 > **Am Lagerfeuer**
 >
-> **Gloina:** „Umzug bei Martina. Vierter Stock. Waschmaschine. Drei Stunden.“
+> **Gloina:** „Umzug bei Margit. Vierter Stock. Waschmaschine. Drei Stunden.“
 >
 > Schweres Heben und Tragen passt zum Krieger, stundenlange Last von außen zum Zwerg. Beides
 > zusammen ergibt ×1,8.
 >
-> **Martina Müller:** „Nochmals HERZLICHEN Dank! Am Samstag kommt dann das Klavier. GaLiGrü, Martina“
+> **Margit Müller:** „Nochmals HERZLICHEN Dank! Am Samstag kommt dann das Klavier. GaLiGrü, Margit“
 
 ### Hobbits halten durch `CH-07`
 
@@ -469,7 +496,7 @@ Wer regelmäßig trainiert, holt als Hobbit am Ende oft mehr heraus als jedes an
 
 > **Am Lagerfeuer**
 >
-> **Martina Müller:** „Ich mache einfach jede Woche meine Gymnastik. Mehr ist da nicht. Live, Love, Lachen!“
+> **Margit Müller:** „Ich mache einfach jede Woche meine Gymnastik. Mehr ist da nicht. Live, Laugh, Love“
 >
 > **x_X_Shadow_Sniper_X_x:** „moment. die hat nach fünf wochen ×1,5 auf ALLES?“
 >

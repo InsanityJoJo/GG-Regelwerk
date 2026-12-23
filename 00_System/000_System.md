@@ -83,7 +83,7 @@ Umstand ein **echter Teil** der Einheit war (grob ein Drittel oder mehr).
 
 | Volk | Umstand | Passt zu |
 |---|---|---|
-| **Menschen** | gemeinsam | Partner, Gruppe, Mannschaft, Kurs (**Kontext**, nicht Sportart!) |
+| **Menschen** | gemeinsam | Partner, Gruppe, Mannschaft, Kurs, zusammen verabredet und beide aktiv, Kinder dabei (**Kontext**, nicht Sportart!) |
 | **Elben** | Last von innen | eigener Körper als Last: Calisthenics, Turnen, Yoga |
 | **Zwerge** | Last von außen / nach oben | Hantel, Rucking, Tragen/Ziehen, Klettern, Treppen, Höhenmeter, schwere Arbeit |
 | **Hobbits** | Beständigkeit | **kein** ×1.2 — dafür die stärkste Streak-Tabelle |

@@ -66,7 +66,7 @@ ein eigener Kasten.
 |---|---|---|---|
 | Gloina | Zwergin, Kriegerin | 3 × 60 min, 2,0 | wortkarg, trocken, Eisen |
 | x_X_Shadow_Sniper_X_x | Elb, Waldläufer | 6 × 60 min, 2,5 (viel zu viel) | Gamer-Slang, alles klein, überschätzt sich |
-| Martina Müller | Hobbit, Jägerin | 2 × 45 min, 1,5 | Boomer: herzlich, einzelne Wörter GROSS, unterschreibt mit „GaLiGrü, Martina“, ab und zu „Live, Love, Lachen!“ |
+| Margit Müller | Hobbit, Jägerin | 2 × 45 min, 1,5 | Boomer: herzlich, einzelne Wörter GROSS, unterschreibt mit „GaLiGrü, Margit“, ab und zu „Live, Laugh, Love“ |
 | Rollender Donner | Mensch, Reiter | 3 × 90 min, 1,5 | pathetisch, spricht von sich als „der Donner“ |
 
 Punkte in den Szenen werden nicht geschätzt: Sie stammen aus

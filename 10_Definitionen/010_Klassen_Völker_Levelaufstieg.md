@@ -95,11 +95,14 @@ Umstand (mit anderen üben → Mensch, jede Woche dran → Hobbit).
 > ein einzelner Alibi-Satz am Rand. Frag dich: *War das hier wirklich dabei?*
 
 ### Menschen — Bündnis (Umstand: gemeinsam)
-> Frage: **Trainiere ich mit anderen zusammen?**
+> Frage: **Sind wir gemeinsam aktiv, oder habe ich Kinder dabei?**
 
 **×1.2** auf Sport in Gesellschaft. Feuert bei *jeder* Klasse.
 
-- Realer Trainingspartner (anwesend, gemeinsam aktiv)
+- Realer Trainingspartner (anwesend und selbst aktiv)
+- Zusammen verabredet und zur selben Zeit aktiv, auch mit verschiedenem Sport
+  (nicht, wenn einer nur zuschaut: dann gilt es für beide nicht)
+- Training mit Kindern dabei (Beaufsichtigen, Kinderwagen)
 - Gemeinsame Läufe, Radtouren; Mannschaftssport (Fußball, Volleyball, Hockey …)
 - Gruppenkurse (Spinning, Bootcamp, CrossFit-Klasse, Yoga mit Lehrer), Vereinstraining
 - Sport mit Partner, Eltern, Kindern, Geschwistern

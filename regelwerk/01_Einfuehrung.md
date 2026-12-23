@@ -76,13 +76,13 @@ machen vieles richtig und manches gründlich falsch. Ihr findet sie überall dor
 |---|---|---|
 | **Gloina** | Zwergin, Kriegerin | Eisen, dreimal die Woche. Redet wenig, hebt viel. |
 | **x_X_Shadow_Sniper_X_x** | Elb, Waldläufer | Läuft schnell, tippt schneller, liest die Regeln zuletzt. |
-| **Martina Müller** | Hobbit, Jägerin | Gymnastik und Yoga, dienstags und donnerstags. Seit Jahren. |
+| **Margit Müller** | Hobbit, Jägerin | Gymnastik und Yoga, dienstags und donnerstags. Seit Jahren. |
 | **Rollender Donner** | Mensch, Reiter | Rennrad, stets im Rudel. Spricht von sich in der dritten Person. |
 
 > **Am Lagerfeuer**
 >
-> **Martina Müller:** „Liebe Gefährten, ich freue mich SEHR auf unser gemeinsames Abenteuer.
-> Bringt jemand Kuchen mit? GaLiGrü, Martina“
+> **Margit Müller:** „Liebe Gefährten, ich freue mich SEHR auf unser gemeinsames Abenteuer.
+> Bringt jemand Kuchen mit? GaLiGrü, Margit“
 >
 > **x_X_Shadow_Sniper_X_x:** „lol wer unterschreibt denn im chat“
 >
@@ -129,11 +129,11 @@ unterwegs.
 
 > **Am Lagerfeuer**
 >
-> **Martina Müller:** „Ich habe jetzt Rat gesagt. Laut, im Wohnzimmer. Es passiert NICHTS. GaLiGrü, Martina“
+> **Margit Müller:** „Ich habe jetzt Rat gesagt. Laut, im Wohnzimmer. Es passiert NICHTS. GaLiGrü, Margit“
 >
 > **x_X_Shadow_Sniper_X_x:** „du musst schrägstrich rat in den chat schreiben“
 >
-> **Martina Müller:** „schrägstrich rat“
+> **Margit Müller:** „schrägstrich rat“
 >
 > **Gloina:** „Fast.“
 
@@ -193,8 +193,8 @@ schon zur neuen Woche.
 
 > **Am Lagerfeuer**
 >
-> **Martina Müller:** „Guten Morgen zusammen, ich war GESTERN beim Yoga und trage es heute in
-> Ruhe nach. Das zählt doch noch für letzte Woche? GaLiGrü, Martina“
+> **Margit Müller:** „Guten Morgen zusammen, ich war GESTERN beim Yoga und trage es heute in
+> Ruhe nach. Das zählt doch noch für letzte Woche? GaLiGrü, Margit“
 >
 > Tut es nicht: Gestern war Sonntag, heute beginnt die neue Woche. Der GM verschiebt den
-> Eintrag, und Martina Müller klebt sich einen Zettel an den Kühlschrank.
+> Eintrag, und Margit Müller klebt sich einen Zettel an den Kühlschrank.

@@ -32,9 +32,9 @@ Du kannst mehrere Taten parallel verfolgen.
 > **Rollender Donner (A):** „200 Kilometer an einem Tag. Von Sonnenaufgang bis zum letzten
 > Grollen.“
 >
-> **Martina Müller (B):** „30 Tage lang täglich 20 Minuten Mobility. Live, Love, Lachen!“
+> **Margit Müller (B):** „30 Tage lang täglich 20 Minuten Mobility. Live, Laugh, Love“
 >
-> **Gloina und Martina Müller (C):** Gemeinsam bouldern gehen. Es war Martina Müllers Idee.
+> **Gloina und Margit Müller (C):** Gemeinsam bouldern gehen. Es war Margit Müllers Idee.
 
 ### Ohne Plan ist es ein Wunsch `HT-05`
 
@@ -113,8 +113,8 @@ in Ausdauer zählt jede Ausdauer-Einheit ×1,1, nach dem zweiten ×1,2. Dazu ste
 > **Gloina** hat ihr Kreuzheben geschafft und ist Klar. Sie steigt auf und wählt Kraft. Ihr
 > Training aus Kapitel 4 bringt künftig 273 statt 248 Punkte.
 >
-> **Martina Müller** hat 30 Tage durchgehalten und ist Klar. Auch sie steigt auf. „Ich bin jetzt
-> LEVEL 2! Was mache ich damit? GaLiGrü, Martina“
+> **Margit Müller** hat 30 Tage durchgehalten und ist Klar. Auch sie steigt auf. „Ich bin jetzt
+> LEVEL 2! Was mache ich damit? GaLiGrü, Margit“
 >
 > **Rollender Donner** kam 180 Kilometer weit. Sein Versprechen hat er gehalten, die Tat
 > nicht. Kein Aufstieg, aber auch kein Schatten. Er nimmt sie in den nächsten Akt mit.
