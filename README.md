@@ -1,6 +1,6 @@
-# Die Gefährten — Grundregelwerk
+# Großerlacher Gefährten: Grundregelwerk
 
-Regeln für *Die Gefährten*, ein kollaboratives Fitness-Rollenspiel in Mittelerde.
+Regeln für *Großerlacher Gefährten*, ein kollaboratives Fitness-Rollenspiel in Mittelerde.
 Reale Trainingseinheiten bringen Punkte, die Punkte tragen die Gemeinschaft durch ihre
 Abenteuer. Dieses Repo erklärt das ganze Spiel: die Idee, das Erschaffen des Helden und alle
 Regeln. Gerechnet wird vom Discord-Bot **Bilbot**.

@@ -1,4 +1,4 @@
-# Die Gefährten 
+# Großerlacher Gefährten
 
 > Vollständige, erklärende Referenz zu allen Spielmechaniken von **Bilbot** in der
 > aktuellen Form. Gedacht als Script-Grundlage: von der großen Idee bis zu jeder
@@ -10,7 +10,7 @@
 
 ## 0. Der Pitch in drei Sätzen
 
-**„Die Gefährten"** ist ein kollaboratives Fitness-Rollenspiel für Freunde im
+**„Großerlacher Gefährten"** ist ein kollaboratives Fitness-Rollenspiel für Freunde im
 Mittelerde-Setting. Reales Training — Laufen, Krafttraining, Schwimmen, Yoga,
 Radfahren, sogar Spaziergänge — wird in Punkte verwandelt, die eine gemeinsame
 Quest voranbringen. Ein menschlicher Spielleiter (der GM, Jo) erzählt die Story;

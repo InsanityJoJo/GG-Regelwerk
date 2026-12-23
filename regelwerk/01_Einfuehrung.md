@@ -5,7 +5,8 @@
 
 ## Worum es geht
 
-*Die Gefährten* ist ein gemeinsames Rollenspiel in Mittelerde für eine Runde von Freunden.
+*Großerlacher Gefährten* ist ein gemeinsames Rollenspiel in Mittelerde für eine Runde von
+Freunden rund um Großerlach. Daher der Name.
 Gespielt wird nicht am Tisch, sondern im echten Leben: **Jede Trainingseinheit, die ihr
 wirklich absolviert, bringt Punkte**, und diese Punkte tragen die Gemeinschaft durch ihre
 Abenteuer. Wer läuft, schwimmt, Gewichte hebt oder Yoga macht, bewegt damit seinen Helden

@@ -1,4 +1,4 @@
-// Grundregelwerk „Die Gefährten" — Layout.
+// Grundregelwerk „Großerlacher Gefährten" — Layout.
 // Der Inhalt kommt aus regelwerk/*.md (Pandoc → build/inhalt.typ, siehe build.py).
 // Hier steht nur das Aussehen: Schriften, Farben, Titelseite, Regel-Etiketten, Index.
 
@@ -21,7 +21,7 @@
 #let ist-regel(h) = h.has("label") and str(h.label).match(regel-id) != none
 
 
-#set document(title: "Die Gefährten: Grundregelwerk", author: "Jo")
+#set document(title: "Großerlacher Gefährten: Grundregelwerk", author: "Jo")
 #set text(lang: "de", font: "Libertinus Serif", size: 10.5pt, fill: tinte)
 #set par(justify: true, leading: 0.68em, spacing: 1.05em)
 #set page(
@@ -36,13 +36,13 @@
   #align(center)[
     #text(font: "Cinzel", size: 13pt, fill: gold, tracking: 3pt)[Ein Fitness-Rollenspiel in Mittelerde]
     #v(0.5cm)
-    #text(font: "Cinzel", size: 40pt, weight: "bold")[Die Gefährten]
+    #text(font: "Cinzel", size: 40pt, weight: "bold")[Großerlacher \ Gefährten]
     #v(0.2cm)
     #line(length: 50%, stroke: 0.8pt + gold)
     #v(0.2cm)
     #text(font: "Cinzel", size: 18pt)[Grundregelwerk]
     #v(1cm)
-    #image(wappen-banner, height: 13cm)
+    #image(wappen-banner, height: 11.5cm)
     #v(1cm)
     #text(size: 10pt, style: "italic")[Stand: #stand]
   ]
