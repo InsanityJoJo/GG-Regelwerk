@@ -12,7 +12,7 @@
 
 // Wappen der Gefährten (freigestellt aus bilder/wappen/original_*.png,
 // werkzeuge/wappen_freistellen.py). Pfade relativ zur Repo-Wurzel.
-#let wappen-banner = "/bilder/wappen/banner.png"
+#let titelbild = "/bilder/Titelblatt/titelblatt.jpg"
 #let wappen-schild = "/bilder/wappen/schild.png"
 #let wappen-siegel = "/bilder/wappen/siegel_klein.png"
 
@@ -31,21 +31,11 @@
 )
 
 // --- Titelseite --------------------------------------------------------------
-#page(numbering: none)[
-  #v(1.6cm)
-  #align(center)[
-    #text(font: "Cinzel", size: 13pt, fill: gold, tracking: 3pt)[Ein Fitness-Rollenspiel in Mittelerde]
-    #v(0.5cm)
-    #text(font: "Cinzel", size: 40pt, weight: "bold")[Großerlacher \ Gefährten]
-    #v(0.2cm)
-    #line(length: 50%, stroke: 0.8pt + gold)
-    #v(0.2cm)
-    #text(font: "Cinzel", size: 18pt)[Grundregelwerk]
-    #v(1cm)
-    #image(wappen-banner, height: 11.5cm)
-    #v(1cm)
-    #text(size: 10pt, style: "italic")[Stand: #stand]
-  ]
+// Titel, Wappen und Versionsname stecken im Bild (werkzeuge/titelblatt_bauen.py).
+// Das Bild ist 2:3, also etwas höher als A4: „cover“ schneidet oben und unten schmal ab.
+#page(numbering: none, margin: 0pt)[
+  #image(titelbild, width: 100%, height: 100%, fit: "cover",
+    alt: "Großerlacher Gefährten, Grundregelwerk. Sieben Gruppen von Gefährten gehen über einen Steinkreis auf drei Portale zu.")
 ]
 
 // --- Seitenkopf & Nummern ab hier --------------------------------------------
@@ -136,6 +126,8 @@
   #v(0.4cm)
   #show outline.entry.where(level: 1): set text(weight: "bold")
   #outline(title: none, depth: 2, indent: 1.2em)
+  #v(1fr)
+  #align(center, text(size: 9pt, style: "italic", fill: gold)[Stand: #stand])
 ]
 
 #counter(page).update(1)

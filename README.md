@@ -18,6 +18,7 @@ Regeln. Gerechnet wird vom Discord-Bot **Bilbot**.
 | `Grundregelwerk.pdf` | das fertige PDF, von `build.py` erzeugt und mit committet |
 | `bilder/` | Karten, Wappen, Illustrationen (aus Obsidian o. Ä.) |
 | `bilder/wappen/` | Wappen der Gefährten: `original_*.png` (Quelle), daraus freigestellt `banner`, `schild`, `rund`, `siegel(_klein)` — neu erzeugen mit `werkzeuge/wappen_freistellen.py` (braucht Pillow) |
+| `bilder/Titelblatt/` | Titelblatt: `Layer_1` Hintergrund, `Layer_2` Gruppen, `Layer_3` Schrift und Wappen; `Entwuerfe/` alle Varianten, `titelblatt.jpg` das gewählte. Neu erzeugen mit `werkzeuge/titelblatt_bauen.py` (braucht Pillow und numpy) |
 | `BRUECKE.md` | jede Regel → Code-Dateien und Tests im Bot |
 | `vorlage/` | Layout des PDFs (Typst), Schriften, Pandoc-Filter |
 | `build.py` | baut `build/Grundregelwerk.pdf` und `build/seiten.md` (Regel → Seite) |

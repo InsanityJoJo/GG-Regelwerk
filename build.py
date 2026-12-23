@@ -1,7 +1,7 @@
 """Grundregelwerk bauen: regelwerk/*.md → build/Grundregelwerk.pdf (+ build/seiten.md).
 
     pip install -r requirements.txt
-    python build.py                     # Stand = „v<VERSION> · heutiges Datum“
+    python build.py                     # Stand = „<VERSION> · heutiges Datum“
     python build.py --stand "Akt 20"
 
 Das fertige PDF landet in build/ UND als Kopie im Repo-Hauptordner (Grundregelwerk.pdf) —
@@ -72,7 +72,7 @@ def baue(stand: str) -> int:
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     version = (REPO / "VERSION").read_text(encoding="utf-8").strip()
-    ap.add_argument("--stand", default=f"v{version} · {date.today():%d.%m.%Y}")
+    ap.add_argument("--stand", default=f"{version} · {date.today():%d.%m.%Y}")
     return baue(ap.parse_args().stand)
 
 

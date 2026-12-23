@@ -25,7 +25,7 @@ jobs:
         run: python pruefen.py
 
       - name: PDF bauen
-        run: python build.py --stand "$(date +%d.%m.%Y) · ${GITHUB_SHA::7}"
+        run: python build.py --stand "$(cat VERSION) · $(date +%d.%m.%Y) · ${GITHUB_SHA::7}"
 
       - uses: actions/upload-artifact@v4
         with:
