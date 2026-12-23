@@ -135,6 +135,8 @@ Reizt dich ein Zwerg-Waldläufer oder ein Elb-Waldläufer, dann **spiel ihn**. V
 sammelst du etwas weniger Punkte. Das macht nichts: Niemand vergleicht, und ein Held, auf den
 du Lust hast, trainiert öfter als einer, den du dir ausgerechnet hast.
 
+<img src="../bilder/helden/Wolke.jpg" align="right" width="180" alt="Wolke">
+
 Klasse und Volk müssen auch nicht in **derselben** Einheit zusammenkommen. Sie dürfen zwei
 Seiten von dir zeigen:
 
@@ -145,8 +147,10 @@ Seiten von dir zeigen:
 - **Mensch-Jäger:** Du übst Handstand für dich allein und spielst donnerstags mit den anderen
   Volleyball.
 
-Das beste Beispiel aus unserer Runde ist **Wolke**: Elb-Waldläufer und beim Laufen der stärkste
-Held von allen. Dazu kommen Calisthenics und Yoga, und das passt wunderbar zusammen.
+Das beste Beispiel aus unserer Runde ist **Wolke**: ein Elb-Jäger und trotzdem beim Laufen der
+stärkste Held von allen. Dazu kommen Calisthenics und Yoga, und das passt wunderbar zusammen.
+
+<!-- bild-ende -->
 
 ### Zwei Fragen beim Eintragen
 
@@ -207,11 +211,15 @@ auftauchen.
 >
 > Die Tour bringt trotzdem Punkte, nur eben ohne ×1,5.
 
+<!-- seitenumbruch -->
+
 ### Krieger `CH-09`
 
 > Die Schildwand der Gefährten. Sie tragen die schweren Lasten, halten die Linien und stehen
 > in der vordersten Reihe, wenn die Orks angreifen. *Vorbilder: Boromir, Aragorn als
 > Schwertkämpfer, Éomer ohne Pferd.*
+
+<img src="../bilder/helden/Lumira.jpg" align="right" width="180" alt="Lumira">
 
 **Modus:** aus der Kraft. Die Leistung kommt aus dem Überwinden von Widerstand, ob Hantel,
 eigener Körper oder Gegner.
@@ -230,11 +238,15 @@ eigener Körper oder Gegner.
 **Wann diese Klasse?** Wenn du regelmäßig Zugang zu Gym oder Gerät hast, gern schwere Sätze
 machst oder im Kampfsport zu Hause bist.
 
+<!-- bild-ende -->
+
 ### Waldläufer `CH-10`
 
 > Die Späher, die Schnellen, die Geduldigen. Sie überbrücken Distanzen, die andere für
 > unmöglich halten, und kommen immer noch zurück. *Vorbilder: Aragorn als Streicher,
 > die Dúnedain.*
+
+<img src="../bilder/helden/Luin_Nen.jpg" align="left" width="180" alt="Luin Nen">
 
 **Modus:** aus der Ausdauer, zu Fuß. Fuß trifft Boden, kein Mittel zwischen dir und dem Weg.
 
@@ -250,6 +262,8 @@ Kletterarbeit an der Wand ist **Jäger**.
 
 **Wann diese Klasse?** Wenn du regelmäßig läufst oder wanderst und Ausdauer zu Fuß zu deiner
 Identität gehört.
+
+<!-- bild-ende -->
 
 ### Reiter `CH-11`
 
@@ -286,6 +300,8 @@ Schritte.
 > Position, Präzision, Geschmeidigkeit. Sein Körper ist das Werkzeug, nicht das Gewicht.
 > *Vorbild: Legolas.*
 
+<img src="../bilder/helden/Tirithiel.jpg" align="right" width="180" alt="Tirithiel">
+
 **Modus:** aus der Kontrolle.
 
 **Passt:**
@@ -303,6 +319,8 @@ Schritte.
 
 **Wann diese Klasse?** Wenn du weder auf reine Kraft noch auf reine Ausdauer trainierst,
 sondern auf Beweglichkeit, Körperkontrolle und Präzision.
+
+<!-- bild-ende -->
 
 ### Grenzfälle `CH-13`
 
@@ -354,6 +372,8 @@ dabei?*
 > Ein einzelner Mensch mag schwach sein, doch im Bund mit anderen wird er unbesiegbar.
 > *Vorbilder: Aragorn, Boromir, Faramir, Théoden, Éowyn, Éomer.*
 
+<img src="../bilder/helden/Furgas.jpg" align="left" width="180" alt="Furgas">
+
 Es zählt der **Kontext**, nicht die Sportart: Dieselbe Laufrunde passt mit einem Freund,
 allein nicht. Der Mensch passt deshalb zu **jeder** Klasse.
 
@@ -365,6 +385,8 @@ Fass „gemeinsam“ ruhig **weit**. Entscheidend ist, dass ihr euch gegenseitig
 - **Kinder dabei? Zählt.** Ob Krafttraining mit den Kleinen im Zimmer oder Laufen mit dem
   Kinderwagen: Du passt auf sie auf und trainierst **trotzdem**. Das ist schwerer als allein,
   und ein gutes Vorbild bist du auch noch. Die Kinder müssen dafür nicht mitmachen.
+
+<!-- bild-ende -->
 
 **Passt:**
 
@@ -480,11 +502,15 @@ gezogene Last.
 >
 > **Margit Müller:** „Nochmals HERZLICHEN Dank! Am Samstag kommt dann das Klavier. GaLiGrü, Margit“
 
+<!-- seitenumbruch -->
+
 ### Hobbits halten durch `CH-07`
 
 > Was sie nicht an Intensität haben, machen sie an Beständigkeit wett. Eine Runde um den
 > Hügel, ein paar Schritte mehr, jede Woche, ohne Ausfall. *Vorbilder: Frodo, Sam, Merry,
 > Pippin.*
+
+<img src="../bilder/helden/Edomir.jpg" align="right" width="180" alt="Edomir">
 
 Hobbits bekommen **nie** den Volks-Bonus ×1,2. Sie belohnen keinen Umstand, sondern ein
 **Muster**: das Dranbleiben. Dafür wächst ihr **Führerschaftsbonus** schneller und höher,
@@ -493,6 +519,8 @@ schon ab der ersten Woche am Stück, bis ×1,5 auf **alle** Aktivitäten (Tabell
 
 Der Hobbit passt zu **jeder** Klasse und zu allen, die sich eine Routine aufbauen wollen.
 Wer regelmäßig trainiert, holt als Hobbit am Ende oft mehr heraus als jedes andere Volk.
+
+<!-- bild-ende -->
 
 > **Am Lagerfeuer**
 >

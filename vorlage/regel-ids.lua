@@ -37,3 +37,28 @@ end
 
 -- Links auf Regeln wie [SQ-03](#SQ-03) funktionieren damit in beiden Welten:
 -- im PDF als Sprung, auf GitHub zumindest als lesbare ID.
+
+-- Heldenbilder: <img src="../bilder/helden/X.jpg" align="right" width="180" alt="Name"> in einer
+-- eigenen Zeile, dahinter der Text, der danebenstehen soll, dann <!-- bild-ende -->. GitHub lässt
+-- den Text von selbst um das Bild laufen, im PDF baut #heldenbild dasselbe nach.
+function Blocks(bs)
+  local aus, offen = pandoc.List(), false
+  for _, b in ipairs(bs) do
+    local html = b.t == "RawBlock" and b.format:match("html") and b.text or ""
+    local datei = html:match('^<img src="%.%./(bilder/helden/[^"]+)"')
+    if datei then
+      assert(not offen, "Heldenbild ohne <!-- bild-ende -->: " .. datei)
+      offen = true
+      aus:insert(pandoc.RawBlock("typst", string.format('#heldenbild("/%s", "%s", links: %s)[',
+        datei, html:match('alt="([^"]+)"'), html:match('align="left"') and "true" or "false")))
+    elseif html:match("^<!%-%-%s*bild%-ende%s*%-%->") then
+      assert(offen, "<!-- bild-ende --> ohne Heldenbild")
+      offen = false
+      aus:insert(pandoc.RawBlock("typst", "]"))
+    else
+      aus:insert(b)
+    end
+  end
+  assert(not offen, "Heldenbild ohne <!-- bild-ende -->")
+  return aus
+end

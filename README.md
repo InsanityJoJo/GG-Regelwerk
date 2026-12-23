@@ -50,6 +50,9 @@ erzeugt der Bot aus seinem Rechenkern (`bilbot/tools/regelwerk_tabellen.py`). Er
 Text gehört dem GM, Zahlen kommen aus dem Code.
 
 **Bilder** liegen in `bilder/` und werden relativ eingebunden: `![Karte](../bilder/karte.png)`.
+**Heldenbilder** stehen am Rand, der Text läuft daneben: `<img src="../bilder/helden/Wolke.jpg" align="right" width="180" alt="Wolke">`
+in einer eigenen Zeile, dann der Text, dann `<!-- bild-ende -->`. Der `alt`-Text wird zur Bildunterschrift.
+Die Originale liegen in `bilder/SpielerCharackter/`, die Ausschnitte erzeugt `werkzeuge/heldenbilder.py`.
 
 **Erzähltext** als Zitat (`> …`) erscheint im PDF als abgesetzter Kasten.
 

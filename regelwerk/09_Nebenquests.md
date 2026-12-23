@@ -11,6 +11,8 @@ zurück. Der Preis: Solange sie unterwegs ist, fehlt ihre Kraft der Gemeinschaft
 
 ### Der Katalog `SQ-01`
 
+<img src="../bilder/helden/Zerando.jpg" align="right" width="180" alt="Zerando">
+
 Für jedes Abenteuer, bei dem Nebenquests freigeschaltet sind, schreibt der GM einen
 **Katalog** aus, mit leichten und schweren Aufgaben. Jede Aufgabe nennt die Zahl der
 Gefährten, die Anforderung für die **Gruppe zusammen**, ggf. eine Mindest-Intensität und die
@@ -23,6 +25,8 @@ Mit `/sidequest` wählst du eine Aufgabe und wirst ihr **Anführer**. Bilbot gib
 **Code**, mit dem die anderen beitreten. Beitreten geht nur, **bis der Anführer zum ersten
 Mal trainiert**. Dann ist die Gruppe aufgebrochen. Jeder kann **eine Nebenquest pro
 Abenteuer** mitmachen.
+
+<!-- bild-ende -->
 
 ## Unterwegs
 
