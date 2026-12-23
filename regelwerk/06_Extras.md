@@ -53,7 +53,7 @@ möglich.
 
 <!-- tabelle:extras_caps BEGIN · erzeugt aus bilbot (tools/regelwerk_tabellen.py), nicht von Hand ändern -->
 
-| Extra | Stat | Punkte | Obergrenze je Spielwoche |
+| Extra | Wert | Punkte | Obergrenze je Spielwoche |
 |---|---|---|---|
 | Schritte | Ausdauer | nach Tagessumme (Tabelle oben) | 350 Punkte |
 | Zweites Frühstück | frei gewählt | 5 je erfülltem Tag | 35 Punkte (= 7 Tage) |

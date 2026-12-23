@@ -7,7 +7,8 @@
 
 Dein Held ist kein erfundener Übermensch. Er ist **du, übersetzt nach Mittelerde**. Bau ihn
 deshalb um den Sport herum, den du wirklich machst, nicht um den, den du gern machen würdest.
-In fünf Schritten ist er fertig:
+In fünf Schritten ist er fertig, und bei Schritt 2 und 3 hilft dir die Auswahl auf den
+nächsten Seite:
 
 1. **Schau auf deine Woche.** Was trainierst du tatsächlich, wie oft und mit wem?
 2. **Wähle die Klasse** nach dem, woraus deine Leistung meistens kommt: Kraft, eigener
@@ -35,6 +36,72 @@ Geschichte ein.
 >
 > **X_X_Shadow_Sniper_X_x** läuft, also Waldläufer. Und das Volk? „elb. bester skin.“
 > Das wird er noch bereuen ([CH-16](#CH-16)).
+
+<!-- seitenumbruch -->
+
+## Auf einen Blick: Wer passt zu dir?
+
+Zwei Fragen genügen. Lies die Sätze und nimm den, bei dem du zuerst „Das bin ich“ denkst.
+
+### Frage 1: Was leistet dein Körper beim Training?
+
+Die Antwort ist deine **Klasse**.
+
+| Du sagst | Deine Klasse |
+|---|---|
+| „Ich drücke, ziehe, hebe oder schlage. Am Ende sind die Muskeln leer.“ | **Krieger** |
+| „Meine eigenen Füße tragen mich, Schritt für Schritt, über die Strecke.“ | **Waldläufer** |
+| „Ich lege Strecke zurück, aber etwas trägt mich: Rad, Wasser, Ski oder Pferd.“ | **Reiter** |
+| „Mir geht es um Balance, Beweglichkeit und saubere Bewegung.“ | **Jäger** |
+
+### Frage 2: Unter welchen Umständen trainierst du?
+
+Die Antwort ist dein **Volk**.
+
+| Frag dich | Wenn ja |
+|---|---|
+| Kommt mein Widerstand **von außen**, etwa von einer Hantel? Oder geht es bei mir **nach oben**? | **Zwerg** |
+| Kommt mein Widerstand **von meinem eigenen Körpergewicht**? | **Elb** |
+| Trainiere ich meistens **mit anderen zusammen**? | **Mensch** |
+| Trifft nichts davon regelmäßig zu, aber ich bin **jede Woche da**? | **Hobbit** |
+
+**Du sagst mehrmals Ja?** Dann nimm das Volk, das bei den **meisten** deiner Einheiten passt.
+Der Bonus von Zwerg, Elb und Mensch gilt nur für Einheiten, die passen. Der Hobbit
+braucht keine passende Einheit. Er braucht Wochen ohne Lücke.
+
+### Was andere mit deinem Sport wählen würden
+
+Keine Vorschrift, nur ein Vorschlag, der meistens gut aufgeht:
+
+| Dein Training | Klasse | Volk |
+|---|---|---|
+| Hanteln und Maschinen im Gym | Krieger | Zwerg |
+| Klimmzüge, Liegestütze, Dips | Krieger | Elb |
+| Boxen oder Judo im Verein | Krieger | Mensch |
+| Laufen, meistens allein | Waldläufer | Hobbit |
+| Lauftreff oder Fußball im Verein | Waldläufer | Mensch |
+| Bergwandern oder Marsch mit schwerem Rucksack | Waldläufer | Zwerg |
+| Mit dem Rad zur Arbeit | Reiter | Hobbit |
+| Radtouren in den Bergen | Reiter | Zwerg |
+| Radfahren oder Schwimmen in der Gruppe | Reiter | Mensch |
+| Yoga, Turnen oder Handstand für dich | Jäger | Elb |
+| Klettern und Bouldern | Jäger | Zwerg |
+| Tanzkurs oder Yogakurs | Jäger | Mensch |
+| Von allem etwas | was am häufigsten vorkommt | Hobbit |
+
+Die Wahl macht dich nicht schlechter in allem anderen. Auch Einheiten, die nicht passen,
+bringen Punkte, nur eben ohne den Bonus. Und im nächsten Akt darfst du neu wählen.
+
+> **Am Lagerfeuer**
+>
+> **Hans Martin:** „Ich habe den Test gemacht und bin zu 50 % Elb und zu 50 % Hobbit. Kann ich
+> beides nehmen? Gruß, Hans Martin“
+>
+> **Gloin:** „Nein.“
+>
+> **Hans Martin:** „Dann nehme ich das mit dem Frühstück.“
+
+Auf den nächsten Seiten steht jede Klasse und jedes Volk noch einmal ausführlich.
 
 ## Name, Klasse und Volk
 

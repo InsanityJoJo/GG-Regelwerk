@@ -21,6 +21,7 @@ Regeln. Gerechnet wird vom Discord-Bot **Bilbot**.
 | `bilder/Titelblatt/` | Titelblatt: `Layer_1` Hintergrund, `Layer_2` Gruppen, `Layer_3` Schrift und Wappen; `Entwuerfe/` alle Varianten, `titelblatt.jpg` das gewählte. Neu erzeugen mit `werkzeuge/titelblatt_bauen.py` (braucht Pillow und numpy) |
 | `BRUECKE.md` | jede Regel → Code-Dateien und Tests im Bot |
 | `vorlage/` | Layout des PDFs (Typst), Schriften, Pandoc-Filter |
+| `<!-- seitenumbruch -->` | im Markdown auf eigener Zeile: im PDF beginnt eine neue Seite |
 | `build.py` | baut `build/Grundregelwerk.pdf` und `build/seiten.md` (Regel → Seite) |
 | `pruefen.py` | prüft, ob Regelwerk und Brücke zusammenpassen |
 

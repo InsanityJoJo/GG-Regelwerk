@@ -76,6 +76,54 @@ machen vieles richtig und manches gründlich falsch. Ihr findet sie überall dor
 >
 > **Gloin:** „Können wir?“
 
+## Deine erste Woche
+
+Du bist neu in der Runde? Dann genügt diese Seite für den Anfang. Alles Weitere lernst du
+unterwegs.
+
+### Bevor es losgeht
+
+1. **Komm in den Discord.** Der GM lädt dich ein und zeigt dir, wo die Runde schreibt. Tippst
+   du dort einen Schrägstrich `/`, schlägt Discord dir Bilbots Befehle vor.
+2. **Such dir einen Helden aus.** Kapitel 2 stellt dir dafür zwei einfache Fragen. Mehr als
+   fünf Minuten brauchst du nicht.
+3. **Geh zum Rat.** Mit `/rat` trägst du Klasse, Volk, Versprechen und Namen ein. Nimm dir
+   einen Moment Zeit, denn die Wahl gilt für den ganzen Akt. Der Rat tagt nur, solange noch
+   kein Abenteuer läuft.
+
+### Von Montag bis Sonntag
+
+| Wann | Was du tust |
+|---|---|
+| **Nach jedem Training** | `/training` eingeben, am selben Tag. Bilbot fragt dich durch und nennt dir deine Punkte. |
+| **Wenn du magst** | Schritte mit `/extra` melden. Mit `/breakfast` legst du ein Ziel für dein zweites Frühstück fest. |
+| **Zwischendurch** | `/status` zeigt nur dir, wo du stehst: beim Abenteuer, beim Versprechen und beim Schatten. |
+| **Sonntag bis 23:59** | Letzte Gelegenheit, dein Versprechen für diese Woche einzulösen. |
+| **Montagabend** | Bilbot nennt alle, die ihr Versprechen gebrochen haben. Bist du nicht dabei, ist alles gut. |
+
+### Wenn etwas dazwischenkommt
+
+- **Du bist krank oder im Urlaub?** `/pause` nimmt diese Woche aus der Wertung
+  ([PA-01](#PA-01)). Fällst du länger aus, gibt es die Rast ([PA-02](#PA-02)).
+- **Du hast dich vertippt?** Sag dem GM Bescheid. Trag die Einheit nicht ein zweites Mal ein.
+- **Du hast vergessen, etwas einzutragen?** Trag es nach und schreib in die Notiz, wann es war
+  ([GR-06](#GR-06)).
+- **Du weißt nicht, ob dein Sport zur Klasse oder zum Volk passt?** Kapitel 2 hat Listen und
+  Grenzfälle. Hilft das nicht, frag in die Runde.
+- **Du kennst einen Befehl nicht mehr?** `/hilfe` kennt sie alle, Kapitel 11 auch. Und was ein
+  Wort bedeutet, steht im Glossar (Kapitel 12).
+
+> **Am Lagerfeuer**
+>
+> **Hans Martin:** „Ich habe jetzt Rat gesagt. Laut, im Wohnzimmer. Es passiert NICHTS. Gruß,
+> Hans Martin“
+>
+> **X_X_Shadow_Sniper_X_x:** „du musst schrägstrich rat in den chat schreiben“
+>
+> **Hans Martin:** „schrägstrich rat“
+>
+> **Gloin:** „Fast.“
+
 ## Akte, Abenteuer und Wochen
 
 ### Ein Akt besteht aus Abenteuern `GR-01`

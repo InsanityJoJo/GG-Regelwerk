@@ -1,3 +1,10 @@
+-- <!-- seitenumbruch --> im Markdown beginnt im PDF eine neue Seite.
+function RawBlock(el)
+  if el.format:match("html") and el.text:match("^<!%-%-%s*seitenumbruch%s*%-%->") then
+    return pandoc.RawBlock("typst", "#pagebreak(weak: true)")
+  end
+end
+
 -- Regel-IDs: Eine Überschrift, die mit einem Code-Schnipsel wie `SQ-03` endet, ist
 -- eine Regel. Auf GitHub bleibt das Schnipsel sichtbar (kleiner grauer Kasten);
 -- im PDF wird es zur Sprungmarke <SQ-03>, die Vorlage zeichnet daraus das Etikett

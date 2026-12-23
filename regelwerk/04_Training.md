@@ -28,7 +28,7 @@ Spaziergang) ist eine *Aktivität* und zählt über die Schritte (siehe [EX-01](
 Die Punkte einer Einheit ergeben sich aus ihrer Dauer und einer Reihe von Faktoren, die
 alle **miteinander multipliziert** werden:
 
-> **Punkte = Minuten × Intensität × Klasse × Volk × Führerschaft × Stufe × Distanz × Tempo**
+> **Punkte = Minuten × Intensität × Klasse × Volk × Führerschaft × Aufstieg × Distanz × Tempo**
 
 | Faktor | Woher | Regel |
 |---|---|---|
@@ -36,7 +36,7 @@ alle **miteinander multipliziert** werden:
 | Klasse | ×1,5, wenn die Einheit zur Klasse passt | [CH-04](#CH-04), [SC-03](#SC-03) |
 | Volk | ×1,2, wenn sie zum Volk passt (nicht Hobbits) | [CH-06](#CH-06) |
 | Führerschaft | Wochen am Stück mit Training | [FU-01](#FU-01) |
-| Stufe | +0,1 je Aufstieg in diesem Wert | [LV-02](#LV-02) |
+| Aufstieg | +0,1 je Aufstieg in diesem Wert | [LV-02](#LV-02) |
 | Distanz | lange Strecken in Ausdauer | [DI-03](#DI-03) |
 | Tempo | schneller als das Referenztempo | [DI-05](#DI-05) |
 
