@@ -26,11 +26,11 @@ nicht nach den einzelnen Meldungen: 10.000 und dann noch 5.000 Schritte zählen 
 
 > **Am Lagerfeuer**
 >
-> **Hans Martin:** „Heute 10.000 Schritte auf dem Wochenmarkt! Gruß, Hans Martin“ Das sind
+> **Martina Müller:** „Heute 10.000 Schritte auf dem Wochenmarkt! Gruß, Martina Müller“ Das sind
 > 35 Punkte.
 >
-> **Hans Martin:** „NACHTRAG: Ich hatte die Eier vergessen, noch einmal 5.000. Gruß, Hans
-> Martin“ Die Tagessumme ist jetzt 15.000 und 50 Punkte wert. Es kommen also 15 Punkte dazu.
+> **Martina Müller:** „NACHTRAG: Ich hatte die Eier vergessen, noch einmal 5.000. Gruß, Martina
+> Müller“ Die Tagessumme ist jetzt 15.000 und 50 Punkte wert. Es kommen also 15 Punkte dazu.
 
 ### Zweites Frühstück `EX-02`
 
@@ -42,12 +42,12 @@ möglich.
 
 > **Am Lagerfeuer**
 >
-> **Hans Martin** hat sich vorgenommen, zum zweiten Frühstück Obst statt Streuselkuchen zu
+> **Martina Müller** hat sich vorgenommen, zum zweiten Frühstück Obst statt Streuselkuchen zu
 > essen. Fünf Tage hat es diese Woche geklappt, das sind 25 Punkte auf Kontrolle.
 >
-> **X_X_Shadow_Sniper_X_x:** „zählt energy drink als obst? ist mango drin“
+> **x_X_Shadow_Sniper_X_x:** „zählt energy drink als obst? ist mango drin“
 >
-> Sein Ziel legt jeder selbst fest. Ehrlich sein muss er auch selbst.
+> Das Ziel legst du selbst fest. Ehrlich sein musst du auch selbst.
 
 ### Obergrenzen je Woche `EX-03`
 

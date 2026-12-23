@@ -5,9 +5,9 @@
 
 ## Worum es geht
 
-*Großerlacher Gefährten* ist ein gemeinsames Rollenspiel in Mittelerde für eine Runde von
-Freunden rund um Großerlach. Daher der Name.
-Gespielt wird nicht am Tisch, sondern im echten Leben: **Jede Trainingseinheit, die ihr
+*Großerlacher Gefährten* ist ein gemeinsames Rollenspiel für eine Runde von Freunden rund um
+Großerlach. Daher der Name. Die Idee dahinter ist einfach: Wir machen aus unserem Training ein
+Spiel. Gespielt wird nicht am Tisch, sondern im echten Leben: **Jede Trainingseinheit, die ihr
 wirklich absolviert, bringt Punkte**, und diese Punkte tragen die Gemeinschaft durch ihre
 Abenteuer. Wer läuft, schwimmt, Gewichte hebt oder Yoga macht, bewegt damit seinen Helden
 und die ganze Gruppe ein Stück weiter.
@@ -25,6 +25,20 @@ auch der stärkste Einzelne ein Abenteuer nicht allein tragen kann (siehe [AC-01
 man versprochen hat. Wer zweimal die Woche Yoga macht und dabei bleibt, ist hier genauso
 ein Held wie jemand, der Marathon läuft. Eine schlechte Woche ist verzeihlich. Aufgeben hat
 Folgen.
+
+### Warum Mittelerde, und was danach kommt
+
+Unsere erste große Reise führt durch **Mittelerde**. Das passt wie angegossen: ein langer
+Weg, den man nur gemeinsam schafft, dazu Klassen und Völker, die sich gut in Sport übersetzen
+lassen. Dabei bleibt es aber nicht. Die Portale auf dem Titelbild führen in **andere Welten**,
+und auch dort werden wir später spielen. Dieses Regelwerk ist die Grundlage dafür. Die
+Geschichten wechseln, trainieren müsst ihr überall selbst.
+
+> **Am Lagerfeuer**
+>
+> **x_X_Shadow_Sniper_X_x:** „gibts auch ne welt mit lasern“
+>
+> **Gloina:** „Gibt es da Hanteln?“
 
 ### Wer mitspielt
 
@@ -58,27 +72,27 @@ Damit die Regeln nicht trocken bleiben, begleiten euch vier Helden durch dieses 
 machen vieles richtig und manches gründlich falsch. Ihr findet sie überall dort, wo
 **Am Lagerfeuer** steht.
 
-| Held | Volk und Klasse | So trainiert er |
+| Held | Volk und Klasse | Das Training |
 |---|---|---|
-| **Gloin** | Zwerg, Krieger | Eisen, dreimal die Woche. Redet wenig, hebt viel. |
-| **X_X_Shadow_Sniper_X_x** | Elb, Waldläufer | Läuft schnell, tippt schneller, liest die Regeln zuletzt. |
-| **Hans Martin** | Hobbit, Jäger | Gymnastik und Yoga, dienstags und donnerstags. Seit Jahren. |
+| **Gloina** | Zwergin, Kriegerin | Eisen, dreimal die Woche. Redet wenig, hebt viel. |
+| **x_X_Shadow_Sniper_X_x** | Elb, Waldläufer | Läuft schnell, tippt schneller, liest die Regeln zuletzt. |
+| **Martina Müller** | Hobbit, Jägerin | Gymnastik und Yoga, dienstags und donnerstags. Seit Jahren. |
 | **Rollender Donner** | Mensch, Reiter | Rennrad, stets im Rudel. Spricht von sich in der dritten Person. |
 
 > **Am Lagerfeuer**
 >
-> **Hans Martin:** „Liebe Gefährten, ich freue mich SEHR auf unser gemeinsames Abenteuer.
-> Bringt jemand Kuchen mit? Gruß, Hans Martin“
+> **Martina Müller:** „Liebe Gefährten, ich freue mich SEHR auf unser gemeinsames Abenteuer.
+> Bringt jemand Kuchen mit? Gruß, Martina Müller“
 >
-> **X_X_Shadow_Sniper_X_x:** „lol wer unterschreibt denn im chat“
+> **x_X_Shadow_Sniper_X_x:** „lol wer unterschreibt denn im chat“
 >
 > **Rollender Donner:** „Der Donner grüßt die Gefährten. Er kam mit dem Rad.“
 >
-> **Gloin:** „Können wir?“
+> **Gloina:** „Können wir?“
 
 ## Deine erste Woche
 
-Du bist neu in der Runde? Dann genügt diese Seite für den Anfang. Alles Weitere lernst du
+Du bist neu in der Runde? Dann genügt dieser Abschnitt für den Anfang. Alles Weitere lernst du
 unterwegs.
 
 ### Bevor es losgeht
@@ -89,7 +103,7 @@ unterwegs.
    fünf Minuten brauchst du nicht.
 3. **Geh zum Rat.** Mit `/rat` trägst du Klasse, Volk, Versprechen und Namen ein. Nimm dir
    einen Moment Zeit, denn die Wahl gilt für den ganzen Akt. Der Rat tagt nur, solange noch
-   kein Abenteuer läuft.
+   kein Abenteuer läuft. Kommst du später dazu, hilft dir [VS-07](#VS-07).
 
 ### Von Montag bis Sonntag
 
@@ -115,14 +129,14 @@ unterwegs.
 
 > **Am Lagerfeuer**
 >
-> **Hans Martin:** „Ich habe jetzt Rat gesagt. Laut, im Wohnzimmer. Es passiert NICHTS. Gruß,
-> Hans Martin“
+> **Martina Müller:** „Ich habe jetzt Rat gesagt. Laut, im Wohnzimmer. Es passiert NICHTS. Gruß,
+> Martina Müller“
 >
-> **X_X_Shadow_Sniper_X_x:** „du musst schrägstrich rat in den chat schreiben“
+> **x_X_Shadow_Sniper_X_x:** „du musst schrägstrich rat in den chat schreiben“
 >
-> **Hans Martin:** „schrägstrich rat“
+> **Martina Müller:** „schrägstrich rat“
 >
-> **Gloin:** „Fast.“
+> **Gloina:** „Fast.“
 
 ## Akte, Abenteuer und Wochen
 
@@ -130,8 +144,8 @@ unterwegs.
 
 Das Spiel hat drei Zeitebenen:
 
-- **Kampagne:** die ganze, lange Reise. Manches gibt es nur einmal pro Kampagne, etwa die
-  Legendentat ([HT-02](#HT-02)).
+- **Kampagne:** die ganze, lange Reise. Dein Heldenname begleitet dich durch alle ihre Akte
+  ([CH-01](#CH-01)).
 - **Akt:** ein Kapitel der Kampagne aus etwa **fünf Abenteuern**. Zu Beginn wählst du Klasse,
   Volk und Versprechen neu, am Ende steht der Aufstieg ([LV-01](#LV-01)).
 - **Abenteuer** (Quest): die kleinste Einheit der Geschichte, mit Anforderungen an die
@@ -180,8 +194,8 @@ schon zur neuen Woche.
 
 > **Am Lagerfeuer**
 >
-> **Hans Martin:** „Guten Morgen zusammen, ich war GESTERN beim Yoga und trage es heute in
-> Ruhe nach. Das zählt doch noch für letzte Woche? Gruß, Hans Martin“
+> **Martina Müller:** „Guten Morgen zusammen, ich war GESTERN beim Yoga und trage es heute in
+> Ruhe nach. Das zählt doch noch für letzte Woche? Gruß, Martina Müller“
 >
 > Tut es nicht: Gestern war Sonntag, heute beginnt die neue Woche. Der GM verschiebt den
-> Eintrag, und Hans Martin klebt sich einen Zettel an den Kühlschrank.
+> Eintrag, und Martina Müller klebt sich einen Zettel an den Kühlschrank.

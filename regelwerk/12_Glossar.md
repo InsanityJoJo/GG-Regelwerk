@@ -11,7 +11,7 @@ erklären.
 - **Bilbot:** Der Bot im Discord. Er rechnet, zählt und vergisst nichts. Verwandtschaft mit
   einem gewissen Hobbit streitet er ab.
 - **Bot:** Ein Programm, das im Chat auf Befehle antwortet. Es schläft nie und möchte auch
-  keinen Kuchen. Hans Martin hat gefragt.
+  keinen Kuchen. Martina Müller hat gefragt.
 - **Discord:** Das Chatprogramm, in dem die Runde sitzt. Ein Wirtshaus, nur ohne Bier.
 - **Gefährten:** Du und alle anderen, die mitziehen.
 - **GM:** Game Master, die Spielleitung. Der GM erzählt die Geschichte, stellt die Abenteuer
@@ -30,6 +30,8 @@ erklären.
   Karte. Früher hätte man Anschlagbrett gesagt.
 - **Kampagne:** Die ganze Reise, alle Akte zusammen. Wie lang sie wird, weiß nur der GM.
   Vielleicht.
+- **Mittelerde:** Die erste Welt, durch die wir ziehen. Weitere folgen. Vorsicht vor
+  Schmuck, der flüstert.
 - **Nebenquest:** Ein Abstecher für wenige, während die anderen das Abenteuer weiterschleppen
   (Kapitel 9).
 - **Spielwoche:** Montag 00:00 bis Sonntag 23:59 ([GR-02](#GR-02)). Der Sonntagabend ist
@@ -49,8 +51,8 @@ erklären.
   zählt nur, wenn du einen Plan dazu schreibst.
 - **Klasse:** Woraus deine Leistung kommt. Krieger, Waldläufer, Reiter oder Jäger
   ([CH-04](#CH-04)).
-- **Legendentat:** Wie eine Heldentat, nur so groß, dass sogar Gloin die Augenbraue hebt. Eine
-  pro Kampagne ([HT-02](#HT-02)).
+- **Legendentat:** Wie eine Heldentat, nur so groß, dass sogar Gloina die Augenbraue hebt
+  ([HT-02](#HT-02)). Mehrere sind erlaubt. Angeben auch.
 - **Pause und Rast:** Eine Pause gilt für diese Woche ([PA-01](#PA-01)), die Rast für den Rest
   des Akts ([PA-02](#PA-02)). Auf dem Sofa sehen beide gleich aus. Verwechsle sie trotzdem nicht.
 - **Sam:** Der Freund, der dir eine Stufe Schatten abnimmt ([SA-01](#SA-01)). Jeder braucht
@@ -80,7 +82,7 @@ erklären.
 - **min/km:** Minuten pro Kilometer, das Tempo beim Laufen. Eine der wenigen Zahlen im Spiel,
   bei denen kleiner besser ist.
 - **RIR:** Reps in Reserve, auf Deutsch: Wiederholungen, die du noch geschafft hättest. RIR 0
-  heißt, es ging wirklich nichts mehr. Gloin kennt nur RIR 0 und RIR „gleich“.
+  heißt, es ging wirklich nichts mehr. Gloina kennt nur RIR 0 und RIR „gleich“.
 - **Rohpunkte:** Alles, was du geleistet hast. Fürs Abenteuer wird davon manchmal nur ein Teil
   angerechnet ([PU-06](#PU-06)).
 - **Rucking:** Marschieren mit schwerem Rucksack. Zwerge nennen es Spazierengehen.
@@ -91,8 +93,8 @@ erklären.
 
 > **Am Lagerfeuer**
 >
-> **X_X_Shadow_Sniper_X_x:** „wo steht nerf“
+> **x_X_Shadow_Sniper_X_x:** „wo steht nerf“
 >
-> **Gloin:** „Nirgends.“
+> **Gloina:** „Nirgends.“
 >
-> **Hans Martin:** „Was ist denn ein Nerv mit F? Gruß, Hans Martin“
+> **Martina Müller:** „Was ist denn ein Nerv mit F? Gruß, Martina Müller“

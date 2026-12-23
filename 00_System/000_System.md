@@ -29,8 +29,7 @@ später beim „Anti-Carry").
 
 Das Spiel ist zeitlich in drei Ebenen geschachtelt:
 
-- **Kampagne** — das gesamte, langfristige Abenteuer. Manche Dinge gibt es nur
-  *einmal pro Kampagne* (z. B. die Legendentat). Der Heldenname gilt die ganze Kampagne.
+- **Kampagne** — das gesamte, langfristige Abenteuer. Der Heldenname gilt die ganze Kampagne.
 - **Akt** — ein Kapitel der Kampagne, rund **5 Abenteuer (Quests)**. Zu Beginn wählt
   jeder Klasse, Volk und Versprechen neu; am Ende kommt der **Levelaufstieg**, und
   bestimmte Ressourcen (die „Sam"-Hilfe) stehen wieder zur Verfügung.
@@ -282,7 +281,7 @@ Chronologisch Woche für Woche:
 
 ### 6.6 Eidbrecher — der Point of no Return
 **Stufe 4** ist **terminal für den Akt und NICHT erlösbar** — kein 4×-Gehalten, kein Sam.
-Erst der nächste Akt ist ein Neuanfang.
+`/training` und `/extra` sind gesperrt. Erst der nächste Akt ist ein Neuanfang.
 
 ### 6.7 „Stand VOR der Woche"
 Die Boni einer Einheit nutzen Schatten und Streak aus den **abgeschlossenen Vorwochen**.
@@ -390,12 +389,11 @@ bedeutsam, **C** gemeinsam (≥ 2 Spieler). Jede mit **Beschreibung + Plan**; `/
 schreibt fort, der GM bestätigt mit `/htcheck`. Mehrere parallel möglich.
 
 ### 11.2 Legendentaten (`/legendentat`)
-Etwas Außergewöhnliches — **einmal pro Kampagne**. Für den Aufstieg wie eine Heldentat.
+Etwas Außergewöhnliches, **beliebig oft** möglich. Für den Aufstieg wie eine Heldentat.
 
 ### 11.3 Keine automatischen Taten mehr
 Strecken geben einen Distanz-Bonus, lösen aber **keine** Tat aus. Die bis Juli 2026
-automatisch vergebenen Strecken-Taten bleiben als „(automatisch)" erhalten und verbrauchen
-nicht das Recht auf die eigene Legendentat. Siehe [[17_Heldentaten_und_Legendentaten]].
+automatisch vergebenen Strecken-Taten bleiben als „(automatisch)" erhalten. Siehe [[17_Heldentaten_und_Legendentaten]].
 
 ### 11.4 Der Levelaufstieg (am Akt-Ende, `/levelup`)
 Alle drei Bedingungen:

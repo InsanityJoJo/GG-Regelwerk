@@ -110,11 +110,11 @@ Die persönliche Anstrengung erfasst ohnehin die Intensität.
 
 > **Am Lagerfeuer**
 >
-> **X_X_Shadow_Sniper_X_x** läuft 10 km in 50 Minuten, also 5:00 min/km. Sein Tempo-Faktor
+> **x_X_Shadow_Sniper_X_x** läuft 10 km in 50 Minuten, also 5:00 min/km. Sein Tempo-Faktor
 > ist ×1,27, und der Lauf aus Kapitel 4 bringt ihm 355 Punkte. Hätte er sich bei gleicher
 > Intensität 60 Minuten Zeit gelassen, wären es 336.
 >
-> **X_X_Shadow_Sniper_X_x:** „speedrun meta bestätigt“
+> **x_X_Shadow_Sniper_X_x:** „speedrun meta bestätigt“
 
 ### Vergleich mit dir selbst `DI-06`
 

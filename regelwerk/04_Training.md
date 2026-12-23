@@ -51,21 +51,21 @@ Lücke, niemand steht im Schatten:
 
 | Held | Einheit | Minuten und Faktoren | Punkte |
 |---|---|---|---|
-| **Gloin** | 60 min Krafttraining, RIR 2 | 60 min · Intensität&nbsp;×2,0 · Klasse&nbsp;×1,5 · Volk&nbsp;×1,2 · Führerschaft&nbsp;×1,15 | **248** |
-| **X_X_Shadow_Sniper_X_x** | 10 km Lauf in 50 min, nur einzelne Worte | 50 min · Intensität&nbsp;×2,5 · Klasse&nbsp;×1,5 · Führerschaft&nbsp;×1,15 · Distanz&nbsp;×1,3 · Tempo&nbsp;×1,27 | **355** |
-| **Hans Martin** | 45 min Yoga, Konzentration 1,5 | 45 min · Intensität&nbsp;×1,5 · Klasse&nbsp;×1,5 · Führerschaft&nbsp;×1,5 | **152** |
+| **Gloina** | 60 min Krafttraining, RIR 2 | 60 min · Intensität&nbsp;×2,0 · Klasse&nbsp;×1,5 · Volk&nbsp;×1,2 · Führerschaft&nbsp;×1,15 | **248** |
+| **x_X_Shadow_Sniper_X_x** | 10 km Lauf in 50 min, nur einzelne Worte | 50 min · Intensität&nbsp;×2,5 · Klasse&nbsp;×1,5 · Führerschaft&nbsp;×1,15 · Distanz&nbsp;×1,3 · Tempo&nbsp;×1,27 | **355** |
+| **Martina Müller** | 45 min Yoga, Konzentration 1,5 | 45 min · Intensität&nbsp;×1,5 · Klasse&nbsp;×1,5 · Führerschaft&nbsp;×1,5 | **152** |
 | **Rollender Donner** | 40 km Rad mit 300 Höhenmetern im Verein, 100 min | 100 min · Intensität&nbsp;×1,5 · Klasse&nbsp;×1,5 · Volk&nbsp;×1,2 · Führerschaft&nbsp;×1,15 · Distanz&nbsp;×1,8 | **559** |
 
 <!-- tabelle:beispiel_einheiten END -->
 
 > **Am Lagerfeuer**
 >
-> **X_X_Shadow_Sniper_X_x:** „bin 10 km gerannt und der typ auf dem FAHRRAD kriegt mehr???“
+> **x_X_Shadow_Sniper_X_x:** „bin 10 km gerannt und der typ auf dem FAHRRAD kriegt mehr???“
 >
 > **Rollender Donner:** „Der Donner rollte doppelt so lange, kleiner Bruder. Und er rollte
 > nicht allein.“
 >
-> **Hans Martin:** „Ich finde meine Punkte sehr schön. Gruß, Hans Martin“
+> **Martina Müller:** „Ich finde meine Punkte sehr schön. Gruß, Martina Müller“
 
 ### Eine Einheit, mehrere Werte `PU-03`
 
@@ -77,13 +77,13 @@ Versprechen und Führerschaft bleibt es **eine** Einheit.
 
 > **Am Lagerfeuer**
 >
-> **Gloin** war beim Zirkeltraining. 60 Minuten, Kraft 2 und Ausdauer 1. Das sind 40 Minuten
+> **Gloina** war beim Zirkeltraining. 60 Minuten, Kraft 2 und Ausdauer 1. Das sind 40 Minuten
 > Kraft mit Intensität 2,0 und 20 Minuten Ausdauer mit 1,5.
 >
-> Punkte gibt es für beide Anteile. Für sein Versprechen (Intensität 2,0) reicht es nicht:
+> Punkte gibt es für beide Anteile. Für ihr Versprechen (Intensität 2,0) reicht es nicht:
 > Im Schnitt kommt die Einheit auf 1,83.
 >
-> **Gloin:** „Zu viel Gehopse. Zu wenig Eisen.“
+> **Gloina:** „Zu viel Gehopse. Zu wenig Eisen.“
 
 ### Intensität `PU-04`
 
@@ -113,10 +113,10 @@ ist für die andere Schwerstarbeit, und beides wird gleich gewertet.
 
 > **Am Lagerfeuer**
 >
-> **X_X_Shadow_Sniper_X_x:** „lauf war komplett am limit, trag 3,0 ein“
+> **x_X_Shadow_Sniper_X_x:** „lauf war komplett am limit, trag 3,0 ein“
 >
-> **Hans Martin:** „Aber du hast uns doch die GANZE Zeit am Telefon von deinem neuen
-> Computer erzählt. Gruß, Hans Martin“
+> **Martina Müller:** „Aber du hast uns doch die GANZE Zeit am Telefon von deinem neuen
+> Computer erzählt. Gruß, Martina Müller“
 >
 > Wer ganze Sätze spricht, ist höchstens bei ×1,5. Der Talk-Test gewinnt, auch gegen das
 > Ego.

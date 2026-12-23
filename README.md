@@ -1,6 +1,7 @@
 # Großerlacher Gefährten: Grundregelwerk
 
-Regeln für *Großerlacher Gefährten*, ein kollaboratives Fitness-Rollenspiel in Mittelerde.
+Regeln für *Großerlacher Gefährten*, ein kollaboratives Fitness-Rollenspiel. Die erste Reise führt
+durch Mittelerde, weitere Welten folgen.
 Reale Trainingseinheiten bringen Punkte, die Punkte tragen die Gemeinschaft durch ihre
 Abenteuer. Dieses Repo erklärt das ganze Spiel: die Idee, das Erschaffen des Helden und alle
 Regeln. Gerechnet wird vom Discord-Bot **Bilbot**.
@@ -63,9 +64,9 @@ ein eigener Kasten.
 
 | Held | Volk, Klasse | Versprechen | Ton |
 |---|---|---|---|
-| Gloin | Zwerg, Krieger | 3 × 60 min, 2,0 | wortkarg, trocken, Eisen |
-| X_X_Shadow_Sniper_X_x | Elb, Waldläufer | 6 × 60 min, 2,5 (viel zu viel) | Gamer-Slang, alles klein, überschätzt sich |
-| Hans Martin | Hobbit, Jäger | 2 × 45 min, 1,5 | Boomer: förmlich, einzelne Wörter GROSS, unterschreibt mit „Gruß, Hans Martin“ |
+| Gloina | Zwergin, Kriegerin | 3 × 60 min, 2,0 | wortkarg, trocken, Eisen |
+| x_X_Shadow_Sniper_X_x | Elb, Waldläufer | 6 × 60 min, 2,5 (viel zu viel) | Gamer-Slang, alles klein, überschätzt sich |
+| Martina Müller | Hobbit, Jägerin | 2 × 45 min, 1,5 | Boomer: förmlich, einzelne Wörter GROSS, unterschreibt mit „Gruß, Martina Müller“ |
 | Rollender Donner | Mensch, Reiter | 3 × 90 min, 1,5 | pathetisch, spricht von sich als „der Donner“ |
 
 Punkte in den Szenen werden nicht geschätzt: Sie stammen aus

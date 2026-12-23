@@ -57,16 +57,16 @@ passende. Das ist gewollt: wer im Bann steht, trägt wenig zur Quest bei.
 
 > **Am Lagerfeuer**
 >
-> **X_X_Shadow_Sniper_X_x** hatte sechs Einheiten pro Woche versprochen. In der ersten Woche
+> **x_X_Shadow_Sniper_X_x** hatte sechs Einheiten pro Woche versprochen. In der ersten Woche
 > schafft er vier: gebrochen, Stufe 1. In der zweiten sogar fünf. Trotzdem gebrochen, Stufe
 > 2.
 >
-> **X_X_Shadow_Sniper_X_x:** „bro mein lauf gibt nur noch 206 statt 355. ist das ein bug“
+> **x_X_Shadow_Sniper_X_x:** „bro mein lauf gibt nur noch 206 statt 355. ist das ein bug“
 >
 > Kein Fehler. Auf Stufe 2 ist sein Klassen-Bonus weg, und der Führerschaftsbonus ruht. Mit
 > drei versprochenen Einheiten stünde er strahlend da.
 >
-> **Gloin:** „Du heißt Shadow. Was hast du erwartet?“
+> **Gloina:** „Du heißt Shadow. Was hast du erwartet?“
 
 ### Der Weg zurück ins Licht `SC-04`
 
@@ -80,7 +80,8 @@ passende. Das ist gewollt: wer im Bann steht, trägt wenig zur Quest bei.
 ### Eidbrecher `SC-05`
 
 Wer **Stufe 4** erreicht, ist **Eidbrecher**. Für den Rest des Akts trägt er nichts mehr
-bei, und nichts holt ihn zurück, weder gehaltene Wochen noch Sam. Im nächsten Akt beginnt
+bei: `/training` und `/extra` sind gesperrt. Nichts holt ihn zurück, weder gehaltene Wochen
+noch Sam. Im nächsten Akt beginnt
 er beim Rat von Elrond neu.
 
 ## Führerschaft
@@ -145,12 +146,12 @@ das **einmal pro Akt**. Einem Eidbrecher kann auch Sam nicht mehr helfen.
 
 > **Am Lagerfeuer**
 >
-> **Hans Martin:** „Lieber Shadow, ich habe da so einen Knopf gefunden und dir etwas
-> Schatten abgenommen. Kopf hoch! Gruß, Hans Martin“
+> **Martina Müller:** „Lieber Shadow, ich habe da so einen Knopf gefunden und dir etwas
+> Schatten abgenommen. Kopf hoch! Gruß, Martina Müller“
 >
-> Hans Martin ist Klar und seit fünf Wochen dabei, er darf das. Shadow rutscht von Stufe 2
+> Martina Müller ist Klar und seit fünf Wochen dabei, sie darf das. Shadow rutscht von Stufe 2
 > auf Stufe 1. Hält er jetzt zwei Wochen am Stück sein Versprechen, ist er wieder Klar.
 >
-> **X_X_Shadow_Sniper_X_x:** „hans martin du bist ein ehrenmann“
+> **x_X_Shadow_Sniper_X_x:** „martina du bist eine ehrenfrau“
 >
-> **Hans Martin:** „Was ist ein Ehrenmann-Knopf? Gruß, Hans Martin“
+> **Martina Müller:** „Wo ist denn der Ehrenfrau-Knopf? Gruß, Martina Müller“

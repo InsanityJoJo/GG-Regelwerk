@@ -18,7 +18,7 @@
 | `/rast` | den Rest des Akts aussetzen |
 | `/sam` | einem Gefährten eine Schatten-Stufe abnehmen |
 | `/heldentat` | eine Heldentat festlegen |
-| `/legendentat` | deine Legendentat festlegen (einmal pro Kampagne) |
+| `/legendentat` | eine Legendentat festlegen |
 | `/plan` | den Plan einer offenen Tat fortschreiben |
 | `/sidequest` | eine Nebenquest antreten, beitreten oder abbrechen |
 | `/levelup` | einen Aufstieg einlösen |

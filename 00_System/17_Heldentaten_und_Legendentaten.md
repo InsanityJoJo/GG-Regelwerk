@@ -22,7 +22,7 @@ Eine Heldentat ist eine sportliche oder persönliche Leistung, die ein Spieler s
 
 Ein Spieler kann **mehrere Heldentaten parallel** verfolgen — z.B. abnehmen, kräftiger werden und beweglicher werden — und alle als eigene Heldentaten festhalten.
 
-**Im Bot:** `/heldentat` (Kategorie wählen, Beschreibung + Plan), `/plan` (Plan einer offenen Tat fortschreiben), `/legendentat` (einmal pro Kampagne). Erreicht ist eine Tat erst, wenn der GM sie mit `/htcheck` bestätigt. Eine große Strecke gibt einen Distanz-Bonus auf die Punkte, löst aber **keine** Tat aus — Taten sind immer selbstgewählt. Alte, bis Juli 2026 automatisch vergebene Strecken-Taten bleiben als „(automatisch)“ erhalten.
+**Im Bot:** `/heldentat` (Kategorie wählen, Beschreibung + Plan), `/plan` (Plan einer offenen Tat fortschreiben), `/legendentat` (beliebig oft). Erreicht ist eine Tat erst, wenn der GM sie mit `/htcheck` bestätigt. Eine große Strecke gibt einen Distanz-Bonus auf die Punkte, löst aber **keine** Tat aus — Taten sind immer selbstgewählt. Alte, bis Juli 2026 automatisch vergebene Strecken-Taten bleiben als „(automatisch)“ erhalten.
 
 Heldentaten kommen in drei Kategorien.
 
@@ -170,7 +170,7 @@ In der narrativen Übersetzung wird der Plan zu einer Heldenreise im Kleinen. We
 
 ## Was eine Legendentat ist
 
-Eine Legendentat ist eine außergewöhnliche, herausragende Leistung. Jeder Spieler hat während der gesamten Kampagne nur eine (`/legendentat`, ohne Kategorie). Für den Levelaufstieg zählt sie wie eine Heldentat; wann sie in der Geschichte ihren Platz findet, entscheidet der GM.
+Eine Legendentat ist eine außergewöhnliche, herausragende Leistung. Festgelegt wird sie mit `/legendentat` (ohne Kategorie), **beliebig oft**: Wer konstant Legendentaten bringt, darf das. Für den Levelaufstieg zählt sie wie eine Heldentat; wann sie in der Geschichte ihren Platz findet, entscheidet der GM.
 
 Eine Legendentat hat drei Merkmale:
 

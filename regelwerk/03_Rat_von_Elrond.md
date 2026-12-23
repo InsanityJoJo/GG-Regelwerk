@@ -9,12 +9,22 @@
 
 Mit `/rat` trittst du zu Beginn eines Akts vor den Rat: du wählst Klasse und Volk und
 gibst dein **Versprechen** ab. Das geht **einmal pro Akt** und nur, **solange noch kein
-Abenteuer läuft**. Wer zu spät kommt, wendet sich an den GM.
+Abenteuer läuft**. Wer später dazukommt, findet bei [VS-07](#VS-07) den Weg.
 
 Während des Akts lässt sich das Versprechen **nicht ändern**, sonst würde es beliebig.
 Zwischen den Akten darfst du es frei anpassen, auch nach unten. Wer ehrlich kleiner
 verspricht, verliert nichts: Ein realistisches Wort, das hält, ist mehr wert als ein
 ehrgeiziges, das bricht.
+
+### Später dazukommen `VS-07`
+
+Normalerweise steigen **alle zu Beginn eines Akts** ein, denn die Geschichte zieht sich durch
+den ganzen Akt. Spätestens zum nächsten Akt tagt der Rat wieder für alle.
+
+In Ausnahmefällen geht es auch mittendrin: Sobald ein Abenteuer geschafft ist und das nächste
+noch **nicht begonnen** hat, ist `/rat` wieder offen. Sag dem GM vorher Bescheid. Er setzt die
+Wochen, die du verpasst hast, auf **Pause**. So startest du frisch, ohne Schatten für eine
+Zeit, in der du noch gar nicht dabei warst.
 
 ## Das Versprechen
 
@@ -35,18 +45,18 @@ ein gebrochenes großes.
 
 > **Am Lagerfeuer**
 >
-> **Gloin:** „Drei Einheiten. 60 Minuten. Intensität 2,0.“
+> **Gloina:** „Drei Einheiten. 60 Minuten. Intensität 2,0.“
 >
-> **Hans Martin:** „Zwei Einheiten je 45 Minuten bei 1,5, dienstags und donnerstags. Gruß,
-> Hans Martin“
+> **Martina Müller:** „Zwei Einheiten je 45 Minuten bei 1,5, dienstags und donnerstags. Gruß,
+> Martina Müller“
 >
 > **Rollender Donner:** „Dreimal 90 Minuten, Intensität 1,5. So spricht der Donner.“
 >
-> **X_X_Shadow_Sniper_X_x:** „6 einheiten, 60 min, 2,5. easy“
+> **x_X_Shadow_Sniper_X_x:** „6 einheiten, 60 min, 2,5. easy“
 >
-> **Gloin:** „Wie oft läufst du jetzt?“
+> **Gloina:** „Wie oft läufst du jetzt?“
 >
-> **X_X_Shadow_Sniper_X_x:** „so drei mal. wieso“
+> **x_X_Shadow_Sniper_X_x:** „so drei mal. wieso“
 >
 > Merkt euch diese Zahlen. Wir sehen sie im Kapitel über den Schatten wieder.
 
@@ -89,16 +99,16 @@ Helden-Dashboard und erinnern dich und die anderen daran, worum es geht.
 
 > **Am Lagerfeuer**
 >
-> **Hans Martin** hat sein Wort der Gefährten sorgfältig aufgeschrieben:
+> **Martina Müller** hat ihr Wort der Gefährten sorgfältig aufgeschrieben:
 >
 > *Was ich gebe:* „Zweimal pro Woche Gymnastik oder Yoga, je 45 Minuten.“
 >
 > *Was ich dafür aufbringe:* „Dienstags verzichte ich auf die Vorabendserie.“
 >
-> *Was es mir bedeutet:* „Ich möchte mir mit 80 noch selbst die Schuhe binden. Gruß, Hans
-> Martin“
+> *Was es mir bedeutet:* „Ich möchte mir mit 80 noch selbst die Schuhe binden. Gruß, Martina
+> Müller“
 >
-> Danach war es am Feuer eine Weile still. Gloin hatte etwas im Auge.
+> Danach war es am Feuer eine Weile still. Gloina hatte etwas im Auge.
 
 ### Was Bilbot dazu meldet `VS-05`
 

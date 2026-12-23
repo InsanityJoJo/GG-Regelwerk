@@ -64,14 +64,14 @@ Helden zählt jeder Punkt ([PU-06](#PU-06)).
 
 > **Am Lagerfeuer**
 >
-> Das Tor von Moria verlangt 1000 Kraft. **Gloin** stemmt ganz allein 900 Rohpunkte.
+> Das Tor von Moria verlangt 1000 Kraft. **Gloina** stemmt ganz allein 900 Rohpunkte.
 >
-> **Gloin:** „Fast fertig.“
+> **Gloina:** „Fast fertig.“
 >
-> Nicht ganz. Für das Abenteuer zählen davon 500, und mehr geht für ihn nicht. Die andere
+> Nicht ganz. Für das Abenteuer zählen davon 500, und mehr geht für sie nicht. Die andere
 > Hälfte müssen die Gefährten bringen.
 >
-> **Hans Martin:** „Ich habe noch zwei Hanteln im Keller, die blauen. Gruß, Hans Martin“
+> **Martina Müller:** „Ich habe noch zwei Hanteln im Keller, die blauen. Gruß, Martina Müller“
 
 ### Der Höchstanteil gehört zum Abenteuer `AC-02`
 
@@ -96,7 +96,7 @@ Extras. Gewertet wird ab der ersten **vollen** Woche des Abenteuers.
 
 > **Am Lagerfeuer**
 >
-> **Hans Martin:** „200 Punkte Ausdauer? Ich mache doch GYMNASTIK! Gruß, Hans Martin“
+> **Martina Müller:** „200 Punkte Ausdauer? Ich mache doch GYMNASTIK! Gruß, Martina Müller“
 >
 > Kein Problem: Extras zählen mit. An sechs Tagen je 10.000 Schritte sind sechsmal 35, also
 > 210 Punkte. Die Schwarzen Reiter haben selten jemanden so gemütlich fliehen sehen.

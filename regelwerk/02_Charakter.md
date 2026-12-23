@@ -25,16 +25,16 @@ Geschichte ein.
 
 > **Am Lagerfeuer**
 >
-> **Gloin** hebt Eisen. Also Krieger. Das Eisen ist schwer und kommt von außen. Also Zwerg.
-> Er war nach einer halben Minute fertig.
+> **Gloina** hebt Eisen. Also Kriegerin. Das Eisen ist schwer und kommt von außen. Also
+> Zwergin. Sie war nach einer halben Minute fertig.
 >
-> **Hans Martin** macht zweimal die Woche Gymnastik und fällt nie aus. Körperkontrolle heißt
-> Jäger, Beständigkeit heißt Hobbit. „Und es gibt ein ZWEITES Frühstück! Gruß, Hans Martin“
+> **Martina Müller** macht zweimal die Woche Gymnastik und fällt nie aus. Körperkontrolle heißt
+> Jäger, Beständigkeit heißt Hobbit. „Und es gibt ein ZWEITES Frühstück! Gruß, Martina Müller“
 >
 > **Rollender Donner** fährt Rennrad mit seinem Verein. Ein Rad trägt ihn, Freunde begleiten
 > ihn: Reiter und Mensch. „Der Donner rollt nie allein.“
 >
-> **X_X_Shadow_Sniper_X_x** läuft, also Waldläufer. Und das Volk? „elb. bester skin.“
+> **x_X_Shadow_Sniper_X_x** läuft, also Waldläufer. Und das Volk? „elb. bester skin.“
 > Das wird er noch bereuen ([CH-16](#CH-16)).
 
 <!-- seitenumbruch -->
@@ -94,12 +94,12 @@ bringen Punkte, nur eben ohne den Bonus. Und im nächsten Akt darfst du neu wäh
 
 > **Am Lagerfeuer**
 >
-> **Hans Martin:** „Ich habe den Test gemacht und bin zu 50 % Elb und zu 50 % Hobbit. Kann ich
-> beides nehmen? Gruß, Hans Martin“
+> **Martina Müller:** „Ich habe den Test gemacht und bin zu 50 % Elb und zu 50 % Hobbit. Kann ich
+> beides nehmen? Gruß, Martina Müller“
 >
-> **Gloin:** „Nein.“
+> **Gloina:** „Nein.“
 >
-> **Hans Martin:** „Dann nehme ich das mit dem Frühstück.“
+> **Martina Müller:** „Dann nehme ich das mit dem Frühstück.“
 
 Auf den nächsten Seiten steht jede Klasse und jedes Volk noch einmal ausführlich.
 
@@ -177,12 +177,12 @@ auftauchen.
 
 > **Am Lagerfeuer**
 >
-> **X_X_Shadow_Sniper_X_x:** „heute 40 km mit dem rad. waldläufer bonus safe“
+> **x_X_Shadow_Sniper_X_x:** „heute 40 km mit dem rad. waldläufer bonus safe“
 >
 > **Rollender Donner:** „Das Rad ist das Reich der Reiter. Zu Fuß jedoch, kleiner Bruder,
 > gehört der Wald dir.“
 >
-> **X_X_Shadow_Sniper_X_x:** „nerf reiter“
+> **x_X_Shadow_Sniper_X_x:** „nerf reiter“
 >
 > Die Tour bringt trotzdem Punkte, nur eben ohne ×1,5.
 
@@ -322,11 +322,11 @@ dabei?*
 > **Rollender Donner:** „An der Ampel traf der Donner einen alten Freund. Seite an Seite
 > rollten sie dahin.“
 >
-> **Gloin:** „Wie weit?“
+> **Gloina:** „Wie weit?“
 >
 > **Rollender Donner:** „Bis zur nächsten Ampel.“
 >
-> **Gloin:** „Kein Bonus.“
+> **Gloina:** „Kein Bonus.“
 
 ### Menschen `CH-15`
 
@@ -374,13 +374,13 @@ Kraftfokus).
 
 > **Am Lagerfeuer**
 >
-> **X_X_Shadow_Sniper_X_x:** „warum krieg ich beim laufen kein ×1,2. bin ich elb oder nicht“
+> **x_X_Shadow_Sniper_X_x:** „warum krieg ich beim laufen kein ×1,2. bin ich elb oder nicht“
 >
 > Ist er. Aber beim Laufen bewegt er sich fort, sein Körper ist nicht die Last. An der
 > Klimmzugstange passt der Elb, dafür passt dort der Waldläufer nicht. Zusammen treffen sich
 > die beiden fast nie. Erlaubt ist die Kombination, günstig ist sie nicht.
 >
-> **X_X_Shadow_Sniper_X_x:** „ok nächsten akt wird umgeskillt“
+> **x_X_Shadow_Sniper_X_x:** „ok nächsten akt wird umgeskillt“
 
 ### Zwerge `CH-17`
 
@@ -422,13 +422,13 @@ gezogene Last.
 
 > **Am Lagerfeuer**
 >
-> **Gloin:** „Umzug bei Hans Martin. Vierter Stock. Waschmaschine. Drei Stunden.“
+> **Gloina:** „Umzug bei Martina. Vierter Stock. Waschmaschine. Drei Stunden.“
 >
 > Schweres Heben und Tragen passt zum Krieger, stundenlange Last von außen zum Zwerg. Beides
 > zusammen ergibt ×1,8.
 >
-> **Hans Martin:** „Nochmals HERZLICHEN Dank! Am Samstag kommt dann das Klavier. Gruß, Hans
-> Martin“
+> **Martina Müller:** „Nochmals HERZLICHEN Dank! Am Samstag kommt dann das Klavier. Gruß, Martina
+> Müller“
 
 ### Hobbits halten durch `CH-07`
 
@@ -446,9 +446,9 @@ Wer regelmäßig trainiert, holt als Hobbit am Ende oft mehr heraus als jedes an
 
 > **Am Lagerfeuer**
 >
-> **Hans Martin:** „Ich mache einfach jede Woche meine Gymnastik. Mehr ist da nicht. Gruß,
-> Hans Martin“
+> **Martina Müller:** „Ich mache einfach jede Woche meine Gymnastik. Mehr ist da nicht. Gruß,
+> Martina Müller“
 >
-> **X_X_Shadow_Sniper_X_x:** „moment. der hat nach fünf wochen ×1,5 auf ALLES?“
+> **x_X_Shadow_Sniper_X_x:** „moment. die hat nach fünf wochen ×1,5 auf ALLES?“
 >
-> **Gloin:** „Er war halt da.“
+> **Gloina:** „Sie war halt da.“

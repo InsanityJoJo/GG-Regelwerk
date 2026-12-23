@@ -25,16 +25,16 @@ Du kannst mehrere Taten parallel verfolgen.
 
 > **Am Lagerfeuer**
 >
-> **Gloin (A):** „Kreuzheben. Doppeltes Körpergewicht.“
+> **Gloina (A):** „Kreuzheben. Doppeltes Körpergewicht.“
 >
-> **X_X_Shadow_Sniper_X_x (A):** „halbmarathon unter 1:45“
+> **x_X_Shadow_Sniper_X_x (A):** „halbmarathon unter 1:45“
 >
 > **Rollender Donner (A):** „200 Kilometer an einem Tag. Von Sonnenaufgang bis zum letzten
 > Grollen.“
 >
-> **Hans Martin (B):** „30 Tage lang täglich 20 Minuten Mobility. Gruß, Hans Martin“
+> **Martina Müller (B):** „30 Tage lang täglich 20 Minuten Mobility. Gruß, Martina Müller“
 >
-> **Gloin und Hans Martin (C):** Gemeinsam bouldern gehen. Es war Hans Martins Idee.
+> **Gloina und Martina Müller (C):** Gemeinsam bouldern gehen. Es war Martina Müllers Idee.
 
 ### Ohne Plan ist es ein Wunsch `HT-05`
 
@@ -57,8 +57,9 @@ Mit `/plan` schreibst du den Plan fort, solange die Tat offen ist, am besten reg
 
 ### Die Legendentat `HT-02`
 
-Eine **Legendentat** ist eine außergewöhnliche Leistung. Jeder hat **eine pro Kampagne**
-(`/legendentat`). Sie hat drei Merkmale:
+Eine **Legendentat** ist eine außergewöhnliche Leistung. Du legst sie mit `/legendentat`
+fest, und zwar **so oft du willst**: Wer immer wieder Legendäres leistet, darf das auch immer
+wieder eintragen. Sie hat drei Merkmale:
 
 1. **Lange Vorbereitung:** Monate, nicht Wochen.
 2. **Du setzt dich aus:** Wettkampf, Prüfung, Vorführung.
@@ -79,8 +80,7 @@ erreicht. Sie erscheint auf deiner Karte im Helden-Dashboard.
 ### Alte Strecken-Taten bleiben `HT-04`
 
 Früher vergab Bilbot Heldentaten automatisch für lange Strecken. Diese Taten bleiben euch
-als „(automatisch)“ erhalten. Eine alte automatische Legendentat verbraucht **nicht** dein
-Recht auf eine selbstgewählte.
+als „(automatisch)“ erhalten.
 
 ### Verfehlt ist nicht gebrochen `HT-06`
 
@@ -110,16 +110,16 @@ in Ausdauer zählt jede Ausdauer-Einheit ×1,1, nach dem zweiten ×1,2. Dazu ste
 >
 > Der Akt ist zu Ende, und Bilbot zählt nach:
 >
-> **Gloin** hat sein Kreuzheben geschafft und ist Klar. Er steigt auf und wählt Kraft. Sein
+> **Gloina** hat ihr Kreuzheben geschafft und ist Klar. Sie steigt auf und wählt Kraft. Ihr
 > Training aus Kapitel 4 bringt künftig 273 statt 248 Punkte.
 >
-> **Hans Martin** hat 30 Tage durchgehalten und ist Klar. Auch er steigt auf. „Ich bin jetzt
-> LEVEL 2! Was mache ich damit? Gruß, Hans Martin“
+> **Martina Müller** hat 30 Tage durchgehalten und ist Klar. Auch sie steigt auf. „Ich bin jetzt
+> LEVEL 2! Was mache ich damit? Gruß, Martina Müller“
 >
 > **Rollender Donner** kam 180 Kilometer weit. Sein Versprechen hat er gehalten, die Tat
 > nicht. Kein Aufstieg, aber auch kein Schatten. Er nimmt sie in den nächsten Akt mit.
 >
-> **X_X_Shadow_Sniper_X_x** ist den Halbmarathon in 1:43 gelaufen. Doch die letzte Woche hat
+> **x_X_Shadow_Sniper_X_x** ist den Halbmarathon in 1:43 gelaufen. Doch die letzte Woche hat
 > er gebrochen, Stufe 1. Kein Aufstieg. „nächster akt. drei einheiten. versprochen“
 
 ### Den Aufstieg einlösen `LV-03`

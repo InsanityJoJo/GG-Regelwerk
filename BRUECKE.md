@@ -55,6 +55,7 @@ von Hand gepflegt, sondern von `bilbot/tools/regelwerk_tabellen.py` aus dem Code
 | VS-04 | Wofür du trainierst | `commands/rat.py`, `group_dashboard.py:render_player_card` | `test_group_dashboard.py` |
 | VS-05 | Was Bilbot dazu meldet | `promise_notice.py`, `scheduler.py`, `db.py:wochen_urteil` | `test_promise_notice.py` |
 | VS-06 | Ein Werkzeug für dich, keine Kontrolle | — (Grundsatz) | — |
+| VS-07 | Später dazukommen | `commands/rat.py` | — |
 
 ## 4 · Training und Punkte
 
@@ -95,7 +96,7 @@ von Hand gepflegt, sondern von `bilbot/tools/regelwerk_tabellen.py` aus dem Code
 | SC-02 | Schatten wirkt ab der Folgewoche | `calc.py:derive_weeks` | `test_calc.py`, `test_quest_week_factors.py` |
 | SC-03 | Fünf Stufen der Dunkelheit | `calc.py:SCHATTEN_NAMEN`, `calc.py:klassen_faktor` | `test_calc.py` |
 | SC-04 | Der Weg zurück ins Licht | `calc.py:derive_weeks` | `test_calc.py` |
-| SC-05 | Eidbrecher | `calc.py:derive_weeks` | `test_calc.py` |
+| SC-05 | Eidbrecher | `calc.py:derive_weeks`, `db.py:ist_eidbrecher` | `test_calc.py`, `test_rast.py` |
 | FU-01 | Der Führerschaftsbonus | `calc.py:streak_faktor`, `calc.py:derive_weeks` | `test_calc.py` |
 | FU-02 | Im Schatten ruht die Führung | `calc.py:streak_faktor` | `test_calc.py` |
 | PA-01 | Pause | `db.py:consecutive_pause_weeks`, `db.py:MAX_CONSEC_PAUSE`, `commands/player.py` | `test_rast.py` |
@@ -138,9 +139,9 @@ von Hand gepflegt, sondern von `bilbot/tools/regelwerk_tabellen.py` aus dem Code
 | ID | Regel | Code | Tests |
 |---|---|---|---|
 | HT-01 | Heldentaten wählst du selbst | `commands/heldentat.py`, `db.py:insert_heldentat` | — |
-| HT-02 | Die Legendentat | `db.py:player_has_legendentat`, `commands/heldentat.py` | — |
+| HT-02 | Die Legendentat | `commands/heldentat.py`, `db.py:insert_heldentat` | — |
 | HT-03 | Der GM bestätigt | `commands/heldentat.py` | — |
-| HT-04 | Alte Strecken-Taten bleiben | `db.py:_migrate_distance_feats`, `db.py:player_has_legendentat` | `test_distance_feat_migration.py` |
+| HT-04 | Alte Strecken-Taten bleiben | `db.py:_migrate_distance_feats` | `test_distance_feat_migration.py` |
 | HT-05 | Ohne Plan ist es ein Wunsch | `commands/heldentat.py` | — |
 | HT-06 | Verfehlt ist nicht gebrochen | — (GM) | — |
 | LV-01 | Drei Bedingungen | `db.py:levelup_eligibility`, `db.py:heldentat_reached_in_act` | — |

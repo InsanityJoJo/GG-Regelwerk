@@ -60,16 +60,16 @@ erledigt werden.
 
 > **Am Lagerfeuer**
 >
-> **Gloin** und **Rollender Donner** ziehen zum alten Wachturm. Verlangt sind zusammen 500
+> **Gloina** und **Rollender Donner** ziehen zum alten Wachturm. Verlangt sind zusammen 500
 > Ausdauer, 400 haben sie schon.
 >
 > Der Donner fährt eine Tour über 250 Punkte. 100 davon machen die Aufgabe voll, die übrigen
 > 150 fließen ins Abenteuer.
 >
-> Gloin war am Tag davor beim Krafttraining. Kraft verlangt der Wachturm aber nicht. Seinem
-> Helden bleiben die Punkte, für Turm und Abenteuer sind sie verfallen.
+> Gloina war am Tag davor beim Krafttraining. Kraft verlangt der Wachturm aber nicht. Ihrer
+> Heldin bleiben die Punkte, für Turm und Abenteuer sind sie verfallen.
 >
-> **Gloin:** „Nächstes Mal lese ich den Aushang.“
+> **Gloina:** „Nächstes Mal lese ich den Aushang.“
 
 ### Mindest-Intensität `SQ-06`
 
