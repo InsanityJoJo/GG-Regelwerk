@@ -3,7 +3,7 @@
     python werkzeuge/titelblatt_bauen.py [B B_gross …]
 
 Ergebnis: bilder/Titelblatt/Entwuerfe/titelblatt_<Version>.jpg (3072 x 4608).
-Version B ist das Titelblatt des Regelwerks und landet zusätzlich in bilder/Titelblatt/titelblatt.jpg.
+Version B_G03_vorne ist das Titelblatt des Regelwerks und landet zusätzlich in bilder/Titelblatt/titelblatt.jpg.
 Koordinaten sind Pixel der Ebene 1 (1024 x 1536). Braucht Pillow und numpy.
 Wichtiges liegt zwischen y = 44 und 1492, damit der A4-Beschnitt nichts trifft.
 """
@@ -15,7 +15,7 @@ from PIL import Image, ImageChops, ImageDraw, ImageEnhance, ImageFilter
 
 ORDNER = Path(__file__).resolve().parent.parent / "bilder" / "Titelblatt"
 Z = 3  # Ausgabe dreimal so groß wie Ebene 1, damit die Figuren beim Zoomen scharf bleiben
-GEWAEHLT = "B"
+GEWAEHLT = "B_G03_vorne"
 
 # Höhe eines Erwachsenen im Original, damit alle Gruppen im selben Maßstab stehen
 ERWACHSEN = {"G01": 1475, "G02": 1430, "G03": 1450, "G04": 1500,
