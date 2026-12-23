@@ -39,7 +39,7 @@ von dem, was dich stark macht:
 | 0 | Klar | ×1,5 | ×1,0 | aktiv |
 | 1 | Erste Flüstern | ×1,5 | ×1,0 | pausiert |
 | 2 | Schatten naht | ×1,0 | ×1,0 | pausiert |
-| 3 | Im Bann | ×0,5 | ×1,0 | pausiert |
+| 3 | Im Bann | ×0,5 | ×0,5 | pausiert |
 | 4 | Eidbrecher | scheidet aus | scheidet aus | entfällt |
 
 <!-- tabelle:schattenstufen END -->
@@ -52,8 +52,8 @@ Wie es sich anfühlt:
 - **Im Bann:** Du trägst den Ring spürbar. Die anderen schauen dich an und sagen nichts.
 - **Eidbrecher:** Dein Schatten geht dir voraus.
 
-Auf *Im Bann* ist eine Aktivität, die **nicht** zu deiner Klasse passt, mehr wert als eine
-passende. Das ist gewollt: wer im Bann steht, trägt wenig zur Quest bei.
+Auf *Im Bann* zählt **jede** Einheit nur noch die **Hälfte**, ob sie zu deiner Klasse passt
+oder nicht. Wer im Bann steht, trägt wenig zum Abenteuer bei.
 
 > **Am Lagerfeuer**
 >
@@ -147,11 +147,11 @@ das **einmal pro Akt**. Einem Eidbrecher kann auch Sam nicht mehr helfen.
 > **Am Lagerfeuer**
 >
 > **Martina Müller:** „Lieber Shadow, ich habe da so einen Knopf gefunden und dir etwas
-> Schatten abgenommen. Kopf hoch! Gruß, Martina Müller“
+> Schatten abgenommen. Kopf hoch! Live, Love, Lachen!“
 >
 > Martina Müller ist Klar und seit fünf Wochen dabei, sie darf das. Shadow rutscht von Stufe 2
 > auf Stufe 1. Hält er jetzt zwei Wochen am Stück sein Versprechen, ist er wieder Klar.
 >
 > **x_X_Shadow_Sniper_X_x:** „martina du bist eine ehrenfrau“
 >
-> **Martina Müller:** „Wo ist denn der Ehrenfrau-Knopf? Gruß, Martina Müller“
+> **Martina Müller:** „Wo ist denn der Ehrenfrau-Knopf? GaLiGrü, Martina“

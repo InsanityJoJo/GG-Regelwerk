@@ -65,7 +65,7 @@ Lücke, niemand steht im Schatten:
 > **Rollender Donner:** „Der Donner rollte doppelt so lange, kleiner Bruder. Und er rollte
 > nicht allein.“
 >
-> **Martina Müller:** „Ich finde meine Punkte sehr schön. Gruß, Martina Müller“
+> **Martina Müller:** „Ich finde meine Punkte sehr schön. Live, Love, Lachen!“
 
 ### Eine Einheit, mehrere Werte `PU-03`
 
@@ -116,7 +116,7 @@ ist für die andere Schwerstarbeit, und beides wird gleich gewertet.
 > **x_X_Shadow_Sniper_X_x:** „lauf war komplett am limit, trag 3,0 ein“
 >
 > **Martina Müller:** „Aber du hast uns doch die GANZE Zeit am Telefon von deinem neuen
-> Computer erzählt. Gruß, Martina Müller“
+> Computer erzählt. GaLiGrü, Martina“
 >
 > Wer ganze Sätze spricht, ist höchstens bei ×1,5. Der Talk-Test gewinnt, auch gegen das
 > Ego.

@@ -29,13 +29,13 @@ Geschichte ein.
 > Zwergin. Sie war nach einer halben Minute fertig.
 >
 > **Martina Müller** macht zweimal die Woche Gymnastik und fällt nie aus. Körperkontrolle heißt
-> Jäger, Beständigkeit heißt Hobbit. „Und es gibt ein ZWEITES Frühstück! Gruß, Martina Müller“
+> Jäger, Beständigkeit heißt Hobbit. „Und es gibt ein ZWEITES Frühstück! Live, Love, Lachen!“
 >
 > **Rollender Donner** fährt Rennrad mit seinem Verein. Ein Rad trägt ihn, Freunde begleiten
 > ihn: Reiter und Mensch. „Der Donner rollt nie allein.“
 >
 > **x_X_Shadow_Sniper_X_x** läuft, also Waldläufer. Und das Volk? „elb. bester skin.“
-> Das wird er noch bereuen ([CH-16](#CH-16)).
+> Ob das gut geht, klärt sich bei [CH-16](#CH-16).
 
 <!-- seitenumbruch -->
 
@@ -79,6 +79,7 @@ Keine Vorschrift, nur ein Vorschlag, der meistens gut aufgeht:
 | Klimmzüge, Liegestütze, Dips | Krieger | Elb |
 | Boxen oder Judo im Verein | Krieger | Mensch |
 | Laufen, meistens allein | Waldläufer | Hobbit |
+| Laufen, dazu Calisthenics oder Yoga | Waldläufer | Elb |
 | Lauftreff oder Fußball im Verein | Waldläufer | Mensch |
 | Bergwandern oder Marsch mit schwerem Rucksack | Waldläufer | Zwerg |
 | Mit dem Rad zur Arbeit | Reiter | Hobbit |
@@ -89,19 +90,17 @@ Keine Vorschrift, nur ein Vorschlag, der meistens gut aufgeht:
 | Tanzkurs oder Yogakurs | Jäger | Mensch |
 | Von allem etwas | was am häufigsten vorkommt | Hobbit |
 
-Die Wahl macht dich nicht schlechter in allem anderen. Auch Einheiten, die nicht passen,
-bringen Punkte, nur eben ohne den Bonus. Und im nächsten Akt darfst du neu wählen.
+Auch Einheiten, die nicht passen, bringen Punkte, nur eben ohne den Bonus. Im nächsten Akt darfst
+du neu wählen. Und wenn dein Herz für eine andere Kombination schlägt: [CH-18](#CH-18).
 
 > **Am Lagerfeuer**
 >
 > **Martina Müller:** „Ich habe den Test gemacht und bin zu 50 % Elb und zu 50 % Hobbit. Kann ich
-> beides nehmen? Gruß, Martina Müller“
+> beides nehmen? GaLiGrü, Martina“
 >
 > **Gloina:** „Nein.“
 >
 > **Martina Müller:** „Dann nehme ich das mit dem Frühstück.“
-
-Auf den nächsten Seiten steht jede Klasse und jedes Volk noch einmal ausführlich.
 
 ## Name, Klasse und Volk
 
@@ -128,6 +127,28 @@ Klasse und Volk sind zwei **unabhängige** Fragen an dieselbe Einheit:
 Weil beide Achsen unabhängig sind, ist **jede Kombination sinnvoll**: vom
 Waldläufer-Zwerg (Marsch mit schwerem Rucksack) über den Krieger-Menschen (Kampfsport im
 Verein) bis zum Jäger-Elben (Turnen).
+
+### Hör ruhig auf dein Herz `CH-18`
+
+Die Vorschläge auf der Seite davor bringen meistens die meisten Punkte. Mehr aber auch nicht.
+Reizt dich ein Zwerg-Waldläufer oder ein Elb-Waldläufer, dann **spiel ihn**. Vielleicht
+sammelst du etwas weniger Punkte. Das macht nichts: Niemand vergleicht, und ein Held, auf den
+du Lust hast, trainiert öfter als einer, den du dir ausgerechnet hast.
+
+Klasse und Volk müssen auch nicht in **derselben** Einheit zusammenkommen. Sie dürfen zwei
+Seiten von dir zeigen:
+
+- **Elb-Waldläufer:** Du läufst viel, arbeitest nebenher aber ständig an deiner
+  Körperkontrolle. Beim Laufen hilft dir die Klasse, bei Klimmzügen und Yoga das Volk.
+- **Zwerg-Waldläufer:** Du läufst unter der Woche und gehst am Wochenende mit schwerem
+  Rucksack in die Berge oder an die Hantel.
+- **Mensch-Jäger:** Du übst Handstand für dich allein und spielst donnerstags mit den anderen
+  Volleyball.
+
+Der stärkste Läufer unserer Runde ist übrigens **Elb-Waldläufer**. Neben dem Laufen macht er
+Calisthenics und Yoga, und das passt wunderbar zu ihm.
+
+### Zwei Fragen beim Eintragen
 
 Beim Eintragen fragt Bilbot beides getrennt: „Passt die Einheit zu deiner Klasse?“ und
 „Passt sie zu deinem Volk?“. Du antwortest selbst, nach den Regeln dieses Kapitels und
@@ -366,8 +387,9 @@ ist.
 **Testfrage: Körper oder Fortbewegung?** Klimmzugstange, Ringe und Barren zählen: Sie hängen
 dich nur auf, gestemmt wird *dein* Gewicht. Ein **Springseil zählt nicht**: Da bewegst du
 dich fort, dein Körper ist nicht die Last. Aus demselben Grund passt der Elb selten zu
-**Laufen** oder **Radfahren**. Wer das hauptsächlich macht, ist als Mensch oder Hobbit
-meist besser aufgehoben.
+**Laufen** oder **Radfahren**. Machst du **nur** das, bekommst du als Mensch oder Hobbit
+meist mehr Punkte. Trainierst du daneben mit dem eigenen Körper, passt der Elb gut dazu
+([CH-18](#CH-18)).
 
 **Starke Kombinationen:** Elb-Jäger (Turnen, Handstand) und Elb-Krieger (Calisthenics mit
 Kraftfokus).
@@ -377,10 +399,12 @@ Kraftfokus).
 > **x_X_Shadow_Sniper_X_x:** „warum krieg ich beim laufen kein ×1,2. bin ich elb oder nicht“
 >
 > Ist er. Aber beim Laufen bewegt er sich fort, sein Körper ist nicht die Last. An der
-> Klimmzugstange passt der Elb, dafür passt dort der Waldläufer nicht. Zusammen treffen sich
-> die beiden fast nie. Erlaubt ist die Kombination, günstig ist sie nicht.
+> Klimmzugstange ist es umgekehrt: Dort passt der Elb und der Waldläufer nicht. Wer beides
+> trainiert, hat von beidem etwas. Shadow läuft bisher nur.
 >
-> **x_X_Shadow_Sniper_X_x:** „ok nächsten akt wird umgeskillt“
+> **x_X_Shadow_Sniper_X_x:** „ok dann halt noch klimmzüge. wie viele sind gut“
+>
+> **Gloina:** „Mehr.“
 
 ### Zwerge `CH-17`
 
@@ -427,8 +451,7 @@ gezogene Last.
 > Schweres Heben und Tragen passt zum Krieger, stundenlange Last von außen zum Zwerg. Beides
 > zusammen ergibt ×1,8.
 >
-> **Martina Müller:** „Nochmals HERZLICHEN Dank! Am Samstag kommt dann das Klavier. Gruß, Martina
-> Müller“
+> **Martina Müller:** „Nochmals HERZLICHEN Dank! Am Samstag kommt dann das Klavier. GaLiGrü, Martina“
 
 ### Hobbits halten durch `CH-07`
 
@@ -446,8 +469,7 @@ Wer regelmäßig trainiert, holt als Hobbit am Ende oft mehr heraus als jedes an
 
 > **Am Lagerfeuer**
 >
-> **Martina Müller:** „Ich mache einfach jede Woche meine Gymnastik. Mehr ist da nicht. Gruß,
-> Martina Müller“
+> **Martina Müller:** „Ich mache einfach jede Woche meine Gymnastik. Mehr ist da nicht. Live, Love, Lachen!“
 >
 > **x_X_Shadow_Sniper_X_x:** „moment. die hat nach fünf wochen ×1,5 auf ALLES?“
 >

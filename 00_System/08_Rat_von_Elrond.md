@@ -119,10 +119,10 @@ Woche — eine starke Woche hebt sich nicht selbst aus dem Schatten.
 | Klar           | ×1,5         | ×1,0               | aktiv              |
 | Erste Flüstern | ×1,5         | ×1,0               | pausiert           |
 | Schatten naht  | ×1,0         | ×1,0               | pausiert           |
-| Im Bann        | ×0,5         | ×1,0               | pausiert           |
+| Im Bann        | ×0,5         | ×0,5               | pausiert           |
 | Eidbrecher     | scheidet für den Rest des Akts aus | | —           |
 
-Auf *Im Bann* ist eine unpassende Aktivität mehr wert als eine passende — gewollt: Wer im
+Auf *Im Bann* zählt jede Einheit nur die Hälfte, ob sie zur Klasse passt oder nicht: Wer im
 Bann steht, trägt kaum noch zur Quest bei. **Eidbrecher ist im Akt endgültig** — kein
 gehaltenes Wort und kein Sam holt zurück; im nächsten Akt beginnt der Held beim Rat neu.
 

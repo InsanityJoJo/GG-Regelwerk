@@ -82,7 +82,7 @@ machen vieles richtig und manches gründlich falsch. Ihr findet sie überall dor
 > **Am Lagerfeuer**
 >
 > **Martina Müller:** „Liebe Gefährten, ich freue mich SEHR auf unser gemeinsames Abenteuer.
-> Bringt jemand Kuchen mit? Gruß, Martina Müller“
+> Bringt jemand Kuchen mit? GaLiGrü, Martina“
 >
 > **x_X_Shadow_Sniper_X_x:** „lol wer unterschreibt denn im chat“
 >
@@ -129,8 +129,7 @@ unterwegs.
 
 > **Am Lagerfeuer**
 >
-> **Martina Müller:** „Ich habe jetzt Rat gesagt. Laut, im Wohnzimmer. Es passiert NICHTS. Gruß,
-> Martina Müller“
+> **Martina Müller:** „Ich habe jetzt Rat gesagt. Laut, im Wohnzimmer. Es passiert NICHTS. GaLiGrü, Martina“
 >
 > **x_X_Shadow_Sniper_X_x:** „du musst schrägstrich rat in den chat schreiben“
 >
@@ -195,7 +194,7 @@ schon zur neuen Woche.
 > **Am Lagerfeuer**
 >
 > **Martina Müller:** „Guten Morgen zusammen, ich war GESTERN beim Yoga und trage es heute in
-> Ruhe nach. Das zählt doch noch für letzte Woche? Gruß, Martina Müller“
+> Ruhe nach. Das zählt doch noch für letzte Woche? GaLiGrü, Martina“
 >
 > Tut es nicht: Gestern war Sonntag, heute beginnt die neue Woche. Der GM verschiebt den
 > Eintrag, und Martina Müller klebt sich einen Zettel an den Kühlschrank.

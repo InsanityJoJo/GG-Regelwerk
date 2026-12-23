@@ -13,6 +13,7 @@ erklären.
 - **Bot:** Ein Programm, das im Chat auf Befehle antwortet. Es schläft nie und möchte auch
   keinen Kuchen. Martina Müller hat gefragt.
 - **Discord:** Das Chatprogramm, in dem die Runde sitzt. Ein Wirtshaus, nur ohne Bier.
+- **GaLiGrü:** Ganz liebe Grüße. Kommt immer von Martina und immer von Herzen.
 - **Gefährten:** Du und alle anderen, die mitziehen.
 - **GM:** Game Master, die Spielleitung. Der GM erzählt die Geschichte, stellt die Abenteuer
   und hat im Zweifel recht. Bestechung mit Kuchen ist nicht geregelt.
@@ -97,4 +98,4 @@ erklären.
 >
 > **Gloina:** „Nirgends.“
 >
-> **Martina Müller:** „Was ist denn ein Nerv mit F? Gruß, Martina Müller“
+> **Martina Müller:** „Was ist denn ein Nerv mit F? GaLiGrü, Martina“

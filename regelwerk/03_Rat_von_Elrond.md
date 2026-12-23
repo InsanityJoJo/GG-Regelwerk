@@ -47,8 +47,7 @@ ein gebrochenes großes.
 >
 > **Gloina:** „Drei Einheiten. 60 Minuten. Intensität 2,0.“
 >
-> **Martina Müller:** „Zwei Einheiten je 45 Minuten bei 1,5, dienstags und donnerstags. Gruß,
-> Martina Müller“
+> **Martina Müller:** „Zwei Einheiten je 45 Minuten bei 1,5, dienstags und donnerstags. GaLiGrü, Martina“
 >
 > **Rollender Donner:** „Dreimal 90 Minuten, Intensität 1,5. So spricht der Donner.“
 >
@@ -105,8 +104,7 @@ Helden-Dashboard und erinnern dich und die anderen daran, worum es geht.
 >
 > *Was ich dafür aufbringe:* „Dienstags verzichte ich auf die Vorabendserie.“
 >
-> *Was es mir bedeutet:* „Ich möchte mir mit 80 noch selbst die Schuhe binden. Gruß, Martina
-> Müller“
+> *Was es mir bedeutet:* „Ich möchte mir mit 80 noch selbst die Schuhe binden. GaLiGrü, Martina“
 >
 > Danach war es am Feuer eine Weile still. Gloina hatte etwas im Auge.
 

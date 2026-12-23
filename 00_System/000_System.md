@@ -274,9 +274,9 @@ Chronologisch Woche für Woche:
 | 0 Klar | 1.5 | 1.0 | aktiv |
 | 1 Erste Flüstern | 1.5 | 1.0 | pausiert |
 | 2 Schatten naht | 1.0 | 1.0 | pausiert |
-| 3 Im Bann | **0.5** | 1.0 | pausiert |
+| 3 Im Bann | **0.5** | **0.5** | pausiert |
 
-> Auf Stufe 3 ist die Spezialität eine **Strafe** — Absicht: Der Spieler ist im Bann
+> Auf Stufe 3 zählt **jede** Einheit nur die Hälfte, ob passend oder nicht. Absicht: Der Spieler ist im Bann
 > des Rings und trägt kaum noch zur Quest bei.
 
 ### 6.6 Eidbrecher — der Point of no Return

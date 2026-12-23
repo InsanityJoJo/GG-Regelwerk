@@ -44,6 +44,7 @@ von Hand gepflegt, sondern von `bilbot/tools/regelwerk_tabellen.py` aus dem Code
 | CH-15 | Menschen | `commands/rat.py:VOLK_BESCHREIBUNG` | — |
 | CH-16 | Elben | `commands/rat.py:VOLK_BESCHREIBUNG` | — |
 | CH-17 | Zwerge | `commands/rat.py:VOLK_BESCHREIBUNG`, `commands/training.py:ZWERG_HINWEIS` | — |
+| CH-18 | Hör ruhig auf dein Herz | — (Grundsatz) | — |
 
 ## 3 · Der Rat von Elrond
 
@@ -94,7 +95,7 @@ von Hand gepflegt, sondern von `bilbot/tools/regelwerk_tabellen.py` aus dem Code
 |---|---|---|---|
 | SC-01 | Das Urteil über die Woche | `calc.py:week_status`, `db.py:strict_promise_of` | `test_promise_session.py`, `test_calc.py` |
 | SC-02 | Schatten wirkt ab der Folgewoche | `calc.py:derive_weeks` | `test_calc.py`, `test_quest_week_factors.py` |
-| SC-03 | Fünf Stufen der Dunkelheit | `calc.py:SCHATTEN_NAMEN`, `calc.py:klassen_faktor` | `test_calc.py` |
+| SC-03 | Fünf Stufen der Dunkelheit | `calc.py:SCHATTEN_NAMEN`, `calc.py:klassen_faktor`, `db.py:bann_alles_of` | `test_calc.py`, `test_rast.py` |
 | SC-04 | Der Weg zurück ins Licht | `calc.py:derive_weeks` | `test_calc.py` |
 | SC-05 | Eidbrecher | `calc.py:derive_weeks`, `db.py:ist_eidbrecher` | `test_calc.py`, `test_rast.py` |
 | FU-01 | Der Führerschaftsbonus | `calc.py:streak_faktor`, `calc.py:derive_weeks` | `test_calc.py` |

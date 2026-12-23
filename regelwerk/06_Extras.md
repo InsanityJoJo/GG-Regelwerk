@@ -26,11 +26,10 @@ nicht nach den einzelnen Meldungen: 10.000 und dann noch 5.000 Schritte zählen 
 
 > **Am Lagerfeuer**
 >
-> **Martina Müller:** „Heute 10.000 Schritte auf dem Wochenmarkt! Gruß, Martina Müller“ Das sind
+> **Martina Müller:** „Heute 10.000 Schritte auf dem Wochenmarkt! GaLiGrü, Martina“ Das sind
 > 35 Punkte.
 >
-> **Martina Müller:** „NACHTRAG: Ich hatte die Eier vergessen, noch einmal 5.000. Gruß, Martina
-> Müller“ Die Tagessumme ist jetzt 15.000 und 50 Punkte wert. Es kommen also 15 Punkte dazu.
+> **Martina Müller:** „NACHTRAG: Ich hatte die Eier vergessen, noch einmal 5.000. GaLiGrü, Martina“ Die Tagessumme ist jetzt 15.000 und 50 Punkte wert. Es kommen also 15 Punkte dazu.
 
 ### Zweites Frühstück `EX-02`
 
