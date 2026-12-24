@@ -5,9 +5,9 @@
 
 ## Worum es geht
 
-*Großerlacher Gefährten* ist ein gemeinsames Rollenspiel für eine Runde von Freunden rund um
-Großerlach. Daher der Name. Die Idee dahinter ist einfach: Wir machen aus unserem Training ein
-Spiel. Gespielt wird nicht am Tisch, sondern im echten Leben: **Jede Trainingseinheit, die ihr
+*Großerlacher Gefährten* ist ein gemeinsames Fitness-Rollenspiel einer Gruppe von
+Freunden. Die Idee dahinter ist einfach: Wir machen aus unserem Training ein Spiel. Gespielt
+wird nicht am Tisch, sondern im echten Leben: **Jede Trainingseinheit, die ihr
 wirklich absolviert, bringt Punkte**, und diese Punkte tragen die Gemeinschaft durch ihre
 Abenteuer. Wer läuft, schwimmt, Gewichte hebt oder Yoga macht, bewegt damit seinen Helden
 und die ganze Gruppe ein Stück weiter.
