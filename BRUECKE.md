@@ -18,7 +18,7 @@ von Hand gepflegt, sondern von `bilbot/tools/regelwerk_tabellen.py` aus dem Code
 |---|---|---|---|
 | GR-01 | Ein Akt besteht aus Abenteuern | `db.py:get_active_quest`, `db.py:close_active_quest_if_fulfilled`, `commands/gm.py` | `test_quest_completion.py` |
 | GR-02 | Spielwoche Montag–Sonntag | `db.py:week_start_of`, `config.py`, `db.py:_migrate_week_start` | `test_week_start.py` |
-| GR-03 | Zählung beginnt mit der Freigabe | `db.py:zaehlt_woche`, `db.py:build_week_inputs`, `commands/gm.py` | `test_zaehlung.py` |
+| GR-03 | Zählung beginnt mit der Freigabe | `db.py:zaehlt_woche`, `db.py:anrechnung_ab`, `db.py:build_week_inputs`, `commands/gm.py` | `test_zaehlung.py` |
 | GR-04 | Akt endet mit der letzten vollen Woche | `db.py:akt_ende_fuer` | `test_zaehlung.py` |
 | GR-05 | Ergebnisse sind öffentlich | `commands/training.py`, `commands/extra.py`, `commands/player.py` | — |
 | GR-06 | Einheiten am selben Tag eintragen | `db.py:insert_training_session` | — |

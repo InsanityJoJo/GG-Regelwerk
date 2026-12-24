@@ -45,7 +45,8 @@ Das Spiel ist zeitlich in drei Ebenen geschachtelt:
 **Akt-Grenzen:**
 - Ein neuer Akt beginnt **neutral**: Bis der GM die **Zählung freigibt** (`/akt` →
   🔓, ab dieser oder ab nächster Woche), wirkt jede Woche wie eine Pause — Punkte
-  zählen, aber kein Schatten, kein Urteil, kein Wochen-Auftrag.
+  zählen für den Charakter, aber nicht fürs erste Abenteuer (das sammelt erst ab der
+  freigegebenen Woche ein), dazu kein Schatten, kein Urteil, kein Wochen-Auftrag.
 - Ein Akt **endet am letzten Sonntag einer vollen Spielwoche**, nie mittendrin.
 
 Der GM steuert das mit `/akt` und `/abenteuer`. Alles andere läuft über die Spieler selbst.

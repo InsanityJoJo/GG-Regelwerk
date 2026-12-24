@@ -165,7 +165,8 @@ die Obergrenzen für Extras.
 
 Zu Beginn eines neuen Akts ist **jede Woche neutral wie eine Pause**, bis der GM die Zählung
 freigibt, und zwar ab der laufenden oder ab der nächsten Woche. Vorher zählen eure Punkte
-ganz normal für Abenteuer und Charakter, aber es gibt **keinen Schatten, kein Urteil über
+für den Charakter, aber **nicht für das erste Abenteuer**: Das sammelt erst ein, was ihr ab
+der freigegebenen Woche trainiert. Bis dahin gibt es auch **keinen Schatten, kein Urteil über
 das Versprechen und keinen Wochen-Auftrag**. So steht niemand gleich als wortbrüchig da,
 der erst ein paar Tage später zum Rat erscheint. `/status` zeigt bis dahin „zählt noch
 nicht“.
