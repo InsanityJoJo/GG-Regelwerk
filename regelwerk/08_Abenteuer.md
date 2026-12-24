@@ -28,7 +28,8 @@ Schwierigkeiten ist ([WA-02](#WA-02)) oder eine Nebenquest unterwegs ist ([SQ-10
 ### Nichts geht verloren `QU-04`
 
 Was du trainierst, während gerade kein Abenteuer läuft, wird dem **nächsten** Abenteuer des
-Akts gutgeschrieben, sobald es beginnt.
+Akts gutgeschrieben, sobald es beginnt. Einzige Ausnahme ist die Zeit vor der Freigabe zu
+Beginn eines Akts ([GR-03](#GR-03)).
 
 ## Gemeinsam, nicht allein
 
